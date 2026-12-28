@@ -1,0 +1,2749 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="warm-peach" data-pattern="polka">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#FFF7F2" id="meta-theme-color" />
+
+  <!-- =========================================================================
+       OPEN GRAPH & SEO META TAGS (Preview Rapi Saat Dibagikan di WhatsApp/IG)
+       Tips Admin: Perbarui nama penerima di tag meta di bawah agar preview link
+       di WhatsApp langsung personal.
+  ========================================================================= -->
+  <title>Kado Spesial untuk Nabila Putri</title>
+  <meta name="description" content="Ada amplop kado ulang tahun interaktif dan album kenangan khusus untukmu." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Ada Amplop Kado Spesial untukmu 🎁" />
+  <meta property="og:description" content="Ketuk tautan ini untuk membuka amplop ucapan, musik, dan kejutan ulang tahunmu." />
+  <meta name="robots" content="noindex, nofollow" />
+
+  <!-- Google Fonts: Fraunces (Warm Display Serif), Plus Jakarta Sans (Clean UI), Caveat (Handwriting) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    /* =========================================================================
+       1. DESIGN TOKENS & 5 CURATED COLOR PALETTES (Tactile Scrapbook & Gift)
+       Seluruh tema dikontrol lewat atribut data-theme pada elemen <html>.
+    ========================================================================= */
+    :root {
+      --font-display: 'Fraunces', Georgia, serif;
+      --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --font-hand: 'Caveat', cursive;
+
+      /* 8px Base Spacing Scale */
+      --space-1: 0.25rem;
+      --space-2: 0.5rem;
+      --space-3: 1rem;
+      --space-4: 1.5rem;
+      --space-5: 2rem;
+      --space-6: 3rem;
+      --space-7: 4.5rem;
+
+      /* Radius & Motion */
+      --radius-sm: 12px;
+      --radius-md: 20px;
+      --radius-lg: 28px;
+      --radius-pill: 999px;
+      --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+      --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+      /* Default Theme 1: Warm Peach */
+      --bg-page: #FFF7F2;
+      --bg-surface: #FFFFFF;
+      --bg-highlight: #FDE2D2;
+      --bg-tape: rgba(224, 109, 83, 0.22);
+      --pattern-dot: rgba(224, 109, 83, 0.14);
+      --border-soft: rgba(45, 34, 30, 0.09);
+      --text-primary: #2D221E;
+      --text-secondary: #53423C;
+      --text-muted: #7C6962;
+      --accent: #E06D53;
+      --accent-hover: #C85A41;
+      --accent-contrast: #FFFFFF;
+      --envelope-body: #FCE9DF;
+      --envelope-flap: #F7D4C3;
+      --envelope-inner: #E9B9A2;
+      --shadow-soft: 0 12px 32px -10px rgba(45, 34, 30, 0.11);
+      --shadow-card: 0 2px 6px rgba(45, 34, 30, 0.04), 0 16px 36px -14px rgba(45, 34, 30, 0.12);
+      --shadow-polaroid: 0 10px 24px -10px rgba(45, 34, 30, 0.18), 0 2px 6px rgba(45, 34, 30, 0.06);
+      --polaroid-paper: #FFFFFF;
+      --polaroid-text: #3A2E2A;
+    }
+
+    /* Preset 2: Matcha Cream */
+    :root[data-theme="matcha-cream"] {
+      --bg-page: #F4F7F0;
+      --bg-surface: #FFFFFF;
+      --bg-highlight: #DCE8D5;
+      --bg-tape: rgba(91, 130, 88, 0.22);
+      --pattern-dot: rgba(91, 130, 88, 0.15);
+      --border-soft: rgba(36, 46, 34, 0.09);
+      --text-primary: #242E22;
+      --text-secondary: #41503E;
+      --text-muted: #657562;
+      --accent: #5B8258;
+      --accent-hover: #496C46;
+      --accent-contrast: #FFFFFF;
+      --envelope-body: #E7F0E2;
+      --envelope-flap: #D5E4CE;
+      --envelope-inner: #B7CFAF;
+      --shadow-soft: 0 12px 32px -10px rgba(36, 46, 34, 0.11);
+      --shadow-card: 0 2px 6px rgba(36, 46, 34, 0.04), 0 16px 36px -14px rgba(36, 46, 34, 0.12);
+      --shadow-polaroid: 0 10px 24px -10px rgba(36, 46, 34, 0.18), 0 2px 6px rgba(36, 46, 34, 0.06);
+    }
+
+    /* Preset 3: Sky Confetti */
+    :root[data-theme="sky-confetti"] {
+      --bg-page: #F2F7FC;
+      --bg-surface: #FFFFFF;
+      --bg-highlight: #D8E9FC;
+      --bg-tape: rgba(59, 125, 216, 0.2);
+      --pattern-dot: rgba(59, 125, 216, 0.14);
+      --border-soft: rgba(30, 41, 59, 0.09);
+      --text-primary: #1E293B;
+      --text-secondary: #3B4B63;
+      --text-muted: #64748B;
+      --accent: #3B7DD8;
+      --accent-hover: #2C67BA;
+      --accent-contrast: #FFFFFF;
+      --envelope-body: #E4F0FC;
+      --envelope-flap: #CDE2FA;
+      --envelope-inner: #AACBF2;
+      --shadow-soft: 0 12px 32px -10px rgba(30, 41, 59, 0.12);
+      --shadow-card: 0 2px 6px rgba(30, 41, 59, 0.04), 0 16px 36px -14px rgba(30, 41, 59, 0.13);
+      --shadow-polaroid: 0 10px 24px -10px rgba(30, 41, 59, 0.18), 0 2px 6px rgba(30, 41, 59, 0.06);
+    }
+
+    /* Preset 4: Lavender Dream */
+    :root[data-theme="lavender-dream"] {
+      --bg-page: #F8F4FC;
+      --bg-surface: #FFFFFF;
+      --bg-highlight: #E9DDFB;
+      --bg-tape: rgba(126, 87, 194, 0.2);
+      --pattern-dot: rgba(126, 87, 194, 0.14);
+      --border-soft: rgba(43, 34, 54, 0.09);
+      --text-primary: #2B2236;
+      --text-secondary: #4A3E59;
+      --text-muted: #726482;
+      --accent: #7E57C2;
+      --accent-hover: #6943AC;
+      --accent-contrast: #FFFFFF;
+      --envelope-body: #EFE6FA;
+      --envelope-flap: #E0D1F6;
+      --envelope-inner: #C8B0EB;
+      --shadow-soft: 0 12px 32px -10px rgba(43, 34, 54, 0.12);
+      --shadow-card: 0 2px 6px rgba(43, 34, 54, 0.04), 0 16px 36px -14px rgba(43, 34, 54, 0.13);
+      --shadow-polaroid: 0 10px 24px -10px rgba(43, 34, 54, 0.18), 0 2px 6px rgba(43, 34, 54, 0.06);
+    }
+
+    /* Preset 5: Midnight Sparkle (Dark Mode) */
+    :root[data-theme="midnight-sparkle"] {
+      --bg-page: #131624;
+      --bg-surface: #1D2236;
+      --bg-highlight: #2A314D;
+      --bg-tape: rgba(242, 184, 75, 0.28);
+      --pattern-dot: rgba(242, 184, 75, 0.13);
+      --border-soft: rgba(244, 245, 249, 0.1);
+      --text-primary: #F4F5F9;
+      --text-secondary: #D2D6E6;
+      --text-muted: #9BA3BF;
+      --accent: #F2B84B;
+      --accent-hover: #E0A434;
+      --accent-contrast: #161822;
+      --envelope-body: #232942;
+      --envelope-flap: #2D3554;
+      --envelope-inner: #181C2E;
+      --shadow-soft: 0 14px 36px -10px rgba(0, 0, 0, 0.48);
+      --shadow-card: 0 4px 12px rgba(0, 0, 0, 0.25), 0 18px 40px -14px rgba(0, 0, 0, 0.55);
+      --shadow-polaroid: 0 14px 28px -10px rgba(0, 0, 0, 0.55);
+      --polaroid-paper: #FAF8F5;
+      --polaroid-text: #2B2623;
+    }
+
+    /* =========================================================================
+       2. BACKGROUND PATTERNS (3 Opsi Halus & Ramah Keterbacaan)
+    ========================================================================= */
+    :root[data-pattern="polka"] body {
+      background-image: radial-gradient(var(--pattern-dot) 1.5px, transparent 1.5px);
+      background-size: 26px 26px;
+    }
+
+    :root[data-pattern="grid"] body {
+      background-image:
+        linear-gradient(to right, var(--pattern-dot) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--pattern-dot) 1px, transparent 1px);
+      background-size: 28px 28px;
+    }
+
+    :root[data-pattern="solid"] body {
+      background-image: none;
+    }
+
+    /* =========================================================================
+       3. BASE RESET & MOBILE-FIRST FOUNDATION
+    ========================================================================= */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      font-size: 16px;
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      font-family: var(--font-body);
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      line-height: 1.7;
+      min-height: 100vh;
+      min-height: 100dvh;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      transition: background-color 350ms ease, color 350ms ease;
+    }
+
+    body.is-locked {
+      overflow: hidden;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    button {
+      font-family: inherit;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    /* Canvas Confetti Ringan (Zero Idle Cost, Pointer-Events None) */
+    #confetti-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 90;
+    }
+
+    /* =========================================================================
+       4. DEMO PREVIEW BAR (Hanya muncul saat config.demoMode = true)
+    ========================================================================= */
+    .demo-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 80;
+      background: rgba(255, 255, 255, 0.85);
+      color: #242424;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+      padding: 0.5rem 0.75rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem 0.75rem;
+      font-size: 0.72rem;
+    }
+
+    :root[data-theme="midnight-sparkle"] .demo-bar {
+      background: rgba(22, 26, 42, 0.88);
+      color: #F4F5F9;
+      border-bottom-color: rgba(255, 255, 255, 0.1);
+    }
+
+    .demo-bar[hidden] {
+      display: none;
+    }
+
+    .demo-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 0.35rem;
+    }
+
+    .demo-label {
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      font-size: 0.65rem;
+      opacity: 0.7;
+    }
+
+    .demo-chip {
+      border: 1px solid var(--border-soft);
+      background: var(--bg-surface);
+      color: var(--text-primary);
+      font-size: 0.7rem;
+      font-weight: 600;
+      padding: 0.28rem 0.6rem;
+      border-radius: var(--radius-pill);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.32rem;
+      transition: transform 160ms ease, background-color 180ms ease, color 180ms ease;
+    }
+
+    .demo-chip:active {
+      transform: scale(0.95);
+    }
+
+    .demo-chip.is-active {
+      background: var(--accent);
+      color: var(--accent-contrast);
+      border-color: var(--accent);
+    }
+
+    .swatch {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      border: 1px solid rgba(0, 0, 0, 0.2);
+    }
+
+    /* =========================================================================
+       5. SECTION 0: INTERACTIVE ENVELOPE GATE (3D TACTILE OPENING + AUDIO TRIGGER)
+    ========================================================================= */
+    .envelope-gate {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      background-color: var(--bg-page);
+      background-image: inherit;
+      background-size: inherit;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding:
+        max(4.5rem, env(safe-area-inset-top))
+        var(--space-4)
+        max(var(--space-5), env(safe-area-inset-bottom));
+      text-align: center;
+      transition: opacity 650ms var(--ease-spring), transform 650ms var(--ease-spring), visibility 650ms ease;
+    }
+
+    .envelope-gate.is-dismissed {
+      opacity: 0;
+      transform: scale(1.04);
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .gate-kicker {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: var(--space-2);
+    }
+
+    .gate-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.65rem, 6vw, 2.25rem);
+      font-weight: 500;
+      line-height: 1.25;
+      color: var(--text-primary);
+      margin-bottom: var(--space-5);
+      max-width: 24ch;
+    }
+
+    /* Amplop 3D Taktil */
+    .envelope-scene {
+      perspective: 1000px;
+      width: min(310px, 86vw);
+      margin-bottom: var(--space-5);
+      cursor: pointer;
+      outline: none;
+    }
+
+    .envelope-scene:focus-visible .envelope-box {
+      outline: 3px solid var(--accent);
+      outline-offset: 6px;
+    }
+
+    .envelope-box {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 1.48 / 1;
+      border-radius: 16px;
+      background-color: var(--envelope-inner);
+      box-shadow: var(--shadow-soft);
+      transition: transform 320ms var(--ease-spring);
+      transform-style: preserve-3d;
+    }
+
+    .envelope-scene:hover .envelope-box {
+      transform: translateY(-4px);
+    }
+
+    .envelope-scene:active .envelope-box {
+      transform: scale(0.98);
+    }
+
+    /* Kartu surat kecil yang menyembul keluar saat amplop dibuka */
+    .envelope-letter-peek {
+      position: absolute;
+      left: 8%;
+      right: 8%;
+      bottom: 10%;
+      height: 82%;
+      background: var(--bg-surface);
+      border-radius: 12px;
+      border: 1px solid var(--border-soft);
+      padding: 1rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.3rem;
+      z-index: 2;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+      transform: translateY(0);
+      transition: transform 620ms var(--ease-spring) 220ms;
+    }
+
+    .envelope-letter-peek .peek-label {
+      font-family: var(--font-hand);
+      font-size: 1.35rem;
+      color: var(--accent);
+      line-height: 1.1;
+    }
+
+    .envelope-letter-peek .peek-name {
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      color: var(--text-primary);
+    }
+
+    /* Kantong Depan Amplop */
+    .envelope-pocket {
+      position: absolute;
+      inset: 0;
+      z-index: 3;
+      border-radius: 16px;
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    .envelope-pocket::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(32deg, var(--envelope-body) 50%, transparent 50.5%),
+        linear-gradient(-32deg, var(--envelope-body) 50%, transparent 50.5%);
+      filter: drop-shadow(0 -2px 4px rgba(0, 0, 0, 0.05));
+    }
+
+    .envelope-front-tag {
+      position: absolute;
+      left: 50%;
+      bottom: 14%;
+      transform: translateX(-50%);
+      z-index: 4;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-soft);
+      padding: 0.3rem 0.85rem;
+      border-radius: var(--radius-pill);
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      white-space: nowrap;
+      max-width: 82%;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+      pointer-events: none;
+    }
+
+    /* Tutup Atas Amplop (3D Flip) */
+    .envelope-flap {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 58%;
+      z-index: 5;
+      transform-origin: top center;
+      transition: transform 560ms var(--ease-spring), z-index 0ms linear 240ms;
+      pointer-events: none;
+    }
+
+    .envelope-flap::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-color: var(--envelope-flap);
+      clip-path: polygon(0 0, 100% 0, 50% 100%);
+      border-top-left-radius: 16px;
+      border-top-right-radius: 16px;
+      filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.08));
+    }
+
+    /* Segel Lilin (Wax Seal) */
+    .wax-seal {
+      position: absolute;
+      left: 50%;
+      top: 52%;
+      transform: translate(-50%, -50%);
+      z-index: 6;
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      background: var(--accent);
+      color: var(--accent-contrast);
+      display: grid;
+      place-items: center;
+      box-shadow:
+        0 6px 16px -4px rgba(0, 0, 0, 0.28),
+        inset 0 2px 4px rgba(255, 255, 255, 0.35),
+        inset 0 -3px 6px rgba(0, 0, 0, 0.16);
+      transition: transform 300ms var(--ease-spring), opacity 260ms ease;
+      animation: sealPulse 2.4s ease-in-out infinite;
+    }
+
+    .wax-seal svg {
+      width: 22px;
+      height: 22px;
+    }
+
+    /* State Saat Amplop Dibuka */
+    .envelope-scene.is-opening .wax-seal {
+      opacity: 0;
+      transform: translate(-50%, -50%) scale(1.35);
+      animation: none;
+    }
+
+    .envelope-scene.is-opening .envelope-flap {
+      transform: rotateX(180deg);
+      z-index: 1;
+    }
+
+    .envelope-scene.is-opening .envelope-letter-peek {
+      transform: translateY(-48%);
+    }
+
+    /* Tombol CTA Gate & Opsi Tanpa Musik */
+    .gate-actions {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .btn-primary {
+      appearance: none;
+      border: none;
+      background-color: var(--accent);
+      color: var(--accent-contrast);
+      font-size: 0.95rem;
+      font-weight: 600;
+      padding: 0.92rem 1.85rem;
+      border-radius: var(--radius-pill);
+      min-height: 48px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.55rem;
+      box-shadow: 0 10px 24px -8px rgba(0, 0, 0, 0.25);
+      transition: transform 200ms var(--ease-spring), background-color 200ms ease, box-shadow 200ms ease;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      transform: translateY(-2px);
+    }
+
+    .btn-primary:active {
+      transform: scale(0.96);
+    }
+
+    .btn-primary:focus-visible,
+    .btn-secondary:focus-visible,
+    .btn-link-subtle:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 4px;
+    }
+
+    .btn-link-subtle {
+      appearance: none;
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      font-size: 0.82rem;
+      font-weight: 500;
+      padding: 0.4rem 0.8rem;
+      cursor: pointer;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      transition: color 180ms ease;
+    }
+
+    .btn-link-subtle:hover {
+      color: var(--text-primary);
+    }
+
+    .audio-note {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    /* =========================================================================
+       6. FLOATING AUDIO CONTROL PILL (POJOK KANAN BAWAH)
+    ========================================================================= */
+    .audio-pill {
+      position: fixed;
+      right: max(1rem, env(safe-area-inset-right));
+      bottom: max(1rem, env(safe-area-inset-bottom));
+      z-index: 55;
+      background: var(--bg-surface);
+      color: var(--text-primary);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-pill);
+      padding: 0.55rem 0.95rem 0.55rem 0.75rem;
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      box-shadow: var(--shadow-soft);
+      cursor: pointer;
+      font-size: 0.8rem;
+      font-weight: 600;
+      transition: transform 220ms var(--ease-spring), opacity 350ms ease, background-color 250ms ease;
+    }
+
+    .audio-pill[hidden] {
+      display: none;
+    }
+
+    .audio-pill:hover {
+      transform: translateY(-2px);
+    }
+
+    .audio-pill:active {
+      transform: scale(0.95);
+    }
+
+    .audio-bars {
+      display: inline-flex;
+      align-items: flex-end;
+      gap: 2.5px;
+      height: 14px;
+      width: 14px;
+      justify-content: center;
+    }
+
+    .audio-bars span {
+      display: block;
+      width: 2.5px;
+      height: 5px;
+      border-radius: 2px;
+      background-color: var(--accent);
+      transition: height 200ms ease;
+    }
+
+    .audio-pill.is-playing .audio-bars span:nth-child(1) {
+      animation: eqBar 0.85s ease-in-out infinite;
+    }
+    .audio-pill.is-playing .audio-bars span:nth-child(2) {
+      animation: eqBar 0.65s ease-in-out 0.2s infinite;
+    }
+    .audio-pill.is-playing .audio-bars span:nth-child(3) {
+      animation: eqBar 0.95s ease-in-out 0.1s infinite;
+    }
+
+    /* =========================================================================
+       7. MAIN SCRAPBOOK CONTAINER & SHARED SECTION STYLES
+    ========================================================================= */
+    .scrapbook-main {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      opacity: 0;
+      transition: opacity 600ms ease;
+    }
+
+    .scrapbook-main.is-visible {
+      opacity: 1;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 0 var(--space-4);
+    }
+
+    .container-narrow {
+      max-width: 600px;
+    }
+
+    .section {
+      padding: var(--space-6) 0;
+      position: relative;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: var(--space-5);
+    }
+
+    .section-eyebrow {
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.4rem;
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.65rem, 5vw, 2.3rem);
+      font-weight: 500;
+      line-height: 1.22;
+      color: var(--text-primary);
+    }
+
+    .section-subtitle {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      margin-top: 0.5rem;
+      max-width: 44ch;
+      margin-inline: auto;
+    }
+
+    /* Scroll Reveal (Berjalan 1x via IntersectionObserver) */
+    [data-reveal] {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 650ms var(--ease-spring), transform 650ms var(--ease-spring);
+    }
+
+    [data-reveal].is-revealed {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Elemen Floating Dekoratif Ultra-Ringan (Tidak mengganggu bacaan) */
+    .floating-sparkle {
+      position: absolute;
+      pointer-events: none;
+      color: var(--accent);
+      opacity: 0.28;
+      animation: floatGentle 6s ease-in-out infinite;
+    }
+
+    /* =========================================================================
+       8. SECTION 1: HERO CELEBRATION
+    ========================================================================= */
+    .hero-section {
+      min-height: 92dvh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding-top: calc(var(--space-6) + 2rem);
+      padding-bottom: var(--space-5);
+    }
+
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      background: var(--bg-highlight);
+      color: var(--text-primary);
+      padding: 0.42rem 1rem;
+      border-radius: var(--radius-pill);
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-bottom: var(--space-3);
+    }
+
+    .hero-name {
+      font-family: var(--font-display);
+      font-size: clamp(2.4rem, 9vw, 3.75rem);
+      font-weight: 500;
+      line-height: 1.12;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+      margin-bottom: var(--space-2);
+    }
+
+    .hero-date {
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      margin-bottom: var(--space-5);
+    }
+
+    /* Bingkai Foto Utama Scrapbook Arch dengan Selotip Kertas */
+    .hero-photo-wrap {
+      position: relative;
+      width: min(250px, 68vw);
+      margin: 0 auto var(--space-4);
+    }
+
+    .washi-tape {
+      position: absolute;
+      width: 78px;
+      height: 22px;
+      background: var(--bg-tape);
+      backdrop-filter: blur(2px);
+      z-index: 3;
+      border-radius: 3px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+    }
+
+    .hero-photo-wrap .washi-tape {
+      top: -10px;
+      left: 50%;
+      transform: translateX(-50%) rotate(-3deg);
+    }
+
+    .hero-photo-frame {
+      background: var(--bg-surface);
+      padding: 10px;
+      border-radius: 140px 140px 24px 24px;
+      border: 1px solid var(--border-soft);
+      box-shadow: var(--shadow-card);
+      overflow: hidden;
+    }
+
+    .hero-photo-frame img {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      object-position: center 20%;
+      border-radius: 132px 132px 16px 16px;
+      background-color: var(--bg-highlight);
+    }
+
+    .hero-tagline {
+      font-family: var(--font-hand);
+      font-size: clamp(1.5rem, 5vw, 2rem);
+      color: var(--accent);
+      line-height: 1.25;
+      max-width: 28ch;
+      margin: 0 auto var(--space-5);
+    }
+
+    .scroll-cue {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.35rem;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      text-decoration: none;
+      opacity: 0.85;
+      transition: opacity 200ms ease, color 200ms ease;
+    }
+
+    .scroll-cue:hover {
+      opacity: 1;
+      color: var(--accent);
+    }
+
+    .scroll-cue svg {
+      width: 18px;
+      height: 18px;
+      animation: bounceDown 1.8s ease-in-out infinite;
+    }
+
+    /* =========================================================================
+       9. SECTION 2: POLAROID MEMORY GALLERY (SWIPE MOBILE / GRID DESKTOP)
+    ========================================================================= */
+    .gallery-track {
+      display: flex;
+      gap: 1.25rem;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scroll-padding-inline: var(--space-4);
+      padding: 1.25rem var(--space-4) 2rem;
+      margin: 0 calc(var(--space-4) * -1);
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+    }
+
+    .gallery-track::-webkit-scrollbar {
+      display: none;
+    }
+
+    .polaroid-card {
+      flex: 0 0 76%;
+      max-width: 280px;
+      scroll-snap-align: center;
+      background: var(--polaroid-paper);
+      color: var(--polaroid-text);
+      padding: 12px 12px 18px;
+      border-radius: 8px;
+      box-shadow: var(--shadow-polaroid);
+      position: relative;
+      cursor: pointer;
+      border: 1px solid rgba(0, 0, 0, 0.05);
+      transition: transform 320ms var(--ease-spring), box-shadow 320ms ease;
+      text-align: left;
+    }
+
+    /* Kemiringan natural ala scrapbook */
+    .polaroid-card:nth-child(odd) {
+      transform: rotate(-1.6deg);
+    }
+
+    .polaroid-card:nth-child(even) {
+      transform: rotate(1.5deg);
+    }
+
+    .polaroid-card:hover,
+    .polaroid-card:focus-visible {
+      transform: rotate(0deg) translateY(-6px) scale(1.02);
+      z-index: 3;
+      outline: 2px solid var(--accent);
+      outline-offset: 4px;
+    }
+
+    .polaroid-tape {
+      position: absolute;
+      top: -9px;
+      left: 50%;
+      transform: translateX(-50%) rotate(2deg);
+      width: 62px;
+      height: 18px;
+      background: var(--bg-tape);
+      border-radius: 2px;
+      pointer-events: none;
+    }
+
+    .polaroid-card:nth-child(even) .polaroid-tape {
+      transform: translateX(-50%) rotate(-3deg);
+    }
+
+    .polaroid-img-wrap {
+      width: 100%;
+      aspect-ratio: 4 / 4.2;
+      overflow: hidden;
+      border-radius: 4px;
+      background-color: var(--bg-highlight);
+      margin-bottom: 0.75rem;
+    }
+
+    .polaroid-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 25%;
+      transition: transform 420ms var(--ease-spring);
+    }
+
+    .polaroid-card:hover .polaroid-img-wrap img {
+      transform: scale(1.04);
+    }
+
+    .polaroid-caption {
+      font-family: var(--font-hand);
+      font-size: 1.32rem;
+      font-weight: 600;
+      line-height: 1.2;
+      color: var(--polaroid-text);
+    }
+
+    .polaroid-date {
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: #7A6E68;
+      margin-top: 0.25rem;
+      letter-spacing: 0.04em;
+    }
+
+    .gallery-hint {
+      text-align: center;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      margin-top: -0.75rem;
+    }
+
+    @media (min-width: 720px) {
+      .gallery-track {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1.75rem;
+        overflow-x: visible;
+        padding: 1rem 0;
+        margin: 0;
+      }
+
+      .polaroid-card {
+        flex: unset;
+        max-width: none;
+      }
+
+      .gallery-hint {
+        margin-top: 0.75rem;
+      }
+    }
+
+    /* =========================================================================
+       10. SECTION 3: HEARTFELT LETTER CARD
+    ========================================================================= */
+    .letter-card {
+      position: relative;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: var(--space-5) var(--space-4);
+      box-shadow: var(--shadow-card);
+    }
+
+    .letter-card .washi-tape-top {
+      position: absolute;
+      top: -11px;
+      left: 50%;
+      transform: translateX(-50%) rotate(-1.5deg);
+      width: 96px;
+      height: 24px;
+      background: var(--bg-tape);
+      border-radius: 3px;
+    }
+
+    .letter-quote {
+      background: var(--bg-highlight);
+      border-left: 4px solid var(--accent);
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      padding: 1rem 1.15rem;
+      margin-bottom: var(--space-4);
+      font-family: var(--font-display);
+      font-style: italic;
+      font-size: 1.08rem;
+      line-height: 1.55;
+      color: var(--text-primary);
+    }
+
+    .letter-salutation {
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      font-weight: 500;
+      color: var(--text-primary);
+      margin-bottom: var(--space-3);
+    }
+
+    .letter-body p {
+      font-size: 1rem; /* Minimum 16px nyaman dibaca */
+      line-height: 1.8;
+      color: var(--text-secondary);
+    }
+
+    .letter-body p + p {
+      margin-top: var(--space-3);
+    }
+
+    .letter-signoff {
+      margin-top: var(--space-5);
+      padding-top: var(--space-4);
+      border-top: 1px dashed var(--border-soft);
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      text-align: right;
+    }
+
+    .letter-signoff-label {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    .letter-signoff-name {
+      font-family: var(--font-hand);
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--accent);
+      line-height: 1.15;
+    }
+
+    @media (min-width: 600px) {
+      .letter-card {
+        padding: var(--space-6) var(--space-5);
+      }
+    }
+
+    /* =========================================================================
+       11. SECTION 4: SURPRISE — INTERACTIVE "MAKE A WISH" CAKE
+    ========================================================================= */
+    .surprise-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: var(--space-5) var(--space-4);
+      box-shadow: var(--shadow-card);
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .cake-stage {
+      position: relative;
+      width: min(260px, 76vw);
+      margin: var(--space-2) auto var(--space-4);
+      user-select: none;
+    }
+
+    .cake-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+      overflow: visible;
+    }
+
+    /* Klik lilin langsung untuk meniup satu per satu */
+    .candle-group {
+      cursor: pointer;
+    }
+
+    .candle-flame {
+      transform-origin: center bottom;
+      transform-box: fill-box;
+      animation: flameFlicker 1.2s ease-in-out infinite alternate;
+      transition: opacity 280ms ease, transform 280ms ease;
+    }
+
+    .candle-group:nth-of-type(2) .candle-flame {
+      animation-delay: 0.25s;
+    }
+
+    .candle-group:nth-of-type(3) .candle-flame {
+      animation-delay: 0.5s;
+    }
+
+    .candle-glow {
+      transition: opacity 320ms ease;
+    }
+
+    .candle-smoke {
+      opacity: 0;
+      transform: translateY(4px);
+      transition: opacity 400ms ease, transform 900ms ease;
+    }
+
+    /* State Lilin Padam */
+    .candle-group.is-blown .candle-flame,
+    .candle-group.is-blown .candle-glow {
+      opacity: 0;
+      transform: scale(0.2);
+      animation: none;
+    }
+
+    .candle-group.is-blown .candle-smoke {
+      opacity: 0.7;
+      transform: translateY(-18px);
+      animation: smokeFade 1.5s ease-out forwards;
+    }
+
+    .cake-status {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: var(--space-4);
+      min-height: 1.5em;
+    }
+
+    .cake-controls {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.75rem;
+    }
+
+    /* Kartu Pesan Rahasia (Terbuka Setelah Semua Lilin Padam) */
+    .secret-reveal {
+      margin-top: var(--space-4);
+      background: var(--bg-highlight);
+      border: 1px dashed var(--accent);
+      border-radius: var(--radius-md);
+      padding: var(--space-4);
+      text-align: center;
+      opacity: 0;
+      max-height: 0;
+      overflow: hidden;
+      padding-top: 0;
+      padding-bottom: 0;
+      margin-top: 0;
+      border-width: 0;
+      transform: translateY(14px) scale(0.96);
+      transition:
+        opacity 520ms var(--ease-spring),
+        transform 520ms var(--ease-spring),
+        max-height 600ms var(--ease-spring),
+        padding 400ms ease,
+        margin 400ms ease;
+    }
+
+    .secret-reveal.is-unlocked {
+      opacity: 1;
+      max-height: 500px;
+      padding: var(--space-4);
+      margin-top: var(--space-4);
+      border-width: 1px;
+      transform: translateY(0) scale(1);
+    }
+
+    .secret-badge {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+    }
+
+    .secret-title {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      color: var(--text-primary);
+      margin-bottom: 0.6rem;
+    }
+
+    .secret-text {
+      font-size: 0.97rem;
+      line-height: 1.7;
+      color: var(--text-secondary);
+      max-width: 44ch;
+      margin: 0 auto;
+    }
+
+    /* =========================================================================
+       12. SECTION 5: CLOSING & REPLAY
+    ========================================================================= */
+    .closing-section {
+      text-align: center;
+      padding-top: var(--space-5);
+      padding-bottom: calc(var(--space-7) + 1rem);
+    }
+
+    .closing-note {
+      font-family: var(--font-display);
+      font-size: clamp(1.45rem, 5vw, 1.9rem);
+      color: var(--text-primary);
+      margin-bottom: 0.6rem;
+    }
+
+    .closing-sub {
+      font-size: 0.94rem;
+      color: var(--text-muted);
+      margin-bottom: var(--space-4);
+      max-width: 38ch;
+      margin-inline: auto;
+    }
+
+    .btn-secondary {
+      appearance: none;
+      background: var(--bg-surface);
+      color: var(--text-primary);
+      border: 1px solid var(--border-soft);
+      font-size: 0.88rem;
+      font-weight: 600;
+      padding: 0.72rem 1.4rem;
+      border-radius: var(--radius-pill);
+      min-height: 44px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      box-shadow: 0 4px 14px -6px rgba(0, 0, 0, 0.1);
+      transition: transform 200ms var(--ease-spring), border-color 200ms ease;
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary:active {
+      transform: scale(0.96);
+    }
+
+    .footer-credit {
+      margin-top: var(--space-5);
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      opacity: 0.8;
+    }
+
+    /* =========================================================================
+       13. QUICK-ZOOM LIGHTBOX MODAL (POLAROID GALLERY)
+    ========================================================================= */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(16, 14, 18, 0.84);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: var(--space-4);
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 280ms ease, visibility 280ms ease;
+    }
+
+    .lightbox.is-open {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+    }
+
+    .lightbox-card {
+      position: relative;
+      width: min(440px, 100%);
+      background: var(--polaroid-paper);
+      color: var(--polaroid-text);
+      padding: 14px 14px 20px;
+      border-radius: 14px;
+      box-shadow: 0 24px 56px rgba(0, 0, 0, 0.45);
+      transform: scale(0.93);
+      transition: transform 320ms var(--ease-spring);
+    }
+
+    .lightbox.is-open .lightbox-card {
+      transform: scale(1);
+    }
+
+    .lightbox-img {
+      width: 100%;
+      max-height: 60dvh;
+      object-fit: cover;
+      border-radius: 8px;
+      background: #EFECE7;
+    }
+
+    .lightbox-meta {
+      padding: 0.9rem 0.35rem 0.15rem;
+    }
+
+    .lightbox-caption {
+      font-family: var(--font-hand);
+      font-size: 1.6rem;
+      font-weight: 700;
+      line-height: 1.15;
+      color: var(--polaroid-text);
+    }
+
+    .lightbox-story {
+      font-size: 0.88rem;
+      color: #5C524D;
+      margin-top: 0.35rem;
+      line-height: 1.55;
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: -14px;
+      right: -10px;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border: none;
+      background: var(--accent);
+      color: var(--accent-contrast);
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+      transition: transform 180ms ease;
+    }
+
+    .lightbox-close:active {
+      transform: scale(0.92);
+    }
+
+    .lightbox-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 0.85rem;
+      padding-top: 0.65rem;
+      border-top: 1px solid rgba(0, 0, 0, 0.08);
+    }
+
+    .lightbox-nav-btn {
+      border: 1px solid rgba(0, 0, 0, 0.14);
+      background: #FFFFFF;
+      color: #2B2623;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 0.42rem 0.85rem;
+      border-radius: var(--radius-pill);
+      cursor: pointer;
+      min-height: 36px;
+    }
+
+    .lightbox-counter {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: #786D67;
+    }
+
+    /* =========================================================================
+       14. KEYFRAMES & REDUCED MOTION ACCESSIBILITY
+    ========================================================================= */
+    @keyframes sealPulse {
+      0%, 100% { transform: translate(-50%, -50%) scale(1); }
+      50% { transform: translate(-50%, -50%) scale(1.06); }
+    }
+
+    @keyframes eqBar {
+      0%, 100% { height: 4px; }
+      50% { height: 14px; }
+    }
+
+    @keyframes bounceDown {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(5px); }
+    }
+
+    @keyframes floatGentle {
+      0%, 100% { transform: translateY(0) rotate(0deg); }
+      50% { transform: translateY(-10px) rotate(6deg); }
+    }
+
+    @keyframes flameFlicker {
+      0% { transform: scale(1) rotate(-2deg); }
+      50% { transform: scale(1.06, 0.95) rotate(2deg); }
+      100% { transform: scale(0.96, 1.07) rotate(-1deg); }
+    }
+
+    @keyframes smokeFade {
+      0% { opacity: 0.75; transform: translateY(0) scale(0.9); }
+      100% { opacity: 0; transform: translateY(-22px) scale(1.35); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+      [data-reveal] {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  </style>
+</head>
+<body class="is-locked">
+
+  <!-- Canvas Confetti Ringan -->
+  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+  <!-- Elemen Audio HTML5 (Digunakan otomatis jika config.music.url diisi file MP3/OGG klien) -->
+  <audio id="bg-audio" loop preload="none"></audio>
+
+  <!-- =========================================================================
+       DEMO PREVIEW BAR (Otomatis hilang saat config.demoMode = false)
+  ========================================================================= -->
+  <aside class="demo-bar" id="demo-bar" aria-label="Pratinjau Tema & Pola Premium" hidden>
+    <div class="demo-group" role="group" aria-label="Pilih Tema Warna">
+      <span class="demo-label">Tema:</span>
+      <button type="button" class="demo-chip is-active" data-demo-theme="warm-peach">
+        <span class="swatch" style="background:#E06D53"></span>Peach
+      </button>
+      <button type="button" class="demo-chip" data-demo-theme="matcha-cream">
+        <span class="swatch" style="background:#5B8258"></span>Matcha
+      </button>
+      <button type="button" class="demo-chip" data-demo-theme="sky-confetti">
+        <span class="swatch" style="background:#3B7DD8"></span>Sky
+      </button>
+      <button type="button" class="demo-chip" data-demo-theme="lavender-dream">
+        <span class="swatch" style="background:#7E57C2"></span>Lavender
+      </button>
+      <button type="button" class="demo-chip" data-demo-theme="midnight-sparkle">
+        <span class="swatch" style="background:#131624"></span>Midnight
+      </button>
+    </div>
+
+    <div class="demo-group" role="group" aria-label="Pilih Pola Latar">
+      <span class="demo-label">Pola:</span>
+      <button type="button" class="demo-chip is-active" data-demo-pattern="polka">Polka</button>
+      <button type="button" class="demo-chip" data-demo-pattern="grid">Grid</button>
+      <button type="button" class="demo-chip" data-demo-pattern="solid">Solid</button>
+    </div>
+  </aside>
+
+  <!-- =========================================================================
+       SECTION 0: INTERACTIVE ENVELOPE GATE (AUDIO & CONFETTI TRIGGER)
+  ========================================================================= -->
+  <section class="envelope-gate" id="envelope-gate" aria-label="Amplop Kado Ulang Tahun">
+    <p class="gate-kicker" id="gate-kicker">Special Delivery</p>
+    <h1 class="gate-title" id="gate-title">Ada kado kecil yang menunggu untuk dibuka</h1>
+
+    <div
+      class="envelope-scene"
+      id="envelope-scene"
+      role="button"
+      tabindex="0"
+      aria-label="Ketuk amplop untuk membuka kado dan menyalakan musik"
+    >
+      <div class="envelope-box">
+        <div class="envelope-letter-peek" aria-hidden="true">
+          <span class="peek-label">Happy Birthday!</span>
+          <span class="peek-name" id="peek-name">Nabila Putri</span>
+        </div>
+        <div class="envelope-pocket" aria-hidden="true"></div>
+        <div class="envelope-front-tag" id="envelope-front-tag">Untuk: Nabila Putri</div>
+        <div class="envelope-flap" aria-hidden="true"></div>
+        <div class="wax-seal" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <div class="gate-actions">
+      <button type="button" class="btn-primary" id="open-with-music-btn">
+        <span id="gate-btn-label">Buka Amplop &amp; Putar Musik</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M9 18V5l12-2v13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          <circle cx="6" cy="18" r="3" stroke="currentColor" stroke-width="2" />
+          <circle cx="18" cy="16" r="3" stroke="currentColor" stroke-width="2" />
+        </svg>
+      </button>
+
+      <button type="button" class="btn-link-subtle" id="open-silent-btn">
+        Buka tanpa musik
+      </button>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       FLOATING AUDIO CONTROL PILL (Play / Pause)
+  ========================================================================= -->
+  <button
+    type="button"
+    class="audio-pill"
+    id="audio-pill"
+    aria-label="Putar atau jeda musik latar"
+    aria-pressed="false"
+    hidden
+  >
+    <span class="audio-bars" aria-hidden="true">
+      <span></span><span></span><span></span>
+    </span>
+    <span id="audio-pill-label">Putar Musik</span>
+  </button>
+
+  <!-- =========================================================================
+       MAIN SCRAPBOOK EXPERIENCE
+  ========================================================================= -->
+  <main class="scrapbook-main" id="scrapbook-main" aria-hidden="true">
+
+    <!-- SECTION 1: HERO CELEBRATION -->
+    <section class="section hero-section" id="hero">
+      <!-- Ornamen Sparkle Halus -->
+      <svg class="floating-sparkle" style="top:18%; left:8%; width:26px;" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M12 2L14.2 9.8L22 12L14.2 14.2L12 22L9.8 14.2L2 12L9.8 9.8L12 2Z" />
+      </svg>
+      <svg class="floating-sparkle" style="top:24%; right:10%; width:18px; animation-delay:1.5s;" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M12 2L14.2 9.8L22 12L14.2 14.2L12 22L9.8 14.2L2 12L9.8 9.8L12 2Z" />
+      </svg>
+
+      <div class="container container-narrow">
+        <div class="hero-pill" id="hero-pill">✦ Happy 22nd Birthday ✦</div>
+        <h2 class="hero-name" id="hero-name">Nabila Putri</h2>
+        <p class="hero-date" id="hero-date">12 Oktober 2026</p>
+
+        <div class="hero-photo-wrap" id="hero-photo-wrap">
+          <div class="washi-tape" aria-hidden="true"></div>
+          <div class="hero-photo-frame">
+            <img id="hero-photo" src="" alt="" decoding="async" />
+          </div>
+        </div>
+
+        <p class="hero-tagline" id="hero-tagline">“Semoga hari ini sehangat senyummu.”</p>
+
+        <a href="#gallery" class="scroll-cue">
+          <span>Gulir ke album kenangan</span>
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- SECTION 2: POLAROID MEMORY GALLERY -->
+    <section class="section" id="gallery">
+      <div class="container">
+        <header class="section-header" data-reveal>
+          <p class="section-eyebrow" id="gallery-eyebrow">Memory Lane</p>
+          <h3 class="section-title" id="gallery-title">Momen-Momen Favorit Kita</h3>
+          <p class="section-subtitle" id="gallery-subtitle">
+            Beberapa potongan kenangan kecil yang selalu bikin tersenyum tiap kali dilihat lagi.
+          </p>
+        </header>
+
+        <div class="gallery-track" id="gallery-track" data-reveal aria-label="Galeri Foto Polaroid">
+          <!-- Polaroid Cards dirender otomatis dari BIRTHDAY_CONFIG.gallery -->
+        </div>
+
+        <p class="gallery-hint" data-reveal>Ketuk foto mana saja untuk memperbesar &amp; membaca catatannya</p>
+      </div>
+    </section>
+
+    <!-- SECTION 3: HEARTFELT LETTER CARD -->
+    <section class="section" id="letter">
+      <div class="container container-narrow">
+        <header class="section-header" data-reveal>
+          <p class="section-eyebrow" id="letter-eyebrow">Personal Note</p>
+          <h3 class="section-title" id="letter-title">Sepucuk Surat Untukmu</h3>
+        </header>
+
+        <article class="letter-card" data-reveal>
+          <div class="washi-tape-top" aria-hidden="true"></div>
+
+          <blockquote class="letter-quote" id="letter-quote">
+            <!-- Highlight quote dirender dari config -->
+          </blockquote>
+
+          <p class="letter-salutation" id="letter-salutation">Hai Nabila,</p>
+
+          <div class="letter-body" id="letter-body">
+            <!-- Paragraf surat dirender dari config -->
+          </div>
+
+          <div class="letter-signoff">
+            <span class="letter-signoff-label" id="letter-signoff-label">Dengan penuh sayang,</span>
+            <span class="letter-signoff-name" id="letter-signoff-name">Raka Pratama</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 4: SURPRISE — INTERACTIVE "MAKE A WISH" CAKE -->
+    <section class="section" id="surprise">
+      <div class="container container-narrow">
+        <header class="section-header" data-reveal>
+          <p class="section-eyebrow" id="surprise-eyebrow">Make a Wish</p>
+          <h3 class="section-title" id="surprise-title">Saatnya Membuat Harapan!</h3>
+          <p class="section-subtitle" id="surprise-subtitle">
+            Pejamkan mata sejenak, ucapkan doa terbaikmu, lalu ketuk lilin atau tombol di bawah untuk meniupnya.
+          </p>
+        </header>
+
+        <div class="surprise-card" data-reveal>
+          <div class="cake-stage">
+            <!-- Ilustrasi SVG Kue Ulang Tahun Interaktif (3 Lilin Dapat Ditiup) -->
+            <svg class="cake-svg" viewBox="0 0 260 215" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Kue ulang tahun dengan tiga lilin menyala">
+              <!-- Piring Kue -->
+              <ellipse cx="130" cy="196" rx="108" ry="13" fill="var(--bg-highlight)" />
+              <ellipse cx="130" cy="192" rx="96" ry="9" fill="var(--border-soft)" />
+
+              <!-- Layer Bawah Kue -->
+              <rect x="46" y="132" width="168" height="58" rx="14" fill="var(--envelope-flap)" />
+              <path d="M46 146C46 138 52 132 60 132H200C208 132 214 138 214 146V151C204 158 194 145 184 152C174 159 164 146 154 153C144 160 134 146 124 153C114 160 104 146 94 153C84 160 74 146 64 152C56 157 50 154 46 151V146Z" fill="var(--bg-surface)" opacity="0.92" />
+
+              <!-- Layer Atas Kue -->
+              <rect x="70" y="92" width="120" height="44" rx="12" fill="var(--accent)" opacity="0.88" />
+              <path d="M70 104C70 97 75 92 82 92H178C185 92 190 97 190 104V109C182 115 174 104 166 110C158 116 150 105 142 111C134 117 126 105 118 111C110 117 102 105 94 110C86 115 78 106 70 109V104Z" fill="#FFFDF9" />
+
+              <!-- Hiasan Sprinkle Kecil -->
+              <circle cx="96" cy="100" r="2.5" fill="var(--accent)" />
+              <circle cx="130" cy="99" r="2.5" fill="#F2B84B" />
+              <circle cx="164" cy="100" r="2.5" fill="var(--accent)" />
+              <circle cx="88" cy="166" r="3" fill="var(--accent)" opacity="0.55" />
+              <circle cx="130" cy="170" r="3" fill="var(--accent)" opacity="0.55" />
+              <circle cx="172" cy="166" r="3" fill="var(--accent)" opacity="0.55" />
+
+              <!-- LILIN 1 (Kiri) -->
+              <g class="candle-group" data-candle="0" tabindex="0" role="button" aria-label="Tiup lilin pertama">
+                <rect x="92" y="54" width="12" height="38" rx="4" fill="#FFF8EE" stroke="var(--border-soft)" />
+                <path d="M92 64L104 60M92 74L104 70M92 84L104 80" stroke="var(--accent)" stroke-width="2" opacity="0.6" />
+                <line x1="98" y1="54" x2="98" y2="48" stroke="#4A3F3B" stroke-width="2" stroke-linecap="round" />
+                <circle class="candle-glow" cx="98" cy="36" r="14" fill="#FFCB57" opacity="0.25" />
+                <path class="candle-flame" d="M98 22C98 22 106 31 106 38C106 42.4 102.4 46 98 46C93.6 46 90 42.4 90 38C90 31 98 22 98 22Z" fill="#FF9F2E" />
+                <path class="candle-flame" d="M98 30C98 30 102 35 102 39C102 41.2 100.2 43 98 43C95.8 43 94 41.2 94 39C94 35 98 30 98 30Z" fill="#FFF2A6" />
+                <path class="candle-smoke" d="M98 44C95 38 102 33 98 26" stroke="var(--text-muted)" stroke-width="2" stroke-linecap="round" />
+              </g>
+
+              <!-- LILIN 2 (Tengah) -->
+              <g class="candle-group" data-candle="1" tabindex="0" role="button" aria-label="Tiup lilin kedua">
+                <rect x="124" y="46" width="12" height="46" rx="4" fill="#FFF8EE" stroke="var(--border-soft)" />
+                <path d="M124 58L136 54M124 68L136 64M124 78L136 74" stroke="var(--accent)" stroke-width="2" opacity="0.6" />
+                <line x1="130" y1="46" x2="130" y2="40" stroke="#4A3F3B" stroke-width="2" stroke-linecap="round" />
+                <circle class="candle-glow" cx="130" cy="28" r="15" fill="#FFCB57" opacity="0.28" />
+                <path class="candle-flame" d="M130 14C130 14 138 23 138 30C138 34.4 134.4 38 130 38C125.6 38 122 34.4 122 30C122 23 130 14 130 14Z" fill="#FF9F2E" />
+                <path class="candle-flame" d="M130 22C130 22 134 27 134 31C134 33.2 132.2 35 130 35C127.8 35 126 33.2 126 31C126 27 130 22 130 22Z" fill="#FFF2A6" />
+                <path class="candle-smoke" d="M130 36C127 30 134 25 130 18" stroke="var(--text-muted)" stroke-width="2" stroke-linecap="round" />
+              </g>
+
+              <!-- LILIN 3 (Kanan) -->
+              <g class="candle-group" data-candle="2" tabindex="0" role="button" aria-label="Tiup lilin ketiga">
+                <rect x="156" y="54" width="12" height="38" rx="4" fill="#FFF8EE" stroke="var(--border-soft)" />
+                <path d="M156 64L168 60M156 74L168 70M156 84L168 80" stroke="var(--accent)" stroke-width="2" opacity="0.6" />
+                <line x1="162" y1="54" x2="162" y2="48" stroke="#4A3F3B" stroke-width="2" stroke-linecap="round" />
+                <circle class="candle-glow" cx="162" cy="36" r="14" fill="#FFCB57" opacity="0.25" />
+                <path class="candle-flame" d="M162 22C162 22 170 31 170 38C170 42.4 166.4 46 162 46C157.6 46 154 42.4 154 38C154 31 162 22 162 22Z" fill="#FF9F2E" />
+                <path class="candle-flame" d="M162 30C162 30 166 35 166 39C166 41.2 164.2 43 162 43C159.8 43 158 41.2 158 39C158 35 162 30 162 30Z" fill="#FFF2A6" />
+                <path class="candle-smoke" d="M162 44C159 38 166 33 162 26" stroke="var(--text-muted)" stroke-width="2" stroke-linecap="round" />
+              </g>
+            </svg>
+          </div>
+
+          <p class="cake-status" id="cake-status" aria-live="polite">
+            3 lilin menyala — ketuk tiap lilin atau tekan tombol di bawah
+          </p>
+
+          <div class="cake-controls">
+            <button type="button" class="btn-primary" id="blow-all-btn">
+              <span>Tiup Semua Lilin</span>
+              <span aria-hidden="true">🎂</span>
+            </button>
+            <button type="button" class="btn-secondary" id="relight-btn" hidden>
+              <span>Nyalakan Lagi</span>
+            </button>
+          </div>
+
+          <!-- Kartu Kejutan Tersembunyi (Muncul Setelah Lilin Padam) -->
+          <div class="secret-reveal" id="secret-reveal" aria-hidden="true">
+            <span class="secret-badge" id="secret-badge">✦ Pesan Rahasia Terbuka ✦</span>
+            <h4 class="secret-title" id="secret-title">Semoga Semua Doamu Terkabul!</h4>
+            <p class="secret-text" id="secret-text"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: CLOSING & REPLAY -->
+    <footer class="section closing-section">
+      <div class="container container-narrow" data-reveal>
+        <h3 class="closing-note" id="closing-note">Terima kasih sudah hadir di dunia ini.</h3>
+        <p class="closing-sub" id="closing-sub">
+          Simpan tautan ini kapan pun kamu butuh pengingat betapa berharganya dirimu.
+        </p>
+
+        <button type="button" class="btn-secondary" id="replay-all-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M3 12a9 9 0 1 0 2.64-6.36L3 8M3 3v5h5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span>Tutup &amp; Putar Ulang Amplop</span>
+        </button>
+
+        <p class="footer-credit" id="footer-credit"></p>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- =========================================================================
+       QUICK-ZOOM LIGHTBOX MODAL (POLAROID GALLERY)
+  ========================================================================= -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" aria-hidden="true">
+    <div class="lightbox-card">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Tutup foto">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+        </svg>
+      </button>
+
+      <img class="lightbox-img" id="lightbox-img" src="" alt="" />
+
+      <div class="lightbox-meta">
+        <p class="lightbox-caption" id="lightbox-caption"></p>
+        <p class="lightbox-story" id="lightbox-story"></p>
+
+        <div class="lightbox-nav">
+          <button type="button" class="lightbox-nav-btn" id="lightbox-prev">← Sebelumnya</button>
+          <span class="lightbox-counter" id="lightbox-counter">1 / 6</span>
+          <button type="button" class="lightbox-nav-btn" id="lightbox-next">Berikutnya →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       KONFIGURASI PELANGGAN (SINGLE SOURCE OF TRUTH)
+       Admin HANYA perlu mengedit objek BIRTHDAY_CONFIG ini untuk setiap order
+       baru (estimasi pengerjaan 15–20 menit termasuk kompresi foto .webp).
+  ========================================================================= -->
+  <script id="birthday-config">
+    window.BIRTHDAY_CONFIG = {
+      // Ubah ke `false` saat siap dikirim ke pelanggan
+      demoMode: true,
+
+      // 5 Preset Tema Terkurasi:
+      // "warm-peach" | "matcha-cream" | "sky-confetti" | "lavender-dream" | "midnight-sparkle"
+      theme: "warm-peach",
+
+      // 3 Pilihan Pola Latar Belakang:
+      // "polka" | "grid" | "solid"
+      pattern: "polka",
+
+      // Opsional: Kode hex (contoh "#D95D78") untuk menimpa warna aksen utama.
+      // Biarkan kosong ("") agar memakai harmoni warna bawaan preset.
+      customAccent: "",
+
+      // Identitas Utama
+      recipientName: "Nabila Putri",
+      senderName: "Raka Pratama",
+      dateText: "12 Oktober 2026",
+      occasionBadge: "Happy 22nd Birthday",
+
+      // Bagian 0: Amplop Pembuka
+      gate: {
+        kicker: "Special Delivery",
+        title: "Ada kado kecil yang menunggu untuk dibuka",
+        buttonLabel: "Buka Amplop & Putar Musik"
+      },
+
+      // Pengaturan Musik Latar
+      // Tips Produksi:
+      // - Isi `url` dengan path file lokal (misal "./assets/music.mp3") untuk lagu klien.
+      // - Biarkan `url: ""` untuk otomatis memakai melodi Music Box bawaan (ringan, bebas hak cipta, bekerja offline!).
+      // - Set `enabled: false` jika klien tidak menginginkan musik sama sekali.
+      music: {
+        enabled: true,
+        url: "",
+        title: "Music Box Lullaby",
+        volume: 0.45
+      },
+
+      // Bagian 1: Hero Celebration
+      hero: {
+        photoUrl: "https://images.unsplash.com/photo-1513201099705-a9746e1e201f?auto=format&fit=crop&w=600&q=80",
+        photoAlt: "Potret spesial Nabila Putri",
+        tagline: "“Semoga hari ini sehangat senyummu yang selalu menenangkan.”"
+      },
+
+      // Bagian 2: Galeri Foto Polaroid (Disarankan 4–8 foto, format .webp < 250KB)
+      gallery: {
+        eyebrow: "Memory Lane",
+        title: "Momen-Momen Favorit Kita",
+        subtitle: "Potongan kecil dari hari-hari biasa yang entah kenapa selalu jadi luar biasa saat bersamamu.",
+        items: [
+          {
+            url: "https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=600&q=80",
+            caption: "Kopi sore & obrolan panjang",
+            date: "Maret 2025",
+            story: "Salah satu sore paling santai di mana kita cuma duduk ngobrol tiga jam tanpa sadar waktu berjalan begitu cepat."
+          },
+          {
+            url: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=80",
+            caption: "Menunggu senja di pantai",
+            date: "Juni 2025",
+            story: "Angin laut, suara ombak, dan tawa yang rasanya pengen diulang lagi tahun ini."
+          },
+          {
+            url: "https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=600&q=80",
+            caption: "Merayakan pencapaian kecil",
+            date: "Agustus 2025",
+            story: "Ingat betapa leganya hari itu setelah semua kerja kerasmu terbayar tuntas."
+          },
+          {
+            url: "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?auto=format&fit=crop&w=600&q=80",
+            caption: "Kue manis di akhir pekan",
+            date: "November 2025",
+            story: "Bukti nyata kalau hari yang melelahkan selalu bisa diselamatkan oleh sepotong kue enak."
+          },
+          {
+            url: "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=600&q=80",
+            caption: "Jalan-jalan tanpa rencana",
+            date: "Februari 2026",
+            story: "Perjalanan paling spontan yang justru melahirkan paling banyak cerita seru."
+          },
+          {
+            url: "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=600&q=80",
+            caption: "Hari spesialmu hari ini!",
+            date: "12 Oktober 2026",
+            story: "Selamat bertambah usia! Siap mengukir lebih banyak halaman baru di tahun ini."
+          }
+        ]
+      },
+
+      // Bagian 3: Surat Ucapan Personal
+      letter: {
+        eyebrow: "Personal Note",
+        title: "Sepucuk Surat Untukmu",
+        highlightQuote: "“Terima kasih sudah menjadi versi dirimu yang hangat, jujur, dan selalu membawa warna di setiap ruangan yang kamu masuki.”",
+        salutation: "Selamat ulang tahun ke-22, Bil!",
+        paragraphs: [
+          "Rasanya baru kemarin kita membicarakan banyak rencana kecil sambil tertawa, dan hari ini kamu sudah melangkah sejauh ini dengan begitu anggun.",
+          "Di usia yang baru ini, aku berharap kamu selalu diberi ruang untuk bernapas lega, kesehatan yang terjaga, serta keberanian untuk mengejar hal-hal yang benar-benar membuat hatimu berbinar.",
+          "Kalau suatu hari langkahmu terasa sedikit berat, ingatlah bahwa kamu tidak pernah berjalan sendirian. Akan selalu ada orang-orang yang bangga melihatmu bertumbuh—dan aku salah satunya."
+        ],
+        signoffLabel: "Dengan hangat & doa terbaik,"
+      },
+
+      // Bagian 4: Surprise — Kue Interaktif & Pesan Rahasia
+      surprise: {
+        eyebrow: "Make a Wish",
+        title: "Saatnya Membuat Harapan!",
+        subtitle: "Pejamkan mata sebentar, simpan satu doa terbaikmu, lalu ketuk lilin di kue untuk meniupnya.",
+        secretBadge: "✦ Kejutan Terbuka ✦",
+        secretTitle: "Harapanmu Sudah Terkirim ke Langit ✨",
+        secretMessage: "Psst... kado fisikmu sudah menunggu nanti sore ya! Siapkan waktu luang pukul 18.30, kita makan malam di tempat favoritmu—semua sudah aku siapkan."
+      },
+
+      // Bagian 5: Penutup & Footer
+      closing: {
+        headline: "Terima kasih sudah hadir dan membuat dunia terasa lebih hangat.",
+        subtext: "Semoga tahun ke-22 ini jadi bab paling bahagia untukmu, Nabila.",
+        footerText: "Dirangkai khusus untuk merayakan hari ulang tahunmu."
+      }
+    };
+  </script>
+
+  <!-- =========================================================================
+       APPLICATION ENGINE (MODULAR VANILLA JAVASCRIPT)
+       Mencakup: Theme Engine, Audio Engine (MP3 + WebAudio Music Box Fallback),
+       Canvas Confetti, Polaroid Lightbox, Interactive Cake, & Scroll Reveal.
+  ========================================================================= -->
+  <script>
+    (function () {
+      'use strict';
+
+      const THEME_META_COLORS = {
+        'warm-peach': '#FFF7F2',
+        'matcha-cream': '#F4F7F0',
+        'sky-confetti': '#F2F7FC',
+        'lavender-dream': '#F8F4FC',
+        'midnight-sparkle': '#131624'
+      };
+
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      /**
+       * Membuat placeholder SVG lokal jika sebuah foto gagal dimuat (anti-broken image).
+       * @param {string} label
+       * @returns {string}
+       */
+      function createFallbackPhotoSVG(label) {
+        const safeLabel = (label || 'Kenangan').replace(/[<>&"']/g, '');
+        const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="480" height="500" viewBox="0 0 480 500">
+          <rect width="480" height="500" fill="#F4EBE4"/>
+          <circle cx="240" cy="210" r="54" fill="#E6D5C7"/>
+          <path d="M160 325 Q240 250 320 325 L320 365 L160 365 Z" fill="#DEC7B5"/>
+          <text x="240" y="420" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#8C7668">${safeLabel}</text>
+        </svg>`;
+        return 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg);
+      }
+
+      /**
+       * Menghitung warna teks kontras otomatis jika admin mengisi customAccent.
+       */
+      function getContrastColor(hex) {
+        const clean = hex.replace('#', '');
+        if (!/^[0-9A-Fa-f]{6}$/.test(clean)) return '#FFFFFF';
+        const r = parseInt(clean.substring(0, 2), 16);
+        const g = parseInt(clean.substring(2, 4), 16);
+        const b = parseInt(clean.substring(4, 6), 16);
+        const lum = (0.299 * r + 0.587 * g + 0.114 * b) / 255;
+        return lum > 0.62 ? '#1E1B18' : '#FFFFFF';
+      }
+
+      /* =======================================================================
+         MODULE 1: THEME & PATTERN ENGINE
+      ======================================================================= */
+      function applyVisualSettings(theme, pattern, customAccent) {
+        const validThemes = Object.keys(THEME_META_COLORS);
+        const safeTheme = validThemes.includes(theme) ? theme : 'warm-peach';
+        const safePattern = ['polka', 'grid', 'solid'].includes(pattern) ? pattern : 'polka';
+
+        document.documentElement.setAttribute('data-theme', safeTheme);
+        document.documentElement.setAttribute('data-pattern', safePattern);
+
+        const metaTheme = document.getElementById('meta-theme-color');
+        if (metaTheme) metaTheme.setAttribute('content', THEME_META_COLORS[safeTheme]);
+
+        if (customAccent && /^#[0-9A-Fa-f]{6}$/.test(customAccent.trim())) {
+          const acc = customAccent.trim();
+          document.documentElement.style.setProperty('--accent', acc);
+          document.documentElement.style.setProperty('--accent-hover', acc);
+          document.documentElement.style.setProperty('--accent-contrast', getContrastColor(acc));
+        } else {
+          document.documentElement.style.removeProperty('--accent');
+          document.documentElement.style.removeProperty('--accent-hover');
+          document.documentElement.style.removeProperty('--accent-contrast');
+        }
+      }
+
+      /* =======================================================================
+         MODULE 2: LIGHTWEIGHT CANVAS CONFETTI (AUTO-STOP, ZERO IDLE CPU)
+      ======================================================================= */
+      const Confetti = (function () {
+        const canvas = document.getElementById('confetti-canvas');
+        const ctx = canvas ? canvas.getContext('2d') : null;
+        let particles = [];
+        let rafId = null;
+
+        function resize() {
+          if (!canvas) return;
+          const dpr = Math.min(window.devicePixelRatio || 1, 2);
+          canvas.width = Math.floor(window.innerWidth * dpr);
+          canvas.height = Math.floor(window.innerHeight * dpr);
+          if (ctx) ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        }
+
+        window.addEventListener('resize', resize);
+        resize();
+
+        function getPalette() {
+          const style = getComputedStyle(document.documentElement);
+          const accent = style.getPropertyValue('--accent').trim() || '#E06D53';
+          return [accent, '#F4C95D', '#F39C82', '#7FB3A8', '#B89AD9', '#FFFFFF'];
+        }
+
+        function burst(count) {
+          if (!ctx || prefersReducedMotion) return;
+          resize();
+
+          const colors = getPalette();
+          const w = window.innerWidth;
+          const h = window.innerHeight;
+          const total = Math.min(count || 65, 90);
+
+          for (let i = 0; i < total; i++) {
+            const angle = -Math.PI / 2 + (Math.random() - 0.5) * 1.45;
+            const speed = 5 + Math.random() * 8;
+            particles.push({
+              x: w * (0.25 + Math.random() * 0.5),
+              y: h * 0.45,
+              vx: Math.cos(angle) * speed + (Math.random() - 0.5) * 2.5,
+              vy: Math.sin(angle) * speed - Math.random() * 3,
+              size: 5 + Math.random() * 5,
+              color: colors[i % colors.length],
+              rot: Math.random() * Math.PI * 2,
+              vRot: (Math.random() - 0.5) * 0.18,
+              alpha: 1,
+              shape: i % 3 === 0 ? 'circle' : 'rect'
+            });
+          }
+
+          if (!rafId) {
+            rafId = requestAnimationFrame(tick);
+          }
+        }
+
+        function tick() {
+          if (!ctx || !canvas) return;
+          const w = window.innerWidth;
+          const h = window.innerHeight;
+          ctx.clearRect(0, 0, w, h);
+
+          for (let i = particles.length - 1; i >= 0; i--) {
+            const p = particles[i];
+            p.vy += 0.18; // gravitasi lembut
+            p.vx *= 0.99;
+            p.x += p.vx;
+            p.y += p.vy;
+            p.rot += p.vRot;
+            p.alpha -= 0.0085;
+
+            if (p.alpha <= 0 || p.y > h + 30) {
+              particles.splice(i, 1);
+              continue;
+            }
+
+            ctx.save();
+            ctx.globalAlpha = Math.max(0, p.alpha);
+            ctx.translate(p.x, p.y);
+            ctx.rotate(p.rot);
+            ctx.fillStyle = p.color;
+
+            if (p.shape === 'circle') {
+              ctx.beginPath();
+              ctx.arc(0, 0, p.size * 0.45, 0, Math.PI * 2);
+              ctx.fill();
+            } else {
+              ctx.fillRect(-p.size / 2, -p.size / 3, p.size, p.size * 0.62);
+            }
+            ctx.restore();
+          }
+
+          if (particles.length > 0) {
+            rafId = requestAnimationFrame(tick);
+          } else {
+            ctx.clearRect(0, 0, w, h);
+            rafId = null;
+          }
+        }
+
+        return { burst };
+      })();
+
+      /* =======================================================================
+         MODULE 3: HYBRID AUDIO ENGINE
+         - Jika config.music.url diisi -> memutar file audio MP3/OGG dengan fade-in.
+         - Jika config.music.url kosong -> memutar melodi Music Box "Happy Birthday"
+           yang lembut dan hangat melalui Web Audio API (tanpa butuh file eksternal).
+      ======================================================================= */
+      const AudioManager = (function () {
+        const audioEl = document.getElementById('bg-audio');
+        const pillBtn = document.getElementById('audio-pill');
+        const pillLabel = document.getElementById('audio-pill-label');
+
+        let config = { enabled: true, url: '', volume: 0.45, title: 'Musik' };
+        let isPlaying = false;
+        let useFileAudio = false;
+
+        // State Web Audio Music Box
+        let audioCtx = null;
+        let masterGain = null;
+        let melodyTimer = null;
+        let noteIndex = 0;
+
+        // Melodi "Happy Birthday" lembut dalam nada C Mayor (frekuensi Hz + durasi ketukan)
+        const MUSIC_BOX_NOTES = [
+          [392.00, 0.45], [392.00, 0.25], [440.00, 0.70], [392.00, 0.70], [523.25, 0.70], [493.88, 1.30],
+          [392.00, 0.45], [392.00, 0.25], [440.00, 0.70], [392.00, 0.70], [587.33, 0.70], [523.25, 1.30],
+          [392.00, 0.45], [392.00, 0.25], [783.99, 0.70], [659.25, 0.70], [523.25, 0.70], [493.88, 0.70], [440.00, 1.20],
+          [698.46, 0.45], [698.46, 0.25], [659.25, 0.70], [523.25, 0.70], [587.33, 0.70], [523.25, 1.65]
+        ];
+
+        function init(musicCfg) {
+          config = { ...config, ...(musicCfg || {}) };
+          useFileAudio = Boolean(config.url && config.url.trim());
+
+          if (!config.enabled) {
+            if (pillBtn) pillBtn.hidden = true;
+            return;
+          }
+
+          if (useFileAudio && audioEl) {
+            audioEl.src = config.url.trim();
+            audioEl.volume = 0;
+          }
+
+          if (pillBtn) {
+            pillBtn.addEventListener('click', toggle);
+          }
+        }
+
+        function syncPillUI() {
+          if (!pillBtn || !config.enabled) return;
+          pillBtn.hidden = false;
+          pillBtn.classList.toggle('is-playing', isPlaying);
+          pillBtn.setAttribute('aria-pressed', String(isPlaying));
+          if (pillLabel) {
+            pillLabel.textContent = isPlaying ? 'Jeda Musik' : 'Putar Musik';
+          }
+        }
+
+        function playMusicBoxNote(freq, durationSec) {
+          if (!audioCtx || !masterGain) return;
+          const now = audioCtx.currentTime;
+
+          // Kombinasi sine + triangle ringan menghasilkan timbre music box yang hangat
+          const osc1 = audioCtx.createOscillator();
+          const osc2 = audioCtx.createOscillator();
+          const noteGain = audioCtx.createGain();
+
+          osc1.type = 'sine';
+          osc1.frequency.setValueAtTime(freq, now);
+
+          osc2.type = 'triangle';
+          osc2.frequency.setValueAtTime(freq * 2, now);
+
+          const harmonicGain = audioCtx.createGain();
+          harmonicGain.gain.setValueAtTime(0.08, now);
+
+          noteGain.gain.setValueAtTime(0.0001, now);
+          noteGain.gain.exponentialRampToValueAtTime(0.32, now + 0.025);
+          noteGain.gain.exponentialRampToValueAtTime(0.0008, now + Math.max(durationSec * 1.45, 0.55));
+
+          osc1.connect(noteGain);
+          osc2.connect(harmonicGain);
+          harmonicGain.connect(noteGain);
+          noteGain.connect(masterGain);
+
+          osc1.start(now);
+          osc2.start(now);
+          osc1.stop(now + Math.max(durationSec * 1.5, 0.6));
+          osc2.stop(now + Math.max(durationSec * 1.5, 0.6));
+        }
+
+        function scheduleNextNote() {
+          if (!isPlaying) return;
+          const [freq, dur] = MUSIC_BOX_NOTES[noteIndex];
+          playMusicBoxNote(freq, dur);
+          noteIndex = (noteIndex + 1) % MUSIC_BOX_NOTES.length;
+          melodyTimer = setTimeout(scheduleNextNote, dur * 860);
+        }
+
+        function startMusicBox() {
+          const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+          if (!AudioContextClass) return;
+
+          if (!audioCtx) {
+            audioCtx = new AudioContextClass();
+            masterGain = audioCtx.createGain();
+            masterGain.gain.setValueAtTime(0.001, audioCtx.currentTime);
+            masterGain.connect(audioCtx.destination);
+          }
+
+          if (audioCtx.state === 'suspended') {
+            audioCtx.resume();
+          }
+
+          const targetVol = Math.min(Math.max(config.volume || 0.45, 0.1), 0.8);
+          masterGain.gain.cancelScheduledValues(audioCtx.currentTime);
+          masterGain.gain.setTargetAtTime(targetVol, audioCtx.currentTime, 0.35);
+
+          clearTimeout(melodyTimer);
+          scheduleNextNote();
+        }
+
+        function stopMusicBox() {
+          clearTimeout(melodyTimer);
+          if (audioCtx && masterGain) {
+            masterGain.gain.cancelScheduledValues(audioCtx.currentTime);
+            masterGain.gain.setTargetAtTime(0.0001, audioCtx.currentTime, 0.15);
+          }
+        }
+
+        function fadeInHtmlAudio() {
+          if (!audioEl) return;
+          const target = Math.min(Math.max(config.volume || 0.45, 0.1), 1);
+          audioEl.volume = 0;
+          const step = target / 15;
+          const timer = setInterval(() => {
+            if (!isPlaying || !audioEl) {
+              clearInterval(timer);
+              return;
+            }
+            const nextVol = Math.min(audioEl.volume + step, target);
+            audioEl.volume = nextVol;
+            if (nextVol >= target) clearInterval(timer);
+          }, 80);
+        }
+
+        function play() {
+          if (!config.enabled || isPlaying) {
+            syncPillUI();
+            return;
+          }
+
+          isPlaying = true;
+          if (useFileAudio && audioEl) {
+            audioEl.play().then(() => {
+              fadeInHtmlAudio();
+              syncPillUI();
+            }).catch(() => {
+              // Fallback otomatis ke Music Box jika file audio gagal dimuat
+              useFileAudio = false;
+              startMusicBox();
+              syncPillUI();
+            });
+          } else {
+            startMusicBox();
+            syncPillUI();
+          }
+        }
+
+        function pause() {
+          if (!isPlaying) {
+            syncPillUI();
+            return;
+          }
+          isPlaying = false;
+          if (useFileAudio && audioEl) {
+            audioEl.pause();
+          } else {
+            stopMusicBox();
+          }
+          syncPillUI();
+        }
+
+        function toggle() {
+          if (isPlaying) pause();
+          else play();
+        }
+
+        function showControl() {
+          if (config.enabled) syncPillUI();
+        }
+
+        function hideControl() {
+          if (pillBtn) pillBtn.hidden = true;
+        }
+
+        return { init, play, pause, toggle, showControl, hideControl };
+      })();
+
+      /* =======================================================================
+         MODULE 4: POLAROID GALLERY & LIGHTBOX
+      ======================================================================= */
+      const GalleryModule = (function () {
+        let items = [];
+        let activeIndex = 0;
+
+        const lightbox = document.getElementById('lightbox');
+        const lbImg = document.getElementById('lightbox-img');
+        const lbCaption = document.getElementById('lightbox-caption');
+        const lbStory = document.getElementById('lightbox-story');
+        const lbCounter = document.getElementById('lightbox-counter');
+        const closeBtn = document.getElementById('lightbox-close');
+        const prevBtn = document.getElementById('lightbox-prev');
+        const nextBtn = document.getElementById('lightbox-next');
+
+        function render(galleryItems) {
+          items = Array.isArray(galleryItems) ? galleryItems : [];
+          const track = document.getElementById('gallery-track');
+          if (!track) return;
+          track.innerHTML = '';
+
+          items.forEach((item, idx) => {
+            const card = document.createElement('button');
+            card.type = 'button';
+            card.className = 'polaroid-card';
+            card.setAttribute('aria-label', `Lihat foto: ${item.caption || 'Kenangan ' + (idx + 1)}`);
+
+            const tape = document.createElement('span');
+            tape.className = 'polaroid-tape';
+            tape.setAttribute('aria-hidden', 'true');
+
+            const imgWrap = document.createElement('div');
+            imgWrap.className = 'polaroid-img-wrap';
+
+            const img = document.createElement('img');
+            img.src = item.url || createFallbackPhotoSVG(item.caption);
+            img.alt = item.caption || `Foto kenangan ${idx + 1}`;
+            img.loading = 'lazy';
+            img.decoding = 'async';
+            img.addEventListener('error', () => {
+              img.src = createFallbackPhotoSVG(item.caption);
+            }, { once: true });
+
+            imgWrap.appendChild(img);
+
+            const cap = document.createElement('p');
+            cap.className = 'polaroid-caption';
+            cap.textContent = item.caption || '';
+
+            const dt = document.createElement('p');
+            dt.className = 'polaroid-date';
+            dt.textContent = item.date || '';
+
+            card.append(tape, imgWrap, cap, dt);
+            card.addEventListener('click', () => openLightbox(idx));
+            track.appendChild(card);
+          });
+        }
+
+        function updateLightboxContent() {
+          const item = items[activeIndex];
+          if (!item || !lbImg) return;
+
+          lbImg.src = item.url || createFallbackPhotoSVG(item.caption);
+          lbImg.alt = item.caption || 'Foto kenangan';
+          lbImg.onerror = () => {
+            lbImg.src = createFallbackPhotoSVG(item.caption);
+          };
+          if (lbCaption) lbCaption.textContent = item.caption || '';
+          if (lbStory) lbStory.textContent = item.story || item.date || '';
+          if (lbCounter) lbCounter.textContent = `${activeIndex + 1} / ${items.length}`;
+        }
+
+        function openLightbox(index) {
+          if (!lightbox || items.length === 0) return;
+          activeIndex = index;
+          updateLightboxContent();
+          lightbox.classList.add('is-open');
+          lightbox.setAttribute('aria-hidden', 'false');
+          if (closeBtn) closeBtn.focus();
+        }
+
+        function closeLightbox() {
+          if (!lightbox) return;
+          lightbox.classList.remove('is-open');
+          lightbox.setAttribute('aria-hidden', 'true');
+        }
+
+        function step(dir) {
+          if (items.length === 0) return;
+          activeIndex = (activeIndex + dir + items.length) % items.length;
+          updateLightboxContent();
+        }
+
+        function bindEvents() {
+          if (closeBtn) closeBtn.addEventListener('click', closeLightbox);
+          if (prevBtn) prevBtn.addEventListener('click', () => step(-1));
+          if (nextBtn) nextBtn.addEventListener('click', () => step(1));
+
+          if (lightbox) {
+            lightbox.addEventListener('click', (e) => {
+              if (e.target === lightbox) closeLightbox();
+            });
+          }
+
+          document.addEventListener('keydown', (e) => {
+            if (!lightbox || !lightbox.classList.contains('is-open')) return;
+            if (e.key === 'Escape') closeLightbox();
+            if (e.key === 'ArrowLeft') step(-1);
+            if (e.key === 'ArrowRight') step(1);
+          });
+        }
+
+        return { render, bindEvents };
+      })();
+
+      /* =======================================================================
+         MODULE 5: INTERACTIVE "MAKE A WISH" CAKE
+      ======================================================================= */
+      const CakeModule = (function () {
+        const candles = Array.from(document.querySelectorAll('.candle-group'));
+        const statusEl = document.getElementById('cake-status');
+        const blowAllBtn = document.getElementById('blow-all-btn');
+        const relightBtn = document.getElementById('relight-btn');
+        const secretBox = document.getElementById('secret-reveal');
+
+        let blownSet = new Set();
+
+        function updateState() {
+          const remaining = candles.length - blownSet.size;
+
+          if (remaining > 0) {
+            if (statusEl) {
+              statusEl.textContent =
+                remaining === candles.length
+                  ? '3 lilin menyala — ketuk tiap lilin atau tekan tombol di bawah'
+                  : `Tersisa ${remaining} lilin lagi — tiup semuanya untuk membuka kejutan!`;
+            }
+            if (blowAllBtn) blowAllBtn.hidden = false;
+            if (relightBtn) relightBtn.hidden = true;
+            if (secretBox) {
+              secretBox.classList.remove('is-unlocked');
+              secretBox.setAttribute('aria-hidden', 'true');
+            }
+          } else {
+            if (statusEl) {
+              statusEl.textContent = 'Yeay! Semua lilin telah padam — semoga doamu terwujud ✨';
+            }
+            if (blowAllBtn) blowAllBtn.hidden = true;
+            if (relightBtn) relightBtn.hidden = false;
+            if (secretBox) {
+              secretBox.classList.add('is-unlocked');
+              secretBox.setAttribute('aria-hidden', 'false');
+            }
+            Confetti.burst(55);
+          }
+        }
+
+        function blowCandle(idx) {
+          if (blownSet.has(idx)) return;
+          blownSet.add(idx);
+          const el = candles[idx];
+          if (el) el.classList.add('is-blown');
+          updateState();
+        }
+
+        function blowAll() {
+          candles.forEach((el, idx) => {
+            setTimeout(() => {
+              blowCandle(idx);
+            }, idx * 120);
+          });
+        }
+
+        function reset() {
+          blownSet.clear();
+          candles.forEach((el) => el.classList.remove('is-blown'));
+          updateState();
+        }
+
+        function init() {
+          candles.forEach((el, idx) => {
+            el.addEventListener('click', () => blowCandle(idx));
+            el.addEventListener('keydown', (e) => {
+              if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                blowCandle(idx);
+              }
+            });
+          });
+
+          if (blowAllBtn) blowAllBtn.addEventListener('click', blowAll);
+          if (relightBtn) relightBtn.addEventListener('click', reset);
+        }
+
+        return { init, reset };
+      })();
+
+      /* =======================================================================
+         MODULE 6: CONTENT HYDRATION (CONFIG -> DOM)
+      ======================================================================= */
+      function populateContent(cfg) {
+        const setText = (id, val) => {
+          const el = document.getElementById(id);
+          if (el && typeof val === 'string') el.textContent = val;
+        };
+
+        if (cfg.recipientName) {
+          document.title = `Kado Ulang Tahun untuk ${cfg.recipientName}`;
+        }
+
+        // Gate
+        setText('gate-kicker', cfg.gate?.kicker || 'Special Delivery');
+        setText('gate-title', cfg.gate?.title || 'Ada kado kecil yang menunggu untuk dibuka');
+        setText('gate-btn-label', cfg.gate?.buttonLabel || 'Buka Amplop & Putar Musik');
+        setText('peek-name', cfg.recipientName || 'Sahabat');
+        setText('envelope-front-tag', `Untuk: ${cfg.recipientName || 'Kamu'}`);
+
+        // Jika musik dimatikan di config, sesuaikan teks tombol pembuka
+        if (cfg.music && cfg.music.enabled === false) {
+          setText('gate-btn-label', 'Buka Amplop Kado');
+          const silentBtn = document.getElementById('open-silent-btn');
+          if (silentBtn) silentBtn.hidden = true;
+        }
+
+        // Hero
+        setText('hero-pill', `✦ ${cfg.occasionBadge || 'Happy Birthday'} ✦`);
+        setText('hero-name', cfg.recipientName || 'Sahabat');
+        setText('hero-date', cfg.dateText || '');
+        setText('hero-tagline', cfg.hero?.tagline || '');
+
+        const heroPhoto = document.getElementById('hero-photo');
+        const heroPhotoWrap = document.getElementById('hero-photo-wrap');
+        if (heroPhoto && heroPhotoWrap) {
+          if (cfg.hero?.photoUrl) {
+            heroPhoto.src = cfg.hero.photoUrl;
+            heroPhoto.alt = cfg.hero.photoAlt || `Potret ${cfg.recipientName}`;
+            heroPhoto.addEventListener('error', () => {
+              heroPhoto.src = createFallbackPhotoSVG(cfg.recipientName);
+            }, { once: true });
+          } else {
+            heroPhotoWrap.hidden = true;
+          }
+        }
+
+        // Gallery
+        setText('gallery-eyebrow', cfg.gallery?.eyebrow || 'Memory Lane');
+        setText('gallery-title', cfg.gallery?.title || 'Momen Favorit');
+        setText('gallery-subtitle', cfg.gallery?.subtitle || '');
+        GalleryModule.render(cfg.gallery?.items || []);
+
+        // Letter
+        setText('letter-eyebrow', cfg.letter?.eyebrow || 'Personal Note');
+        setText('letter-title', cfg.letter?.title || 'Surat Untukmu');
+        setText('letter-quote', cfg.letter?.highlightQuote || '');
+        setText('letter-salutation', cfg.letter?.salutation || '');
+        setText('letter-signoff-label', cfg.letter?.signoffLabel || 'Dengan hangat,');
+        setText('letter-signoff-name', cfg.senderName || '');
+
+        const letterBody = document.getElementById('letter-body');
+        if (letterBody) {
+          letterBody.innerHTML = '';
+          const paragraphs = Array.isArray(cfg.letter?.paragraphs) ? cfg.letter.paragraphs : [];
+          paragraphs.forEach((txt) => {
+            if (typeof txt === 'string' && txt.trim()) {
+              const p = document.createElement('p');
+              p.textContent = txt.trim();
+              letterBody.appendChild(p);
+            }
+          });
+        }
+
+        // Surprise
+        setText('surprise-eyebrow', cfg.surprise?.eyebrow || 'Make a Wish');
+        setText('surprise-title', cfg.surprise?.title || 'Saatnya Membuat Harapan!');
+        setText('surprise-subtitle', cfg.surprise?.subtitle || '');
+        setText('secret-badge', cfg.surprise?.secretBadge || '✦ Pesan Rahasia ✦');
+        setText('secret-title', cfg.surprise?.secretTitle || 'Semoga Terkabul!');
+        setText('secret-text', cfg.surprise?.secretMessage || '');
+
+        // Closing
+        setText('closing-note', cfg.closing?.headline || 'Selamat ulang tahun!');
+        setText('closing-sub', cfg.closing?.subtext || '');
+        setText('footer-credit', cfg.closing?.footerText || '');
+      }
+
+      /* =======================================================================
+         MODULE 7: ENVELOPE GATE FLOW & SCROLL REVEAL
+      ======================================================================= */
+      function initFlow(cfg) {
+        const gate = document.getElementById('envelope-gate');
+        const scene = document.getElementById('envelope-scene');
+        const openMusicBtn = document.getElementById('open-with-music-btn');
+        const openSilentBtn = document.getElementById('open-silent-btn');
+        const mainEl = document.getElementById('scrapbook-main');
+        const replayBtn = document.getElementById('replay-all-btn');
+
+        let isOpening = false;
+
+        function openEnvelope(withMusic) {
+          if (isOpening || !gate || !scene || !mainEl) return;
+          isOpening = true;
+
+          // Tahap 1: Animasi 3D Amplop Terbuka
+          scene.classList.add('is-opening');
+
+          // Mulai musik langsung di dalam gesture klik agar 100% lolos aturan autoplay iOS/Android
+          if (withMusic && cfg.music?.enabled !== false) {
+            AudioManager.play();
+          } else {
+            AudioManager.showControl();
+          }
+
+          // Tahap 2: Ledakan Konfeti & Transisi Masuk Scrapbook
+          setTimeout(() => {
+            Confetti.burst(70);
+          }, 340);
+
+          setTimeout(() => {
+            gate.classList.add('is-dismissed');
+            gate.setAttribute('aria-hidden', 'true');
+            document.body.classList.remove('is-locked');
+            mainEl.classList.add('is-visible');
+            mainEl.setAttribute('aria-hidden', 'false');
+            window.scrollTo({ top: 0, behavior: 'instant' });
+          }, 820);
+        }
+
+        function replayEnvelope() {
+          if (!gate || !scene || !mainEl) return;
+          isOpening = false;
+          AudioManager.pause();
+          AudioManager.hideControl();
+          CakeModule.reset();
+
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+          mainEl.classList.remove('is-visible');
+          mainEl.setAttribute('aria-hidden', 'true');
+          scene.classList.remove('is-opening');
+
+          setTimeout(() => {
+            document.body.classList.add('is-locked');
+            gate.classList.remove('is-dismissed');
+            gate.setAttribute('aria-hidden', 'false');
+          }, 260);
+        }
+
+        if (scene) {
+          scene.addEventListener('click', () => openEnvelope(true));
+          scene.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+              e.preventDefault();
+              openEnvelope(true);
+            }
+          });
+        }
+
+        if (openMusicBtn) openMusicBtn.addEventListener('click', () => openEnvelope(true));
+        if (openSilentBtn) openSilentBtn.addEventListener('click', () => openEnvelope(false));
+        if (replayBtn) replayBtn.addEventListener('click', replayEnvelope);
+
+        // Scroll Reveal 1x via IntersectionObserver
+        const revealTargets = document.querySelectorAll('[data-reveal]');
+        if ('IntersectionObserver' in window && !prefersReducedMotion) {
+          const observer = new IntersectionObserver(
+            (entries, obs) => {
+              entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                  entry.target.classList.add('is-revealed');
+                  obs.unobserve(entry.target);
+                }
+              });
+            },
+            { threshold: 0.14, rootMargin: '0px 0px -30px 0px' }
+          );
+          revealTargets.forEach((el) => observer.observe(el));
+        } else {
+          revealTargets.forEach((el) => el.classList.add('is-revealed'));
+        }
+      }
+
+      /* =======================================================================
+         MODULE 8: DEMO PREVIEW SWITCHER (Hanya aktif jika demoMode = true)
+      ======================================================================= */
+      function initDemoBar(cfg) {
+        const bar = document.getElementById('demo-bar');
+        if (!bar || !cfg.demoMode) return;
+        bar.hidden = false;
+
+        let currentTheme = cfg.theme || 'warm-peach';
+        let currentPattern = cfg.pattern || 'polka';
+
+        const themeBtns = bar.querySelectorAll('[data-demo-theme]');
+        const patternBtns = bar.querySelectorAll('[data-demo-pattern]');
+
+        function syncActive() {
+          themeBtns.forEach((b) =>
+            b.classList.toggle('is-active', b.getAttribute('data-demo-theme') === currentTheme)
+          );
+          patternBtns.forEach((b) =>
+            b.classList.toggle('is-active', b.getAttribute('data-demo-pattern') === currentPattern)
+          );
+        }
+
+        syncActive();
+
+        themeBtns.forEach((btn) => {
+          btn.addEventListener('click', () => {
+            currentTheme = btn.getAttribute('data-demo-theme');
+            applyVisualSettings(currentTheme, currentPattern, '');
+            syncActive();
+          });
+        });
+
+        patternBtns.forEach((btn) => {
+          btn.addEventListener('click', () => {
+            currentPattern = btn.getAttribute('data-demo-pattern');
+            applyVisualSettings(currentTheme, currentPattern, '');
+            syncActive();
+          });
+        });
+      }
+
+      /* =======================================================================
+         BOOTSTRAP
+      ======================================================================= */
+      function init() {
+        try {
+          const cfg = window.BIRTHDAY_CONFIG || {};
+          applyVisualSettings(cfg.theme, cfg.pattern, cfg.customAccent);
+          populateContent(cfg);
+          AudioManager.init(cfg.music);
+          GalleryModule.bindEvents();
+          CakeModule.init();
+          initFlow(cfg);
+          initDemoBar(cfg);
+        } catch (err) {
+          console.error('Gagal menginisialisasi Birthday Premium:', err);
+        }
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', init);
+      } else {
+        init();
+      }
+    })();
+  </script>
+</body>
+</html>
