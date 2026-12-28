@@ -2114,33 +2114,37 @@
     ========================================================================= */
     .epilogue {
       position: relative;
-      padding: var(--space-8) 0 calc(var(--space-8) + 4.5rem);
+      padding: var(--space-8) 0 calc(var(--space-8) + 5.5rem);
       text-align: center;
       border-top: 1px solid var(--border-hairline);
       background: var(--bg-page);
     }
 
     .epilogue-monogram {
-      width: 80px;
-      height: 80px;
+      width: 82px;
+      height: 82px;
       margin: 0 auto var(--space-4);
       border-radius: 50%;
       border: 1px solid var(--border-hairline);
       background: var(--bg-surface);
-      display: grid;
-      place-items: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      line-height: 1;
+      white-space: nowrap;
       position: relative;
       font-family: var(--font-display);
-      font-size: 1.4rem;
+      font-size: 1.38rem;
       font-weight: 500;
-      letter-spacing: 0.05em;
+      letter-spacing: 0.04em;
       color: var(--accent);
     }
 
     .epilogue-monogram em {
       font-style: italic;
-      font-size: 1.15rem;
-      margin: 0 0.08em;
+      font-size: 1.12rem;
+      line-height: 1;
+      margin: 0 0.12em;
       opacity: 0.85;
     }
 
@@ -2157,10 +2161,11 @@
       font-family: var(--font-display);
       font-size: clamp(2rem, 6.2vw, 3.1rem);
       font-weight: 400;
-      line-height: 1.16;
+      line-height: 1.18;
       letter-spacing: -0.015em;
       color: var(--text-primary);
       max-width: 22ch;
+      text-wrap: balance;
       margin: 0 auto var(--space-3);
     }
 
@@ -2191,6 +2196,8 @@
       font-weight: 600;
       letter-spacing: 0.14em;
       text-transform: uppercase;
+      line-height: 1.3;
+      text-align: center;
       padding: 0.92rem 1.85rem;
       min-height: 48px;
       border-radius: 999px;
@@ -2222,6 +2229,8 @@
       font-weight: 500;
       letter-spacing: 0.14em;
       text-transform: uppercase;
+      line-height: 1.3;
+      text-align: center;
       padding: 0.92rem 1.7rem;
       min-height: 48px;
       border-radius: 999px;
@@ -2231,6 +2240,11 @@
       justify-content: center;
       gap: 0.55rem;
       transition: transform 240ms var(--ease-editorial), border-color 220ms ease, background-color 220ms ease, color 220ms ease;
+    }
+
+    .btn-editorial-primary svg,
+    .btn-editorial-outline svg {
+      flex-shrink: 0;
     }
 
     .btn-editorial-outline:hover {
@@ -2247,6 +2261,23 @@
     .btn-editorial-outline:focus-visible {
       outline: 2px solid var(--accent);
       outline-offset: 4px;
+    }
+
+    @media (max-width: 520px) {
+      .epilogue-actions {
+        flex-direction: column;
+        width: 100%;
+        max-width: 340px;
+        margin-inline: auto;
+      }
+
+      .btn-editorial-primary,
+      .btn-editorial-outline {
+        width: 100%;
+        font-size: 0.72rem;
+        letter-spacing: 0.11em;
+        padding: 0.88rem 1.3rem;
+      }
     }
 
     .epilogue-colophon {
@@ -3427,7 +3458,7 @@
 
       // EPILOGUE: PENUTUP EMOSIONAL & DIRECT WHATSAPP REPLY
       epilogue: {
-        headline: "Selamat anniversary ke-2, Nabila.",
+        headline: "Selamat anniversary ke\u20112, Nabila.",
         subtext: "Mari terus menulis bab-bab berikutnya dengan tawa yang sama hangatnya dan genggaman yang tak pernah lepas.",
         // Format internasional tanpa tanda + atau spasi (contoh: "6281234567890").
         // Biarkan kosong ("") jika klien tidak ingin menampilkan tombol balas WhatsApp.
