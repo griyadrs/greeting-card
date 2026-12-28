@@ -1,0 +1,1816 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="warm-rosewater">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#FBF6F5" id="meta-theme-color" />
+
+  <!-- =========================================================================
+       OPEN GRAPH & SEO META TAGS (Preview Cantik Saat Dikirim di WhatsApp)
+       Tips Admin: Ganti nama pasangan pada meta tag di bawah saat deploy klien.
+  ========================================================================= -->
+  <title>Happy Anniversary — Raka &amp; Nabila</title>
+  <meta name="description" content="Sebuah kartu pesan cinta personal untuk merayakan hari anniversary kita." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Untuk Nabila — Selamat Anniversary Kita ♡" />
+  <meta property="og:description" content="Ketuk tautan ini untuk melihat perjalanan waktu kita dan membaca pesan spesial untukmu." />
+  <meta name="robots" content="noindex, nofollow" />
+
+  <!-- Google Fonts: Cormorant Garamond (Romantic Serif) & Plus Jakarta Sans (Clean UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    /* =========================================================================
+       1. DESIGN TOKENS & 3 CURATED ROMANTIC PALETTES (The Keepsake Love Note)
+       Seluruh tema warna dikontrol melalui atribut data-theme pada elemen <html>.
+    ========================================================================= */
+    :root {
+      --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+      --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+      /* 8px Base Spacing Scale */
+      --space-1: 0.25rem;
+      --space-2: 0.5rem;
+      --space-3: 1rem;
+      --space-4: 1.5rem;
+      --space-5: 2rem;
+      --space-6: 3rem;
+
+      /* Radius & Motion */
+      --radius-card: 22px;
+      --radius-tile: 14px;
+      --radius-pill: 999px;
+      --ease-soft: cubic-bezier(0.22, 1, 0.36, 1);
+
+      /* PRESET 1 (DEFAULT): Warm Rosewater */
+      --bg-page: #FBF6F5;
+      --bg-glow: rgba(164, 82, 97, 0.085);
+      --bg-surface: #FFFFFF;
+      --bg-tint: #F6EAE8;
+      --border-hairline: rgba(46, 34, 36, 0.11);
+      --border-inner: rgba(164, 82, 97, 0.22);
+      --text-primary: #2E2224;
+      --text-secondary: #4D3C3F;
+      --text-muted: #7A6569;
+      --accent: #A45261;
+      --accent-hover: #8C414F;
+      --accent-contrast: #FFFFFF;
+      --shadow-card:
+        0 1px 2px rgba(46, 34, 36, 0.04),
+        0 14px 36px -10px rgba(46, 34, 36, 0.09),
+        0 26px 52px -18px rgba(46, 34, 36, 0.06);
+    }
+
+    /* PRESET 2: Champagne Ivory */
+    :root[data-theme="champagne-ivory"] {
+      --bg-page: #F8F4EE;
+      --bg-glow: rgba(143, 101, 71, 0.09);
+      --bg-surface: #FFFDF9;
+      --bg-tint: #F1E8DC;
+      --border-hairline: rgba(43, 37, 32, 0.11);
+      --border-inner: rgba(143, 101, 71, 0.24);
+      --text-primary: #2B2520;
+      --text-secondary: #4B4138;
+      --text-muted: #746A60;
+      --accent: #8F6547;
+      --accent-hover: #775238;
+      --accent-contrast: #FFFFFF;
+      --shadow-card:
+        0 1px 2px rgba(43, 37, 32, 0.04),
+        0 14px 36px -10px rgba(43, 37, 32, 0.09),
+        0 26px 52px -18px rgba(43, 37, 32, 0.05);
+    }
+
+    /* PRESET 3: Soft Lavender Mist */
+    :root[data-theme="soft-lavender"] {
+      --bg-page: #F6F4FA;
+      --bg-glow: rgba(111, 90, 150, 0.09);
+      --bg-surface: #FFFFFF;
+      --bg-tint: #ECE6F6;
+      --border-hairline: rgba(39, 34, 51, 0.11);
+      --border-inner: rgba(111, 90, 150, 0.24);
+      --text-primary: #272233;
+      --text-secondary: #453D56;
+      --text-muted: #6E667D;
+      --accent: #6F5A96;
+      --accent-hover: #5B4780;
+      --accent-contrast: #FFFFFF;
+      --shadow-card:
+        0 1px 2px rgba(39, 34, 51, 0.04),
+        0 14px 36px -10px rgba(39, 34, 51, 0.09),
+        0 26px 52px -18px rgba(39, 34, 51, 0.05);
+    }
+
+    /* =========================================================================
+       2. RESET & MOBILE-FIRST SAFE VIEWPORT FOUNDATION
+    ========================================================================= */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      font-size: 16px;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      font-family: var(--font-body);
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      min-height: 100vh;
+      min-height: 100dvh;
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      transition: background-color 350ms ease, color 350ms ease;
+      position: relative;
+      overflow-x: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Tekstur kertas katun sangat tipis (Inline SVG data URI, zero network load) */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.028;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+
+    /* Cahaya ambient lembut di belakang kartu */
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      background:
+        radial-gradient(circle at 50% 20%, var(--bg-glow) 0%, transparent 62%),
+        radial-gradient(circle at 85% 88%, var(--bg-glow) 0%, transparent 48%);
+      transition: background 400ms ease;
+    }
+
+    button {
+      font-family: inherit;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    /* =========================================================================
+       3. DEMO PREVIEW BAR (Otomatis hilang saat config.demoMode = false)
+    ========================================================================= */
+    .demo-bar {
+      position: relative;
+      z-index: 20;
+      width: 100%;
+      background: rgba(255, 255, 255, 0.82);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-hairline);
+      padding: 0.55rem 0.9rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem 0.75rem;
+      font-size: 0.74rem;
+    }
+
+    .demo-bar[hidden] {
+      display: none;
+    }
+
+    .demo-label {
+      font-size: 0.66rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    .demo-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 0.38rem;
+    }
+
+    .demo-chip {
+      appearance: none;
+      border: 1px solid var(--border-hairline);
+      background: #FFFFFF;
+      color: var(--text-primary);
+      font-size: 0.71rem;
+      font-weight: 500;
+      padding: 0.28rem 0.65rem;
+      border-radius: var(--radius-pill);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.34rem;
+      transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease;
+    }
+
+    .demo-chip.is-active {
+      background: var(--text-primary);
+      color: #FFFFFF;
+      border-color: var(--text-primary);
+    }
+
+    .swatch {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      border: 1px solid rgba(0, 0, 0, 0.16);
+    }
+
+    /* =========================================================================
+       4. MAIN STAGE (CENTERED SINGLE-COLUMN, ANTI EMPTY-SCROLL)
+    ========================================================================= */
+    .stage {
+      position: relative;
+      z-index: 1;
+      flex: 1;
+      width: 100%;
+      max-width: 480px;
+      margin: 0 auto;
+      padding:
+        max(var(--space-5), env(safe-area-inset-top))
+        var(--space-4)
+        max(var(--space-5), env(safe-area-inset-bottom));
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    /* =========================================================================
+       5. VIEW 1: ROMANTIC COVER SCREEN
+    ========================================================================= */
+    .cover-view {
+      width: 100%;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: var(--space-3) var(--space-2);
+      transition: opacity 420ms var(--ease-soft), transform 420ms var(--ease-soft);
+    }
+
+    .cover-view.is-leaving {
+      opacity: 0;
+      transform: translateY(-18px) scale(0.98);
+      pointer-events: none;
+    }
+
+    .cover-view[hidden] {
+      display: none;
+    }
+
+    /* Ornamen Hati Botanical Monoline Halus */
+    .cover-ornament {
+      width: 56px;
+      height: 56px;
+      color: var(--accent);
+      margin-bottom: var(--space-3);
+      opacity: 0;
+      animation: fadeUpSoft 650ms var(--ease-soft) 60ms forwards;
+    }
+
+    .cover-kicker {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: var(--space-2);
+      opacity: 0;
+      animation: fadeUpSoft 650ms var(--ease-soft) 150ms forwards;
+    }
+
+    .cover-couple {
+      font-family: var(--font-display);
+      font-size: clamp(2.25rem, 8.8vw, 3.15rem);
+      font-weight: 500;
+      line-height: 1.12;
+      letter-spacing: -0.015em;
+      color: var(--text-primary);
+      margin-bottom: var(--space-2);
+      opacity: 0;
+      animation: fadeUpSoft 650ms var(--ease-soft) 240ms forwards;
+    }
+
+    .cover-couple .amp {
+      font-style: italic;
+      color: var(--accent);
+      font-weight: 400;
+      margin: 0 0.14em;
+    }
+
+    .cover-date {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: var(--space-5);
+      opacity: 0;
+      animation: fadeUpSoft 650ms var(--ease-soft) 320ms forwards;
+    }
+
+    /* Live Relationship Duration Counter — Unified Keepsake Ledger (Stationery Strip) */
+    .duration-panel {
+      width: 100%;
+      max-width: 348px;
+      margin-bottom: var(--space-5);
+      opacity: 0;
+      animation: fadeUpSoft 650ms var(--ease-soft) 400ms forwards;
+    }
+
+    .duration-caption {
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 0.75rem;
+    }
+
+    .duration-grid {
+      position: relative;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      align-items: center;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: 18px;
+      padding: 1rem 0.35rem;
+      box-shadow: 0 10px 26px -14px rgba(0, 0, 0, 0.1);
+      transition: background-color 320ms ease, border-color 320ms ease;
+    }
+
+    /* Bingkai tipis bagian dalam agar senada dengan kartu stationery utama */
+    .duration-grid::before {
+      content: "";
+      position: absolute;
+      inset: 5px;
+      border: 1px solid var(--border-inner);
+      border-radius: 13px;
+      opacity: 0.65;
+      pointer-events: none;
+    }
+
+    .duration-tile {
+      position: relative;
+      padding: 0.15rem 0.35rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Garis pemisah vertikal hairline antar kolom Tahun | Bulan | Hari */
+    .duration-tile + .duration-tile::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 1px;
+      height: 30px;
+      background: var(--border-hairline);
+    }
+
+    .duration-value {
+      font-family: var(--font-display);
+      font-size: clamp(1.75rem, 6.2vw, 2.15rem);
+      font-weight: 600;
+      line-height: 1;
+      color: var(--text-primary);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .duration-unit {
+      margin-top: 0.34rem;
+      font-size: 0.64rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    /* CTA Utama: Buka Pesan Cinta */
+    .btn-primary {
+      appearance: none;
+      border: none;
+      background-color: var(--accent);
+      color: var(--accent-contrast);
+      font-size: 0.94rem;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+      padding: 0.95rem 2rem;
+      min-height: 48px;
+      border-radius: var(--radius-pill);
+      cursor: pointer;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.6rem;
+      box-shadow: 0 10px 24px -8px rgba(0, 0, 0, 0.22);
+      transition:
+        transform 220ms var(--ease-soft),
+        background-color 220ms ease,
+        box-shadow 220ms ease;
+      opacity: 0;
+      animation: fadeUpSoft 650ms var(--ease-soft) 500ms forwards;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 14px 28px -8px rgba(0, 0, 0, 0.28);
+    }
+
+    .btn-primary:active {
+      transform: scale(0.97);
+    }
+
+    .btn-primary:focus-visible,
+    .btn-ghost:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 4px;
+    }
+
+    .btn-primary svg {
+      width: 17px;
+      height: 17px;
+      transition: transform 220ms var(--ease-soft);
+    }
+
+    .btn-primary:hover svg {
+      transform: translateX(3px);
+    }
+
+    .cover-hint {
+      margin-top: var(--space-3);
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+      opacity: 0;
+      animation: fadeUpSoft 650ms var(--ease-soft) 580ms forwards;
+    }
+
+    /* Aksi Cover & Opsi Buka Tanpa Musik (Tidak Memaksa Autoplay) */
+    .cover-actions {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.55rem;
+    }
+
+    .btn-silent-link {
+      appearance: none;
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      font-size: 0.79rem;
+      font-weight: 500;
+      letter-spacing: 0.01em;
+      text-decoration: none;
+      border-bottom: 1px dotted var(--border-hairline);
+      padding: 0.3rem 0.2rem 0.2rem;
+      min-height: 32px;
+      cursor: pointer;
+      transition: color 200ms ease, border-color 200ms ease;
+      opacity: 0;
+      animation: fadeUpSoft 650ms var(--ease-soft) 540ms forwards;
+    }
+
+    .btn-silent-link:hover {
+      color: var(--text-primary);
+      border-bottom-color: var(--accent);
+    }
+
+    .btn-silent-link {
+      appearance: none;
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      font-size: 0.8rem;
+      font-weight: 500;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+      padding: 0.35rem 0.75rem;
+      min-height: 36px;
+      cursor: pointer;
+      transition: color 200ms ease;
+      opacity: 0;
+      animation: fadeUpSoft 650ms var(--ease-soft) 540ms forwards;
+    }
+
+    .btn-silent-link:hover {
+      color: var(--text-primary);
+    }
+
+    .btn-silent-link:focus-visible,
+    .audio-pill:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 4px;
+    }
+
+    .btn-silent-link[hidden] {
+      display: none;
+    }
+
+    /* Minimalist Floating Audio Control (Stationery Style) */
+    .audio-pill {
+      position: fixed;
+      right: max(1rem, env(safe-area-inset-right));
+      bottom: max(1rem, env(safe-area-inset-bottom));
+      z-index: 30;
+      appearance: none;
+      background: var(--bg-surface);
+      color: var(--text-primary);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-pill);
+      padding: 0.5rem 0.92rem 0.5rem 0.75rem;
+      min-height: 42px;
+      max-width: 195px;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.52rem;
+      cursor: pointer;
+      font-size: 0.78rem;
+      font-weight: 500;
+      box-shadow: 0 10px 24px -10px rgba(0, 0, 0, 0.16);
+      transition:
+        transform 200ms var(--ease-soft),
+        border-color 200ms ease,
+        background-color 250ms ease,
+        opacity 300ms ease;
+    }
+
+    .audio-pill[hidden] {
+      display: none;
+    }
+
+    .audio-pill:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    .audio-pill:active {
+      transform: scale(0.96);
+    }
+
+    .audio-eq {
+      display: inline-flex;
+      align-items: flex-end;
+      justify-content: center;
+      gap: 2px;
+      width: 12px;
+      height: 12px;
+      flex-shrink: 0;
+    }
+
+    .audio-eq span {
+      width: 2px;
+      height: 4px;
+      border-radius: 2px;
+      background-color: var(--accent);
+    }
+
+    .audio-pill.is-playing .audio-eq span:nth-child(1) {
+      animation: audioEq 0.85s ease-in-out infinite;
+    }
+    .audio-pill.is-playing .audio-eq span:nth-child(2) {
+      animation: audioEq 0.65s ease-in-out 0.2s infinite;
+    }
+    .audio-pill.is-playing .audio-eq span:nth-child(3) {
+      animation: audioEq 0.95s ease-in-out 0.1s infinite;
+    }
+
+    .audio-pill-label {
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    /* =========================================================================
+       6. VIEW 2: KEEPSAKE LOVE NOTE CARD (DOUBLE-FRAME STATIONERY)
+    ========================================================================= */
+    .card-view {
+      width: 100%;
+      opacity: 0;
+      transform: translateY(20px) scale(0.975);
+      transition: opacity 540ms var(--ease-soft), transform 540ms var(--ease-soft);
+    }
+
+    .card-view.is-visible {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+
+    .card-view[hidden] {
+      display: none;
+    }
+
+    .keepsake-card {
+      position: relative;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-card);
+      box-shadow: var(--shadow-card);
+      padding: var(--space-5) var(--space-4);
+      outline: none;
+      transition: background-color 350ms ease, border-color 350ms ease;
+    }
+
+    /* Bingkai garis ganda tipis khas kartu stationery romantis */
+    .keepsake-card::before {
+      content: "";
+      position: absolute;
+      inset: 10px;
+      border: 1px solid var(--border-inner);
+      border-radius: calc(var(--radius-card) - 8px);
+      pointer-events: none;
+    }
+
+    .card-inner {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    /* Media Slot: Foto Pasangan (Arch/Circle) ATAU Monogram Gabungan "R & N" */
+    .media-slot {
+      margin-bottom: var(--space-4);
+      display: flex;
+      justify-content: center;
+    }
+
+    .photo-frame {
+      width: 118px;
+      height: 138px;
+      border-radius: 999px 999px 14px 14px;
+      padding: 5px;
+      border: 1px solid var(--border-inner);
+      background-color: var(--bg-surface);
+      overflow: hidden;
+      box-shadow: 0 10px 24px -12px rgba(0, 0, 0, 0.16);
+    }
+
+    .photo-frame.is-circle {
+      width: 112px;
+      height: 112px;
+      border-radius: 50%;
+    }
+
+    .photo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 20%;
+      border-radius: inherit;
+      display: block;
+      background-color: var(--bg-tint);
+    }
+
+    /* Monogram Crest Gabungan Pasangan (Fallback otomatis tanpa foto) */
+    .couple-monogram {
+      width: 78px;
+      height: 78px;
+      border-radius: 50%;
+      background-color: var(--bg-tint);
+      border: 1px solid var(--border-inner);
+      display: grid;
+      place-items: center;
+      position: relative;
+    }
+
+    .couple-monogram::after {
+      content: "";
+      position: absolute;
+      inset: 5px;
+      border-radius: 50%;
+      border: 1px dashed var(--border-inner);
+    }
+
+    .monogram-letters {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      color: var(--accent);
+      line-height: 1;
+    }
+
+    .monogram-letters em {
+      font-style: italic;
+      font-size: 1.1rem;
+      margin: 0 0.08em;
+      opacity: 0.85;
+    }
+
+    /* Kepala Kartu */
+    .card-milestone {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      text-align: center;
+      margin-bottom: var(--space-1);
+    }
+
+    .card-couple {
+      font-family: var(--font-display);
+      font-size: clamp(1.85rem, 6.5vw, 2.35rem);
+      font-weight: 500;
+      line-height: 1.18;
+      color: var(--text-primary);
+      text-align: center;
+      margin-bottom: var(--space-2);
+    }
+
+    .card-couple .amp {
+      font-style: italic;
+      color: var(--accent);
+      font-weight: 400;
+      margin: 0 0.14em;
+    }
+
+    /* Pill Ringkas Tanggal & Total Hari Kebersamaan */
+    .card-meta-pill {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      background-color: var(--bg-tint);
+      color: var(--text-secondary);
+      padding: 0.36rem 0.9rem;
+      border-radius: var(--radius-pill);
+      font-size: 0.78rem;
+      font-weight: 500;
+      font-variant-numeric: tabular-nums;
+      text-align: center;
+    }
+
+    .card-meta-dot {
+      color: var(--accent);
+      font-size: 0.7rem;
+    }
+
+    /* Garis Pemisah dengan Ikon Hati Monoline */
+    .card-divider {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      margin: var(--space-4) 0;
+      color: var(--accent);
+    }
+
+    .card-divider::before,
+    .card-divider::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background-color: var(--border-hairline);
+    }
+
+    .card-divider svg {
+      width: 16px;
+      height: 16px;
+      opacity: 0.8;
+    }
+
+    /* Isi Pesan Anniversary Personal */
+    .message-body {
+      width: 100%;
+      font-size: 1rem; /* Minimum 16px sesuai standar keterbacaan mobile */
+      line-height: 1.82;
+      color: var(--text-secondary);
+      text-align: left;
+    }
+
+    .message-salutation {
+      font-family: var(--font-display);
+      font-style: italic;
+      font-size: 1.24rem;
+      color: var(--text-primary);
+      margin-bottom: var(--space-3);
+    }
+
+    .message-body p + p {
+      margin-top: var(--space-3);
+    }
+
+    /* Penutup & Tanda Tangan Pengirim */
+    .card-signoff {
+      width: 100%;
+      margin-top: var(--space-5);
+      padding-top: var(--space-4);
+      border-top: 1px solid var(--border-hairline);
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      text-align: right;
+    }
+
+    .signoff-label {
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+      margin-bottom: 0.25rem;
+    }
+
+    .signoff-sender {
+      font-family: var(--font-display);
+      font-style: italic;
+      font-size: 1.45rem;
+      font-weight: 500;
+      color: var(--text-primary);
+      line-height: 1.2;
+    }
+
+    /* Simple Closing Section di Bawah Kartu */
+    .closing-footer {
+      margin-top: var(--space-4);
+      padding-bottom: 3rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.85rem;
+      text-align: center;
+    }
+
+    .closing-line {
+      font-family: var(--font-display);
+      font-style: italic;
+      font-size: 1.08rem;
+      color: var(--text-secondary);
+      max-width: 34ch;
+    }
+
+    .btn-ghost {
+      appearance: none;
+      background: transparent;
+      border: 1px solid var(--border-hairline);
+      color: var(--text-muted);
+      font-size: 0.8125rem;
+      font-weight: 500;
+      padding: 0.58rem 1.2rem;
+      min-height: 40px;
+      border-radius: var(--radius-pill);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      transition:
+        color 200ms ease,
+        border-color 200ms ease,
+        background-color 200ms ease,
+        transform 180ms ease;
+    }
+
+    .btn-ghost:hover {
+      color: var(--text-primary);
+      border-color: var(--accent);
+      background-color: var(--bg-surface);
+    }
+
+    .btn-ghost:active {
+      transform: scale(0.96);
+    }
+
+    .btn-ghost svg {
+      width: 14px;
+      height: 14px;
+    }
+
+    .footer-credit {
+      font-size: 0.74rem;
+      color: var(--text-muted);
+      opacity: 0.82;
+    }
+
+    /* =========================================================================
+       7. KEYFRAMES, RESPONSIVE REFINEMENT & REDUCED MOTION
+    ========================================================================= */
+    @keyframes fadeUpSoft {
+      from {
+        opacity: 0;
+        transform: translateY(14px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes audioEq {
+      0%, 100% { height: 3px; }
+      50% { height: 12px; }
+    }
+
+    @media (min-width: 540px) {
+      .keepsake-card {
+        padding: var(--space-6) var(--space-5);
+      }
+      .keepsake-card::before {
+        inset: 14px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+      .cover-ornament,
+      .cover-kicker,
+      .cover-couple,
+      .cover-date,
+      .duration-panel,
+      .btn-primary,
+      .btn-silent-link,
+      .cover-hint {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Elemen Audio HTML5 (Dipakai otomatis jika config.music.url diisi file MP3/OGG) -->
+  <audio id="bg-audio" loop preload="none"></audio>
+
+  <!-- =========================================================================
+       DEMO PREVIEW BAR (Otomatis hilang saat config.demoMode = false)
+  ========================================================================= -->
+  <aside class="demo-bar" id="demo-bar" aria-label="Pratinjau Tema Anniversary Basic" hidden>
+    <span class="demo-label">Mode Demo Basic:</span>
+    <div class="demo-controls" role="group" aria-label="Pilih Tema Warna">
+      <button type="button" class="demo-chip is-active" data-demo-theme="warm-rosewater">
+        <span class="swatch" style="background:#A45261"></span>Rosewater
+      </button>
+      <button type="button" class="demo-chip" data-demo-theme="champagne-ivory">
+        <span class="swatch" style="background:#8F6547"></span>Champagne
+      </button>
+      <button type="button" class="demo-chip" data-demo-theme="soft-lavender">
+        <span class="swatch" style="background:#6F5A96"></span>Lavender
+      </button>
+      <button type="button" class="demo-chip" id="demo-toggle-photo">
+        Tampilkan Foto
+      </button>
+    </div>
+  </aside>
+
+  <!-- =========================================================================
+       MAIN STAGE
+  ========================================================================= -->
+  <main class="stage" id="app-stage">
+
+    <!-- VIEW 1: ROMANTIC COVER SCREEN -->
+    <section class="cover-view" id="cover-view" aria-label="Sampul Kartu Anniversary">
+      <div class="cover-ornament" aria-hidden="true">
+        <!-- Ornamen Hati Monoline Romantis (Inline SVG, < 1KB) -->
+        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="32" cy="32" r="29" stroke="currentColor" stroke-width="0.9" stroke-dasharray="2 3.5" opacity="0.55" />
+          <path
+            d="M32 45.5C32 45.5 18 36.8 18 26.8C18 22.3 21.4 19 25.6 19C28.3 19 30.6 20.4 32 22.6C33.4 20.4 35.7 19 38.4 19C42.6 19 46 22.3 46 26.8C46 36.8 32 45.5 32 45.5Z"
+            stroke="currentColor"
+            stroke-width="1.35"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+          <path d="M32 10V13.5M32 50.5V54M10 32H13.5M50.5 32H54" stroke="currentColor" stroke-width="1" stroke-linecap="round" opacity="0.5" />
+        </svg>
+      </div>
+
+      <p class="cover-kicker" id="cover-kicker">Happy 2nd Anniversary</p>
+      <h1 class="cover-couple" id="cover-couple">
+        <span id="cover-p1">Raka</span><span class="amp">&amp;</span><span id="cover-p2">Nabila</span>
+      </h1>
+      <p class="cover-date" id="cover-date">Sejak 14 Februari 2024</p>
+
+      <!-- Live Relationship Duration Counter -->
+      <div class="duration-panel" aria-label="Durasi kebersamaan hubungan">
+        <p class="duration-caption" id="duration-caption">Waktu yang Telah Kita Jalani</p>
+        <div class="duration-grid">
+          <div class="duration-tile">
+            <span class="duration-value" id="dur-years">00</span>
+            <span class="duration-unit">Tahun</span>
+          </div>
+          <div class="duration-tile">
+            <span class="duration-value" id="dur-months">00</span>
+            <span class="duration-unit">Bulan</span>
+          </div>
+          <div class="duration-tile">
+            <span class="duration-value" id="dur-days">00</span>
+            <span class="duration-unit">Hari</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="cover-actions">
+        <button type="button" class="btn-primary" id="open-note-btn" aria-controls="card-view">
+          <span id="open-btn-label">Buka Pesan Cinta</span>
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M4.5 10H15.5M15.5 10L11 5.5M15.5 10L11 14.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+
+        <button type="button" class="btn-silent-link" id="open-silent-btn" hidden>
+          Buka tanpa musik
+        </button>
+      </div>
+
+      <p class="cover-hint" id="cover-hint">Sepucuk catatan kecil untuk hari istimewa kita</p>
+    </section>
+
+    <!-- VIEW 2: KEEPSAKE LOVE NOTE CARD -->
+    <section
+      class="card-view"
+      id="card-view"
+      aria-label="Kartu Pesan Anniversary"
+      aria-hidden="true"
+      hidden
+    >
+      <article class="keepsake-card" id="keepsake-card" tabindex="-1">
+        <div class="card-inner">
+
+          <!-- Slot Foto Opsional (Arch/Circle) atau Monogram Gabungan "R & N" -->
+          <div class="media-slot" id="media-slot"></div>
+
+          <p class="card-milestone" id="card-milestone">2 Tahun Bersama Kamu</p>
+          <h2 class="card-couple" id="card-couple">
+            <span id="card-p1">Raka</span><span class="amp">&amp;</span><span id="card-p2">Nabila</span>
+          </h2>
+
+          <div class="card-meta-pill">
+            <span id="card-date">14 Februari 2024</span>
+            <span class="card-meta-dot" aria-hidden="true">♡</span>
+            <span id="card-total-days">0 Hari Bersama</span>
+          </div>
+
+          <div class="card-divider" aria-hidden="true">
+            <svg viewBox="0 0 20 20" fill="none">
+              <path d="M10 16.5C10 16.5 3.5 12.2 3.5 7.7C3.5 5.6 5.1 4 7.1 4C8.4 4 9.4 4.7 10 5.7C10.6 4.7 11.6 4 12.9 4C14.9 4 16.5 5.6 16.5 7.7C16.5 12.2 10 16.5 10 16.5Z" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round" />
+            </svg>
+          </div>
+
+          <div class="message-body" id="message-body">
+            <!-- Paragraf pesan personal dirender otomatis dari ANNIVERSARY_CONFIG -->
+          </div>
+
+          <div class="card-signoff">
+            <span class="signoff-label" id="signoff-label">Selalu untukmu,</span>
+            <span class="signoff-sender" id="signoff-sender">Raka</span>
+          </div>
+
+        </div>
+      </article>
+
+      <footer class="closing-footer">
+        <p class="closing-line" id="closing-line">Terima kasih telah memilih untuk tetap melangkah bersamaku.</p>
+        <button type="button" class="btn-ghost" id="replay-btn">
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M4.5 10a5.5 5.5 0 1 0 1.4-3.65L4 8.25M4 4.5v3.75h3.75" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span>Kembali ke Sampul</span>
+        </button>
+        <p class="footer-credit" id="footer-credit"></p>
+      </footer>
+    </section>
+
+  </main>
+
+  <!-- Minimalist Floating Audio Control (Play / Pause) -->
+  <button
+    type="button"
+    class="audio-pill"
+    id="audio-pill"
+    aria-label="Putar atau jeda musik latar"
+    aria-pressed="false"
+    hidden
+  >
+    <span class="audio-eq" aria-hidden="true">
+      <span></span><span></span><span></span>
+    </span>
+    <span class="audio-pill-label" id="audio-pill-label">Putar Musik</span>
+  </button>
+
+  <!-- =========================================================================
+       KONFIGURASI PELANGGAN TERPUSAT (SINGLE SOURCE OF TRUTH)
+       Admin HANYA perlu mengganti isi objek ANNIVERSARY_CONFIG di bawah ini
+       untuk setiap pesanan pelanggan baru (estimasi pengerjaan < 5 menit).
+  ========================================================================= -->
+  <script id="anniversary-config">
+    window.ANNIVERSARY_CONFIG = {
+      // Ubah ke `false` sebelum link dikirim ke pelanggan
+      demoMode: true,
+
+      // 3 Preset Tema Minimalis Romantis:
+      // "warm-rosewater" | "champagne-ivory" | "soft-lavender"
+      theme: "warm-rosewater",
+
+      // Opsional: Kode hex (contoh "#9B4D63") untuk menimpa warna aksen tema.
+      // Biarkan kosong ("") untuk memakai harmoni warna terkurasi bawaan tema.
+      customAccent: "",
+
+      // Informasi Pasangan & Tanggal Hubungan
+      couple: {
+        partner1Name: "Raka",
+        partner2Name: "Nabila",
+        senderName: "Raka",
+
+        // WAJIB format "YYYY-MM-DD" agar kalkulator durasi hubungan 100% akurat
+        // (mengikuti panjang bulan kalender lokal & tahun kabisat).
+        startDate: "2024-02-14",
+
+        // Teks tanggal yang ditampilkan di sampul & kartu
+        anniversaryDateText: "14 Februari 2024",
+        coverDatePrefix: "Sejak",
+        milestoneBadge: "Happy 2nd Anniversary",
+        cardMilestoneTitle: "2 Tahun Bersama Kamu",
+        durationCaption: "Waktu yang Telah Kita Jalani"
+      },
+
+      // Teks Layar Pembuka (Romantic Cover)
+      cover: {
+        buttonLabel: "Buka Pesan Cinta",
+        hint: "Sepucuk catatan kecil untuk hari istimewa kita"
+      },
+
+      // Pengaturan Musik Latar Romantis
+      // - Isi `url` dengan path file MP3/OGG bebas royalti (misal "./assets/piano.mp3").
+      // - Biarkan `url: ""` untuk otomatis memakai melodi Soft Piano bawaan (0 KB, bekerja offline!).
+      // - Ubah `enabled: false` jika klien tidak menginginkan musik latar.
+      music: {
+        enabled: true,
+        url: "",
+        title: "Soft Piano",
+        volume: 0.36
+      },
+
+      // Foto Pasangan Opsional (Basic mendukung 0 atau 1 foto saja agar tetap ringan)
+      // Jika `url: ""` dibiarkan kosong, sistem otomatis menampilkan Monogram Gabungan "R & N".
+      photo: {
+        url: "",
+        alt: "Foto kenangan Raka dan Nabila",
+        // Pilihan bingkai: "arch" (lengkung romantis) | "circle" (lingkaran klasik)
+        shape: "arch"
+      },
+
+      // Isi Pesan Anniversary Personal
+      message: {
+        salutation: "Untuk Nabila, rumah ternyamanku,",
+        paragraphs: [
+          "Selamat merayakan hari jadi kita. Rasanya begitu hangat melihat sejauh mana kita sudah berjalan bersama—melewati hari-hari penuh tawa, obrolan larut malam, hingga momen-momen sederhana yang selalu ingin aku ulang bersamamu.",
+          "Terima kasih sudah menjadi pasangan yang sabar, tulus mendengarkan, dan selalu mengingatkan aku bahwa hal-hal kecil pun bisa terasa istimewa ketika dijalani dengan orang yang tepat.",
+          "Semoga di tahun-tahun berikutnya kita tetap saling menggenggam dengan lembut, terus bertumbuh bersama, dan tidak pernah kehabisan alasan untuk memilih satu sama lain setiap hari."
+        ],
+        signoffLabel: "Selalu untukmu,"
+      },
+
+      // Bagian Penutup Sederhana
+      closing: {
+        note: "Terima kasih telah memilih untuk tetap melangkah bersamaku.",
+        footerText: "Dirangkai khusus untuk merayakan hari anniversary kita."
+      }
+    };
+  </script>
+
+  <!-- =========================================================================
+       APPLICATION ENGINE (MODULAR VANILLA JAVASCRIPT)
+       Mencakup: Theme & Auto-Contrast Engine, Precision Calendar Duration Math,
+       Smart Photo/Monogram Fallback, dan Accessible View Transition.
+  ========================================================================= -->
+  <script>
+    (function () {
+      'use strict';
+
+      const THEME_META_COLORS = {
+        'warm-rosewater': '#FBF6F5',
+        'champagne-ivory': '#F8F4EE',
+        'soft-lavender': '#F6F4FA'
+      };
+
+      // Foto contoh bebas lisensi (Unsplash) khusus tombol toggle di Mode Demo
+      const DEMO_SAMPLE_COUPLE_PHOTO =
+        'https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=480&q=80';
+
+      /**
+       * Menghitung warna teks kontras (putih/gelap) jika admin memakai customAccent.
+       */
+      function getContrastText(hex) {
+        const clean = hex.replace('#', '');
+        if (!/^[0-9A-Fa-f]{6}$/.test(clean)) return '#FFFFFF';
+        const r = parseInt(clean.substring(0, 2), 16);
+        const g = parseInt(clean.substring(2, 4), 16);
+        const b = parseInt(clean.substring(4, 6), 16);
+        const lum = (0.299 * r + 0.587 * g + 0.114 * b) / 255;
+        return lum > 0.62 ? '#2B2520' : '#FFFFFF';
+      }
+
+      /**
+       * Menerapkan tema warna dan opsional customAccent ke dokumen.
+       */
+      function applyTheme(themeName, customAccent) {
+        const validThemes = Object.keys(THEME_META_COLORS);
+        const safeTheme = validThemes.includes(themeName) ? themeName : 'warm-rosewater';
+
+        document.documentElement.setAttribute('data-theme', safeTheme);
+
+        const metaTheme = document.getElementById('meta-theme-color');
+        if (metaTheme) {
+          metaTheme.setAttribute('content', THEME_META_COLORS[safeTheme]);
+        }
+
+        if (customAccent && /^#[0-9A-Fa-f]{6}$/.test(customAccent.trim())) {
+          const accent = customAccent.trim();
+          document.documentElement.style.setProperty('--accent', accent);
+          document.documentElement.style.setProperty('--accent-hover', accent);
+          document.documentElement.style.setProperty('--accent-contrast', getContrastText(accent));
+        } else {
+          document.documentElement.style.removeProperty('--accent');
+          document.documentElement.style.removeProperty('--accent-hover');
+          document.documentElement.style.removeProperty('--accent-contrast');
+        }
+      }
+
+      /**
+       * Hybrid Audio Engine Ringan:
+       * - Memutar file MP3/OGG klien dengan fade-in lembut jika `music.url` diisi.
+       * - Otomatis memainkan arpeggio Soft Piano romantis (Web Audio API) jika `music.url` kosong.
+       */
+      const AudioEngine = (function () {
+        const audioEl = document.getElementById('bg-audio');
+        const pillBtn = document.getElementById('audio-pill');
+        const pillLabel = document.getElementById('audio-pill-label');
+
+        let cfg = { enabled: true, url: '', title: 'Soft Piano', volume: 0.36 };
+        let isPlaying = false;
+        let useFile = false;
+
+        let ctx = null;
+        let masterGain = null;
+        let seqTimer = null;
+        let chordIdx = 0;
+
+        // Progresi piano lembut romantis (Cmaj7 -> Am7 -> Fmaj7 -> G6)
+        const ROMANTIC_CHORDS = [
+          [261.63, 329.63, 392.00, 493.88],
+          [220.00, 261.63, 329.63, 392.00],
+          [174.61, 220.00, 261.63, 329.63],
+          [196.00, 246.94, 293.66, 329.63]
+        ];
+
+        function init(musicCfg) {
+          cfg = { ...cfg, ...(musicCfg || {}) };
+          useFile = Boolean(cfg.url && cfg.url.trim());
+
+          if (!cfg.enabled) {
+            if (pillBtn) pillBtn.hidden = true;
+            return;
+          }
+
+          if (useFile && audioEl) {
+            audioEl.src = cfg.url.trim();
+            audioEl.volume = 0;
+          }
+
+          if (pillBtn) {
+            pillBtn.addEventListener('click', toggle);
+          }
+        }
+
+        function syncPill() {
+          if (!pillBtn || !cfg.enabled) return;
+          pillBtn.classList.toggle('is-playing', isPlaying);
+          pillBtn.setAttribute('aria-pressed', String(isPlaying));
+          if (pillLabel) {
+            pillLabel.textContent = isPlaying
+              ? `Jeda • ${cfg.title || 'Musik'}`
+              : `Putar • ${cfg.title || 'Musik'}`;
+          }
+        }
+
+        function triggerNote(freq, delaySec, peakGain) {
+          if (!ctx || !masterGain) return;
+          const t0 = ctx.currentTime + delaySec;
+
+          const osc = ctx.createOscillator();
+          const harmonic = ctx.createOscillator();
+          const env = ctx.createGain();
+          const harmGain = ctx.createGain();
+
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(freq, t0);
+
+          harmonic.type = 'triangle';
+          harmonic.frequency.setValueAtTime(freq * 2, t0);
+          harmGain.gain.setValueAtTime(0.05, t0);
+
+          env.gain.setValueAtTime(0.0001, t0);
+          env.gain.linearRampToValueAtTime(peakGain, t0 + 0.06);
+          env.gain.exponentialRampToValueAtTime(0.0006, t0 + 2.9);
+
+          osc.connect(env);
+          harmonic.connect(harmGain);
+          harmGain.connect(env);
+          env.connect(masterGain);
+
+          osc.start(t0);
+          harmonic.start(t0);
+          osc.stop(t0 + 3.1);
+          harmonic.stop(t0 + 3.1);
+        }
+
+        function scheduleChord() {
+          if (!isPlaying) return;
+          const chord = ROMANTIC_CHORDS[chordIdx % ROMANTIC_CHORDS.length];
+          chord.forEach((freq, i) => {
+            triggerNote(freq, i * 0.36, i === 0 ? 0.2 : 0.13);
+          });
+          chordIdx++;
+          seqTimer = setTimeout(scheduleChord, 3100);
+        }
+
+        function startSynth() {
+          const AC = window.AudioContext || window.webkitAudioContext;
+          if (!AC) return;
+
+          if (!ctx) {
+            ctx = new AC();
+            masterGain = ctx.createGain();
+            masterGain.gain.setValueAtTime(0.001, ctx.currentTime);
+            masterGain.connect(ctx.destination);
+          }
+
+          if (ctx.state === 'suspended') ctx.resume();
+
+          const vol = Math.min(Math.max(cfg.volume || 0.36, 0.1), 0.7);
+          masterGain.gain.cancelScheduledValues(ctx.currentTime);
+          masterGain.gain.setTargetAtTime(vol, ctx.currentTime, 0.4);
+
+          clearTimeout(seqTimer);
+          scheduleChord();
+        }
+
+        function stopSynth() {
+          clearTimeout(seqTimer);
+          if (ctx && masterGain) {
+            masterGain.gain.cancelScheduledValues(ctx.currentTime);
+            masterGain.gain.setTargetAtTime(0.0001, ctx.currentTime, 0.2);
+          }
+        }
+
+        function fadeInHtmlAudio() {
+          if (!audioEl) return;
+          const target = Math.min(Math.max(cfg.volume || 0.36, 0.1), 1);
+          audioEl.volume = 0;
+          const step = target / 15;
+          const timer = setInterval(() => {
+            if (!isPlaying || !audioEl) {
+              clearInterval(timer);
+              return;
+            }
+            const next = Math.min(audioEl.volume + step, target);
+            audioEl.volume = next;
+            if (next >= target) clearInterval(timer);
+          }, 80);
+        }
+
+        function play() {
+          if (!cfg.enabled || isPlaying) {
+            syncPill();
+            return;
+          }
+          isPlaying = true;
+          if (useFile && audioEl) {
+            audioEl.play().then(() => {
+              fadeInHtmlAudio();
+              syncPill();
+            }).catch(() => {
+              useFile = false;
+              startSynth();
+              syncPill();
+            });
+          } else {
+            startSynth();
+            syncPill();
+          }
+        }
+
+        function pause() {
+          if (!isPlaying) {
+            syncPill();
+            return;
+          }
+          isPlaying = false;
+          if (useFile && audioEl) audioEl.pause();
+          else stopSynth();
+          syncPill();
+        }
+
+        function toggle() {
+          if (isPlaying) pause();
+          else play();
+        }
+
+        function showControl() {
+          if (!cfg.enabled || !pillBtn) return;
+          pillBtn.hidden = false;
+          syncPill();
+        }
+
+        function hideControl() {
+          if (pillBtn) pillBtn.hidden = true;
+        }
+
+        return { init, play, pause, toggle, showControl, hideControl };
+      })();
+
+      /**
+       * Kalkulator Kalender Lokal Presisi untuk Durasi Hubungan.
+       * Menggunakan parsing YYYY-MM-DD lokal agar bebas bug perbedaan timezone UTC,
+       * serta menghitung jumlah hari tiap bulan & tahun kabisat secara akurat.
+       * @param {string} startDateStr Format "YYYY-MM-DD"
+       * @returns {{ years: number, months: number, days: number, totalDays: number }}
+       */
+      function calculateRelationshipDuration(startDateStr) {
+        if (!startDateStr || typeof startDateStr !== 'string') {
+          return { years: 0, months: 0, days: 0, totalDays: 0 };
+        }
+
+        const parts = startDateStr.trim().split('-').map(Number);
+        if (parts.length !== 3 || parts.some(Number.isNaN)) {
+          return { years: 0, months: 0, days: 0, totalDays: 0 };
+        }
+
+        const [sy, sm, sd] = parts;
+        const start = new Date(sy, sm - 1, sd);
+        const now = new Date();
+        const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+
+        // Jika tanggal mulai ada di masa depan, kembalikan 0 secara aman
+        if (today < start) {
+          return { years: 0, months: 0, days: 0, totalDays: 0 };
+        }
+
+        // Hitung total hari dengan UTC midnight agar bebas pergeseran DST
+        const utcStart = Date.UTC(sy, sm - 1, sd);
+        const utcToday = Date.UTC(today.getFullYear(), today.getMonth(), today.getDate());
+        const totalDays = Math.max(0, Math.floor((utcToday - utcStart) / 86400000));
+
+        let years = today.getFullYear() - start.getFullYear();
+        let months = today.getMonth() - start.getMonth();
+        let days = today.getDate() - start.getDate();
+
+        if (days < 0) {
+          // Ambil jumlah hari aktual di bulan sebelumnya
+          const daysInPrevMonth = new Date(today.getFullYear(), today.getMonth(), 0).getDate();
+          days += daysInPrevMonth;
+          months -= 1;
+        }
+
+        if (months < 0) {
+          months += 12;
+          years -= 1;
+        }
+
+        return {
+          years: Math.max(0, years),
+          months: Math.max(0, months),
+          days: Math.max(0, days),
+          totalDays
+        };
+      }
+
+      /**
+       * Format angka minimal 2 digit (contoh: 4 -> "04").
+       */
+      function padTwo(num) {
+        return num < 10 ? '0' + num : String(num);
+      }
+
+      /**
+       * Mengambil 1 huruf inisial pertama dari nama pasangan.
+       */
+      function firstInitial(name, fallback) {
+        if (!name || typeof name !== 'string') return fallback;
+        const trimmed = name.trim();
+        return trimmed ? trimmed[0].toUpperCase() : fallback;
+      }
+
+      /**
+       * Merender slot media (Foto Pasangan opsional atau Monogram Gabungan "R & N").
+       */
+      function renderMediaSlot(container, cfg) {
+        if (!container) return;
+        container.innerHTML = '';
+
+        const renderMonogram = () => {
+          container.innerHTML = '';
+          const crest = document.createElement('div');
+          crest.className = 'couple-monogram';
+          crest.setAttribute('aria-hidden', 'true');
+
+          const letters = document.createElement('span');
+          letters.className = 'monogram-letters';
+
+          const i1 = firstInitial(cfg.couple?.partner1Name, 'A');
+          const i2 = firstInitial(cfg.couple?.partner2Name, 'B');
+
+          letters.appendChild(document.createTextNode(i1));
+          const amp = document.createElement('em');
+          amp.textContent = '&';
+          letters.appendChild(amp);
+          letters.appendChild(document.createTextNode(i2));
+
+          crest.appendChild(letters);
+          container.appendChild(crest);
+        };
+
+        const photoUrl = cfg.photo && typeof cfg.photo.url === 'string'
+          ? cfg.photo.url.trim()
+          : '';
+
+        if (!photoUrl) {
+          renderMonogram();
+          return;
+        }
+
+        const frame = document.createElement('div');
+        frame.className = 'photo-frame' + (cfg.photo.shape === 'circle' ? ' is-circle' : '');
+
+        const img = document.createElement('img');
+        img.src = photoUrl;
+        img.alt = cfg.photo.alt || `Foto ${cfg.couple?.partner1Name || ''} dan ${cfg.couple?.partner2Name || ''}`;
+        img.loading = 'lazy';
+        img.decoding = 'async';
+
+        // Smart Fallback: Jika gambar gagal dimuat/offline, otomatis kembali ke Monogram
+        img.addEventListener('error', renderMonogram, { once: true });
+
+        frame.appendChild(img);
+        container.appendChild(frame);
+      }
+
+      /**
+       * Memperbarui angka Live Relationship Duration Counter.
+       */
+      function updateDurationUI(startDateStr) {
+        const dur = calculateRelationshipDuration(startDateStr);
+        const set = (id, val) => {
+          const el = document.getElementById(id);
+          if (el) el.textContent = val;
+        };
+
+        set('dur-years', padTwo(dur.years));
+        set('dur-months', padTwo(dur.months));
+        set('dur-days', padTwo(dur.days));
+
+        const formattedTotal = dur.totalDays.toLocaleString('id-ID');
+        set('card-total-days', `${formattedTotal} Hari Bersama`);
+      }
+
+      /**
+       * Mengisi seluruh konten DOM secara aman dari ANNIVERSARY_CONFIG (anti-XSS).
+       */
+      function populateContent(cfg) {
+        const setText = (id, val) => {
+          const el = document.getElementById(id);
+          if (el && typeof val === 'string') el.textContent = val;
+        };
+
+        const p1 = cfg.couple?.partner1Name || 'Aku';
+        const p2 = cfg.couple?.partner2Name || 'Kamu';
+
+        document.title = `Happy Anniversary — ${p1} & ${p2}`;
+
+        // Cover View
+        setText('cover-kicker', cfg.couple?.milestoneBadge || 'Happy Anniversary');
+        setText('cover-p1', p1);
+        setText('cover-p2', p2);
+
+        const datePrefix = cfg.couple?.coverDatePrefix ? `${cfg.couple.coverDatePrefix} ` : '';
+        setText('cover-date', `${datePrefix}${cfg.couple?.anniversaryDateText || ''}`.trim());
+        setText('duration-caption', cfg.couple?.durationCaption || 'Waktu yang Telah Kita Jalani');
+        setText('open-btn-label', cfg.cover?.buttonLabel || 'Buka Pesan Cinta');
+        setText('cover-hint', cfg.cover?.hint || '');
+
+        const silentBtn = document.getElementById('open-silent-btn');
+        if (silentBtn) {
+          silentBtn.hidden = cfg.music?.enabled === false;
+        }
+
+        // Live Duration Counter + refresh otomatis tiap menit jika dibiarkan terbuka lewat tengah malam
+        updateDurationUI(cfg.couple?.startDate);
+        setInterval(() => updateDurationUI(cfg.couple?.startDate), 60000);
+
+        // Card View
+        renderMediaSlot(document.getElementById('media-slot'), cfg);
+        setText('card-milestone', cfg.couple?.cardMilestoneTitle || cfg.couple?.milestoneBadge || 'Happy Anniversary');
+        setText('card-p1', p1);
+        setText('card-p2', p2);
+        setText('card-date', cfg.couple?.anniversaryDateText || '');
+        setText('signoff-label', cfg.message?.signoffLabel || 'Selalu untukmu,');
+        setText('signoff-sender', cfg.couple?.senderName || p1);
+
+        // Paragraf Pesan Cinta Personal
+        const messageBody = document.getElementById('message-body');
+        if (messageBody) {
+          messageBody.innerHTML = '';
+
+          if (cfg.message?.salutation) {
+            const sal = document.createElement('p');
+            sal.className = 'message-salutation';
+            sal.textContent = cfg.message.salutation;
+            messageBody.appendChild(sal);
+          }
+
+          const paragraphs = Array.isArray(cfg.message?.paragraphs) ? cfg.message.paragraphs : [];
+          paragraphs.forEach((txt) => {
+            if (typeof txt === 'string' && txt.trim()) {
+              const p = document.createElement('p');
+              p.textContent = txt.trim();
+              messageBody.appendChild(p);
+            }
+          });
+        }
+
+        // Closing Footer
+        setText('closing-line', cfg.closing?.note || '');
+        setText('footer-credit', cfg.closing?.footerText || '');
+      }
+
+      /**
+       * Mengatur transisi mulus antara View 1 (Cover) dan View 2 (Keepsake Card)
+       * tanpa menyisakan ruang scroll kosong pada layar Cover.
+       */
+      function bindViewTransitions(cfg) {
+        const coverView = document.getElementById('cover-view');
+        const cardView = document.getElementById('card-view');
+        const keepsakeCard = document.getElementById('keepsake-card');
+        const openBtn = document.getElementById('open-note-btn');
+        const silentBtn = document.getElementById('open-silent-btn');
+        const replayBtn = document.getElementById('replay-btn');
+
+        if (!coverView || !cardView || !openBtn || !replayBtn) return;
+
+        let isTransitioning = false;
+
+        function openNote(withAudio) {
+          if (isTransitioning) return;
+          isTransitioning = true;
+
+          // Memicu audio langsung di dalam gesture klik agar 100% lolos kebijakan autoplay iOS/Android
+          if (withAudio && cfg.music?.enabled !== false) {
+            AudioEngine.play();
+          }
+          AudioEngine.showControl();
+
+          coverView.classList.add('is-leaving');
+
+          setTimeout(() => {
+            coverView.hidden = true;
+            coverView.setAttribute('aria-hidden', 'true');
+            coverView.classList.remove('is-leaving');
+
+            cardView.hidden = false;
+            cardView.setAttribute('aria-hidden', 'false');
+            window.scrollTo(0, 0);
+
+            requestAnimationFrame(() => {
+              cardView.classList.add('is-visible');
+              isTransitioning = false;
+              setTimeout(() => {
+                if (keepsakeCard) keepsakeCard.focus({ preventScroll: true });
+              }, 240);
+            });
+          }, 340);
+        }
+
+        function backToCover() {
+          if (isTransitioning) return;
+          isTransitioning = true;
+
+          AudioEngine.pause();
+          AudioEngine.hideControl();
+          cardView.classList.remove('is-visible');
+
+          setTimeout(() => {
+            cardView.hidden = true;
+            cardView.setAttribute('aria-hidden', 'true');
+
+            coverView.hidden = false;
+            coverView.setAttribute('aria-hidden', 'false');
+            window.scrollTo(0, 0);
+            isTransitioning = false;
+
+            setTimeout(() => {
+              openBtn.focus({ preventScroll: true });
+            }, 180);
+          }, 360);
+        }
+
+        openBtn.addEventListener('click', () => openNote(true));
+        if (silentBtn) silentBtn.addEventListener('click', () => openNote(false));
+        replayBtn.addEventListener('click', backToCover);
+      }
+
+      /**
+       * Mengaktifkan Demo Bar untuk menguji 3 preset tema & mode foto/monogram.
+       */
+      function initDemoBar(cfg) {
+        const bar = document.getElementById('demo-bar');
+        if (!bar || !cfg.demoMode) return;
+        bar.hidden = false;
+
+        const themeBtns = bar.querySelectorAll('[data-demo-theme]');
+        const photoToggleBtn = document.getElementById('demo-toggle-photo');
+        const mediaSlot = document.getElementById('media-slot');
+
+        let photoActive = Boolean(cfg.photo?.url);
+
+        const syncThemes = (active) => {
+          themeBtns.forEach((btn) => {
+            btn.classList.toggle('is-active', btn.getAttribute('data-demo-theme') === active);
+          });
+        };
+
+        syncThemes(cfg.theme || 'warm-rosewater');
+
+        themeBtns.forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const nextTheme = btn.getAttribute('data-demo-theme');
+            applyTheme(nextTheme, '');
+            syncThemes(nextTheme);
+          });
+        });
+
+        if (photoToggleBtn && mediaSlot) {
+          const syncPhotoBtn = () => {
+            photoToggleBtn.textContent = photoActive ? 'Mode Monogram' : 'Tampilkan Foto';
+            photoToggleBtn.classList.toggle('is-active', photoActive);
+          };
+
+          syncPhotoBtn();
+
+          photoToggleBtn.addEventListener('click', () => {
+            photoActive = !photoActive;
+            const previewCfg = {
+              ...cfg,
+              photo: {
+                ...(cfg.photo || {}),
+                shape: 'arch',
+                url: photoActive ? (cfg.photo?.url || DEMO_SAMPLE_COUPLE_PHOTO) : ''
+              }
+            };
+            renderMediaSlot(mediaSlot, previewCfg);
+            syncPhotoBtn();
+          });
+        }
+      }
+
+      /**
+       * Bootstrap aplikasi dengan error handling aman.
+       */
+      function init() {
+        try {
+          const cfg = window.ANNIVERSARY_CONFIG || {};
+          applyTheme(cfg.theme, cfg.customAccent);
+          AudioEngine.init(cfg.music);
+          populateContent(cfg);
+          bindViewTransitions(cfg);
+          initDemoBar(cfg);
+        } catch (err) {
+          console.error('Gagal menginisialisasi Anniversary Basic:', err);
+        }
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', init);
+      } else {
+        init();
+      }
+    })();
+  </script>
+</body>
+</html>

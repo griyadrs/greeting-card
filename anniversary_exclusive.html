@@ -1,0 +1,5407 @@
+<!DOCTYPE html>
+<html lang="id" data-archetype="heirloom-ivory">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#F7F3ED" id="meta-theme-color" />
+
+  <!-- =========================================================================
+       OPEN GRAPH & SEO META TAGS (Preview Eksklusif di WhatsApp / Instagram)
+       Tips Admin: Ganti nama pasangan & edisi pada meta tag di bawah sebelum deploy.
+  ========================================================================= -->
+  <title>Private Monograph: Raka &amp; Nabila — Chapter II</title>
+  <meta name="description" content="Sebuah arsip kisah cinta digital eksklusif yang dirangkai khusus untuk merayakan anniversary kita." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Private Archive: Raka &amp; Nabila — 2 Years of Us ✦" />
+  <meta property="og:description" content="Buka ruang pribadi ini untuk menyusuri perjalanan waktu kita, membaca surat cinta tersegel, dan membuka kejutan spesial." />
+  <meta name="robots" content="noindex, nofollow" />
+
+  <!-- =========================================================================
+       GOOGLE FONTS (4 Editorial Typography Pairings — Relationship Archetypes)
+       TIPS OPTIMASI PRODUKSI:
+       Saat deploy untuk klien nyata (demoMode: false), hapus font yang tidak dipakai
+       oleh archetype pilihan klien agar beban font berkurang ~70%:
+       - heirloom-ivory     : Cormorant Garamond + DM Sans
+       - velvet-noir        : Playfair Display + Inter
+       - garden-poetics     : Instrument Serif + Plus Jakarta Sans
+       - parisian-editorial : Bodoni Moda + DM Sans
+  ========================================================================= -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    /* =========================================================================
+       1. MODULAR LUXURY ENGINE — 4 RELATIONSHIP ARCHETYPES
+       Mengubah data-archetype di <html> otomatis menyelaraskan tipografi,
+       palet warna, kontras, nuansa spotlight, serta kartu foil 3D.
+    ========================================================================= */
+    :root {
+      /* 8px Base Spacing Scale */
+      --space-1: 0.25rem;
+      --space-2: 0.5rem;
+      --space-3: 1rem;
+      --space-4: 1.5rem;
+      --space-5: 2.25rem;
+      --space-6: 3.5rem;
+      --space-7: 5rem;
+      --space-8: 6.5rem;
+
+      /* Motion Curves */
+      --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+      --ease-curtain: cubic-bezier(0.76, 0, 0.24, 1);
+
+      /* ARCHETYPE 1 (DEFAULT): Heirloom Ivory */
+      --font-display: 'Cormorant Garamond', Georgia, serif;
+      --font-body: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --bg-page: #F7F3ED;
+      --bg-surface: #EFE8DE;
+      --bg-card: #FCF9F5;
+      --bg-header: rgba(247, 243, 237, 0.86);
+      --text-primary: #211C18;
+      --text-secondary: #433A33;
+      --text-muted: #74685E;
+      --accent: #8C4A4F;
+      --accent-soft: rgba(140, 74, 79, 0.13);
+      --accent-contrast: #FFFFFF;
+      --border-hairline: rgba(33, 28, 24, 0.14);
+      --border-subtle: rgba(33, 28, 24, 0.08);
+      --spotlight-color: rgba(140, 74, 79, 0.11);
+      --memory-bg: #1D1817;
+      --memory-text: #F7F2EC;
+      --memory-gold: #DEB8A0;
+      --voucher-bg: linear-gradient(135deg, #281B1D 0%, #43282D 52%, #221618 100%);
+      --voucher-text: #FAF4F0;
+      --voucher-gold: #E4C2AA;
+      --shadow-editorial: 0 24px 60px -24px rgba(33, 28, 24, 0.18);
+    }
+
+    /* ARCHETYPE 2: Velvet Noir (Dark Cinema) */
+    :root[data-archetype="velvet-noir"] {
+      --font-display: 'Playfair Display', Georgia, serif;
+      --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      --bg-page: #0E0D10;
+      --bg-surface: #151419;
+      --bg-card: #1A1820;
+      --bg-header: rgba(14, 13, 16, 0.86);
+      --text-primary: #F4EFEA;
+      --text-secondary: #D2C9C0;
+      --text-muted: #978D84;
+      --accent: #D8AE7E;
+      --accent-soft: rgba(216, 174, 126, 0.15);
+      --accent-contrast: #14110E;
+      --border-hairline: rgba(244, 239, 234, 0.15);
+      --border-subtle: rgba(244, 239, 234, 0.08);
+      --spotlight-color: rgba(216, 174, 126, 0.14);
+      --memory-bg: #16141A;
+      --memory-text: #F5F0EA;
+      --memory-gold: #E5C294;
+      --voucher-bg: linear-gradient(135deg, #1B1815 0%, #31281E 50%, #151210 100%);
+      --voucher-text: #FAF5EC;
+      --voucher-gold: #E8C58E;
+      --shadow-editorial: 0 28px 66px -20px rgba(0, 0, 0, 0.68);
+    }
+
+    /* ARCHETYPE 3: Garden Poetics */
+    :root[data-archetype="garden-poetics"] {
+      --font-display: 'Instrument Serif', Georgia, serif;
+      --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --bg-page: #F3F6F2;
+      --bg-surface: #E7EEE6;
+      --bg-card: #FFFFFF;
+      --bg-header: rgba(243, 246, 242, 0.86);
+      --text-primary: #1E2620;
+      --text-secondary: #3B473E;
+      --text-muted: #657368;
+      --accent: #536E5A;
+      --accent-soft: rgba(83, 110, 90, 0.13);
+      --accent-contrast: #FFFFFF;
+      --border-hairline: rgba(30, 38, 32, 0.13);
+      --border-subtle: rgba(30, 38, 32, 0.07);
+      --spotlight-color: rgba(83, 110, 90, 0.12);
+      --memory-bg: #19241C;
+      --memory-text: #F2F6F3;
+      --memory-gold: #CAD8BB;
+      --voucher-bg: linear-gradient(135deg, #1B291F 0%, #2D4233 52%, #17231A 100%);
+      --voucher-text: #F3F7F4;
+      --voucher-gold: #D0DEC0;
+      --shadow-editorial: 0 24px 60px -24px rgba(30, 38, 32, 0.16);
+    }
+
+    /* ARCHETYPE 4: Parisian Editorial */
+    :root[data-archetype="parisian-editorial"] {
+      --font-display: 'Bodoni Moda', Georgia, serif;
+      --font-body: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --bg-page: #FAF9F7;
+      --bg-surface: #F1EFEA;
+      --bg-card: #FFFFFF;
+      --bg-header: rgba(250, 249, 247, 0.88);
+      --text-primary: #141212;
+      --text-secondary: #353030;
+      --text-muted: #6D6565;
+      --accent: #8E1F2F;
+      --accent-soft: rgba(142, 31, 47, 0.11);
+      --accent-contrast: #FFFFFF;
+      --border-hairline: rgba(20, 18, 18, 0.15);
+      --border-subtle: rgba(20, 18, 18, 0.08);
+      --spotlight-color: rgba(142, 31, 47, 0.10);
+      --memory-bg: #141112;
+      --memory-text: #FAF8F6;
+      --memory-gold: #E4B7BE;
+      --voucher-bg: linear-gradient(135deg, #181113 0%, #34161D 54%, #130D0E 100%);
+      --voucher-text: #FAF8F8;
+      --voucher-gold: #E8C0C6;
+      --shadow-editorial: 0 24px 56px -24px rgba(0, 0, 0, 0.22);
+    }
+
+    /* =========================================================================
+       2. RESET & BASE FOUNDATION
+    ========================================================================= */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
+    html {
+      font-size: 16px;
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      font-family: var(--font-body);
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      line-height: 1.72;
+      min-height: 100vh;
+      min-height: 100dvh;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      transition: background-color 420ms ease, color 420ms ease;
+    }
+
+    body.is-locked {
+      overflow: hidden;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    button {
+      font-family: inherit;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    /* Canvas Starlight & Petal Embers (Zero Idle CPU) */
+    #ember-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 95;
+    }
+
+    /* =========================================================================
+       3. OPTIONAL LAYER 0: ROMANTIC MEMORY LOCK (PRIVATE PASSCODE GATE)
+       Menggunakan verifikasi SHA-256 (client-side romantic lock) + keypad taktil.
+    ========================================================================= */
+    .passcode-gate {
+      position: fixed;
+      inset: 0;
+      z-index: 80;
+      background:
+        radial-gradient(circle at 50% 18%, rgba(216, 174, 126, 0.14), transparent 55%),
+        #110F10;
+      color: #F6F1EA;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding:
+        max(1.5rem, env(safe-area-inset-top))
+        var(--space-4)
+        max(2rem, env(safe-area-inset-bottom));
+      text-align: center;
+      transition: opacity 650ms var(--ease-editorial), transform 650ms var(--ease-editorial), visibility 650ms ease;
+    }
+
+    .passcode-gate.is-unlocked {
+      opacity: 0;
+      transform: scale(1.03);
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .lock-panel {
+      width: min(360px, 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .lock-emblem {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      background: rgba(255, 255, 255, 0.05);
+      display: grid;
+      place-items: center;
+      margin-bottom: var(--space-3);
+      color: var(--voucher-gold);
+    }
+
+    .lock-kicker {
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: rgba(246, 241, 234, 0.68);
+      margin-bottom: 0.45rem;
+    }
+
+    .lock-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.8rem, 6.5vw, 2.35rem);
+      font-weight: 400;
+      line-height: 1.15;
+      color: #FFFFFF;
+      margin-bottom: 0.5rem;
+    }
+
+    .lock-prompt {
+      font-size: 0.88rem;
+      line-height: 1.55;
+      color: rgba(246, 241, 234, 0.78);
+      max-width: 30ch;
+      margin-bottom: var(--space-4);
+    }
+
+    /* Indikator Titik Passcode */
+    .pin-dots {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.75rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .pin-dots.is-error {
+      animation: lockShake 420ms ease;
+    }
+
+    .pin-dot {
+      width: 13px;
+      height: 13px;
+      border-radius: 50%;
+      border: 1.5px solid rgba(255, 255, 255, 0.36);
+      background: transparent;
+      transition: background-color 180ms ease, border-color 180ms ease, transform 180ms var(--ease-editorial);
+    }
+
+    .pin-dot.is-filled {
+      background: var(--voucher-gold);
+      border-color: var(--voucher-gold);
+      transform: scale(1.14);
+    }
+
+    .lock-feedback {
+      font-size: 0.78rem;
+      min-height: 1.4em;
+      color: #F2A8A8;
+      margin-bottom: 0.85rem;
+    }
+
+    /* Tactile Numeric Keypad (1-Thumb Friendly di Smartphone) */
+    .keypad-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 66px);
+      gap: 0.75rem 1.05rem;
+      justify-content: center;
+      margin-bottom: var(--space-4);
+    }
+
+    .keypad-btn {
+      width: 66px;
+      height: 66px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: rgba(255, 255, 255, 0.05);
+      color: #FFFFFF;
+      font-family: var(--font-display);
+      font-size: 1.55rem;
+      font-weight: 400;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      transition: background-color 160ms ease, border-color 160ms ease, transform 140ms ease;
+    }
+
+    .keypad-btn:hover {
+      background: rgba(255, 255, 255, 0.13);
+      border-color: rgba(255, 255, 255, 0.34);
+    }
+
+    .keypad-btn:active {
+      transform: scale(0.92);
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    .keypad-btn.is-action {
+      font-family: var(--font-body);
+      font-size: 0.74rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.72);
+      border-color: transparent;
+      background: transparent;
+    }
+
+    .keypad-btn.is-action:hover {
+      color: #FFFFFF;
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .lock-hint-box {
+      font-size: 0.8rem;
+      color: var(--voucher-gold);
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      padding: 0.55rem 0.95rem;
+      border-radius: 999px;
+      margin-bottom: 0.5rem;
+    }
+
+    .lock-demo-note {
+      font-size: 0.72rem;
+      color: rgba(246, 241, 234, 0.54);
+      margin-top: 0.35rem;
+    }
+
+    /* =========================================================================
+       4. STICKY EDITORIAL HEADER (PROGRESS BAR + CHAPTER + MINI AUDIO PLAYER)
+    ========================================================================= */
+    .editorial-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 50;
+      background: var(--bg-header);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border-subtle);
+      transform: translateY(-100%);
+      opacity: 0;
+      transition: transform 550ms var(--ease-editorial), opacity 550ms ease, background-color 350ms ease;
+    }
+
+    .editorial-header.is-visible {
+      transform: translateY(0);
+      opacity: 1;
+    }
+
+    .reading-progress-track {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 2.5px;
+      background: var(--border-subtle);
+      overflow: hidden;
+    }
+
+    .reading-progress-bar {
+      width: 100%;
+      height: 100%;
+      background: var(--accent);
+      transform-origin: left center;
+      transform: scaleX(0);
+      will-change: transform;
+    }
+
+    .header-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding:
+        calc(0.62rem + env(safe-area-inset-top))
+        var(--space-4)
+        0.62rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .header-brand {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .header-edition {
+      font-size: 0.66rem;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .header-chapter {
+      font-family: var(--font-display);
+      font-size: 1.06rem;
+      font-weight: 500;
+      line-height: 1.2;
+      color: var(--text-primary);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    /* Mini Editorial Audio Player */
+    .mini-audio-btn {
+      appearance: none;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-card);
+      color: var(--text-primary);
+      border-radius: 999px;
+      padding: 0.42rem 0.85rem 0.42rem 0.65rem;
+      min-height: 38px;
+      max-width: 185px;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      cursor: pointer;
+      font-size: 0.74rem;
+      font-weight: 500;
+      transition: border-color 220ms ease, transform 220ms var(--ease-editorial), background-color 220ms ease;
+    }
+
+    .mini-audio-btn:hover {
+      border-color: var(--accent);
+    }
+
+    .mini-audio-btn:active {
+      transform: scale(0.96);
+    }
+
+    .mini-audio-btn:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .mini-eq {
+      display: inline-flex;
+      align-items: flex-end;
+      gap: 2px;
+      height: 12px;
+      width: 12px;
+      flex-shrink: 0;
+    }
+
+    .mini-eq span {
+      width: 2px;
+      height: 4px;
+      background: var(--accent);
+      border-radius: 2px;
+    }
+
+    .mini-audio-btn.is-playing .mini-eq span:nth-child(1) {
+      animation: eqPulse 0.8s ease-in-out infinite;
+    }
+    .mini-audio-btn.is-playing .mini-eq span:nth-child(2) {
+      animation: eqPulse 0.6s ease-in-out 0.2s infinite;
+    }
+    .mini-audio-btn.is-playing .mini-eq span:nth-child(3) {
+      animation: eqPulse 0.9s ease-in-out 0.1s infinite;
+    }
+
+    .mini-audio-title {
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    /* =========================================================================
+       5. LAYER 1: CINEMATIC FULL-BLEED OPENING (CURTAIN REVEAL)
+    ========================================================================= */
+    .cover-curtain {
+      position: fixed;
+      inset: 0;
+      z-index: 70;
+      background-color: #131110;
+      color: #F7F3EC;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+      transform: translateY(0);
+      transition: transform 950ms var(--ease-curtain), visibility 950ms ease;
+      will-change: transform;
+    }
+
+    .cover-curtain.is-lifted {
+      transform: translateY(-102%);
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .cover-bg-media {
+      position: absolute;
+      inset: -4%;
+      z-index: 0;
+      transform: translate3d(var(--px, 0px), var(--py, 0px), 0) scale(1.06);
+      transition: transform 650ms var(--ease-editorial);
+      will-change: transform;
+    }
+
+    .cover-bg-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 25%;
+      filter: brightness(0.7) contrast(1.05);
+      animation: coverSlowZoom 24s ease-in-out infinite alternate;
+    }
+
+    .cover-scrim {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      background:
+        linear-gradient(
+          to bottom,
+          rgba(12, 10, 11, 0.58) 0%,
+          rgba(12, 10, 11, 0.25) 42%,
+          rgba(12, 10, 11, 0.82) 100%
+        );
+    }
+
+    .cover-content {
+      position: relative;
+      z-index: 2;
+      flex: 1;
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding:
+        max(1.45rem, env(safe-area-inset-top))
+        var(--space-4)
+        max(2rem, env(safe-area-inset-bottom));
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .cover-masthead {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.22);
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: rgba(247, 243, 236, 0.88);
+    }
+
+    .cover-center {
+      margin: auto 0;
+      padding: var(--space-5) 0;
+      text-align: center;
+    }
+
+    .cover-kicker {
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: rgba(247, 243, 236, 0.82);
+      margin-bottom: var(--space-3);
+      opacity: 0;
+      animation: editorialRise 850ms var(--ease-editorial) 150ms forwards;
+    }
+
+    .cover-title {
+      font-family: var(--font-display);
+      font-size: clamp(2.9rem, 11vw, 6rem);
+      font-weight: 400;
+      line-height: 0.98;
+      letter-spacing: -0.02em;
+      color: #FFFFFF;
+      margin-bottom: var(--space-3);
+      opacity: 0;
+      animation: editorialRise 950ms var(--ease-editorial) 280ms forwards;
+    }
+
+    .cover-title .amp {
+      font-style: italic;
+      font-weight: 400;
+      opacity: 0.88;
+      margin: 0 0.14em;
+    }
+
+    .cover-subtitle {
+      font-family: var(--font-display);
+      font-style: italic;
+      font-size: clamp(1.22rem, 4.2vw, 1.85rem);
+      font-weight: 400;
+      line-height: 1.35;
+      color: rgba(247, 243, 236, 0.92);
+      max-width: 28ch;
+      margin: 0 auto;
+      opacity: 0;
+      animation: editorialRise 950ms var(--ease-editorial) 420ms forwards;
+    }
+
+    .cover-footer-cta {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.85rem;
+      padding-bottom: 2.2rem;
+      opacity: 0;
+      animation: editorialRise 950ms var(--ease-editorial) 560ms forwards;
+    }
+
+    .btn-cover-enter {
+      appearance: none;
+      border: 1px solid rgba(255, 255, 255, 0.58);
+      background: rgba(255, 255, 255, 0.12);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      color: #FFFFFF;
+      font-size: 0.82rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      padding: 1rem 2.15rem;
+      min-height: 50px;
+      border-radius: 999px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      transition: background-color 280ms ease, color 280ms ease, transform 240ms var(--ease-editorial), border-color 280ms ease;
+    }
+
+    .btn-cover-enter:hover {
+      background: #FFFFFF;
+      color: #141210;
+      border-color: #FFFFFF;
+    }
+
+    .btn-cover-enter:active {
+      transform: scale(0.96);
+    }
+
+    .btn-cover-enter:focus-visible {
+      outline: 2px solid #FFFFFF;
+      outline-offset: 4px;
+    }
+
+    .btn-cover-enter svg {
+      width: 16px;
+      height: 16px;
+      transition: transform 260ms var(--ease-editorial);
+    }
+
+    .btn-cover-enter:hover svg {
+      transform: translateX(4px);
+    }
+
+    .btn-cover-silent {
+      appearance: none;
+      background: transparent;
+      border: none;
+      color: rgba(247, 243, 236, 0.74);
+      font-size: 0.76rem;
+      letter-spacing: 0.08em;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+      padding: 0.35rem 0.65rem;
+      cursor: pointer;
+      transition: color 200ms ease;
+    }
+
+    .btn-cover-silent:hover {
+      color: #FFFFFF;
+    }
+
+    /* =========================================================================
+       6. MAIN STORY CONTAINER & SHARED CHAPTER TYPOGRAPHY
+    ========================================================================= */
+    .story-main {
+      position: relative;
+      z-index: 1;
+      padding-top: 4.5rem;
+    }
+
+    .editorial-container {
+      width: 100%;
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 var(--space-4);
+    }
+
+    .editorial-narrow {
+      max-width: 740px;
+    }
+
+    .chapter-section {
+      padding: var(--space-7) 0;
+      position: relative;
+    }
+
+    .chapter-section + .chapter-section {
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .chapter-meta {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      margin-bottom: var(--space-4);
+    }
+
+    .chapter-num {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--accent);
+      white-space: nowrap;
+    }
+
+    .chapter-line {
+      flex: 1;
+      max-width: 84px;
+      height: 1px;
+      background: var(--border-hairline);
+    }
+
+    .chapter-label {
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    .chapter-heading {
+      font-family: var(--font-display);
+      font-size: clamp(2.1rem, 6.8vw, 3.5rem);
+      font-weight: 400;
+      line-height: 1.08;
+      letter-spacing: -0.015em;
+      color: var(--text-primary);
+      margin-bottom: var(--space-3);
+      max-width: 19ch;
+    }
+
+    .chapter-lead {
+      font-size: 1rem;
+      color: var(--text-muted);
+      max-width: 52ch;
+      line-height: 1.75;
+    }
+
+    /* Editorial Scroll Reveal (1x) */
+    [data-reveal] {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 850ms var(--ease-editorial), transform 850ms var(--ease-editorial);
+    }
+
+    [data-reveal].is-in {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* =========================================================================
+       7. CHAPTER 01: PROLOG & LIVE EDITORIAL TIME COUNTER
+    ========================================================================= */
+    .opening-quote {
+      font-family: var(--font-display);
+      font-size: clamp(1.85rem, 6vw, 3.1rem);
+      font-weight: 400;
+      line-height: 1.24;
+      letter-spacing: -0.01em;
+      color: var(--text-primary);
+      margin-bottom: var(--space-5);
+    }
+
+    .opening-quote em {
+      color: var(--accent);
+      font-style: italic;
+    }
+
+    /* Live Real-Time Editorial Time Ledger (Tahun s/d Detik) */
+    .time-chronicle {
+      margin-bottom: var(--space-5);
+      background: var(--bg-card);
+      border: 1px solid var(--border-hairline);
+      border-radius: 10px;
+      padding: var(--space-4);
+      box-shadow: var(--shadow-editorial);
+    }
+
+    .chronicle-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.4rem 1rem;
+      padding-bottom: 0.9rem;
+      margin-bottom: 1.15rem;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .chronicle-label {
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .chronicle-total {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .chronicle-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.1rem 0.5rem;
+      text-align: center;
+    }
+
+    .chronicle-cell {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .chronicle-num {
+      font-family: var(--font-display);
+      font-size: clamp(1.85rem, 6.2vw, 2.55rem);
+      font-weight: 500;
+      line-height: 1;
+      color: var(--text-primary);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .chronicle-unit {
+      margin-top: 0.35rem;
+      font-size: 0.64rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    @media (min-width: 640px) {
+      .chronicle-grid {
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+        gap: 0.5rem;
+      }
+
+      .chronicle-cell + .chronicle-cell::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 1px;
+        height: 32px;
+        background: var(--border-subtle);
+      }
+    }
+
+    .opening-reflection {
+      display: grid;
+      gap: var(--space-4);
+      padding-top: var(--space-4);
+      border-top: 1px solid var(--border-hairline);
+    }
+
+    .opening-reflection p {
+      font-size: 1.02rem;
+      line-height: 1.84;
+      color: var(--text-secondary);
+      max-width: 58ch;
+    }
+
+    .opening-dedication {
+      font-size: 0.76rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    @media (min-width: 760px) {
+      .opening-reflection {
+        grid-template-columns: 0.34fr 0.66fr;
+        align-items: start;
+      }
+    }
+
+    /* =========================================================================
+       8. CHAPTER 02: SCROLL-DRIVEN DETAILED RELATIONSHIP TIMELINE
+    ========================================================================= */
+    .timeline-shell {
+      position: relative;
+      margin-top: var(--space-5);
+      padding-left: 2rem;
+    }
+
+    .timeline-rail {
+      position: absolute;
+      top: 0.5rem;
+      bottom: 0.5rem;
+      left: 7px;
+      width: 1.5px;
+      background: var(--border-hairline);
+    }
+
+    .timeline-rail-fill {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: var(--accent);
+      transform-origin: top center;
+      transform: scaleY(0);
+      will-change: transform;
+    }
+
+    .timeline-list {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-6);
+    }
+
+    .timeline-item {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-3);
+      padding: 0.9rem 1rem;
+      margin-left: -1rem;
+      border-radius: 10px;
+      border: 1px solid transparent;
+      transition:
+        background-color 360ms var(--ease-editorial),
+        border-color 360ms var(--ease-editorial),
+        transform 360ms var(--ease-editorial);
+    }
+
+    .timeline-dot {
+      position: absolute;
+      left: calc(-2rem + 1px + 1rem);
+      top: 1.4rem;
+      width: 13px;
+      height: 13px;
+      border-radius: 50%;
+      background: var(--bg-page);
+      border: 2px solid var(--border-hairline);
+      transition:
+        border-color 350ms ease,
+        background-color 350ms ease,
+        transform 350ms var(--ease-editorial),
+        box-shadow 350ms ease;
+    }
+
+    .timeline-item.is-active .timeline-dot {
+      background: var(--accent);
+      border-color: var(--accent);
+      transform: scale(1.22);
+      box-shadow: 0 0 0 6px var(--accent-soft);
+    }
+
+    .timeline-year {
+      font-size: 0.74rem;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.35rem;
+    }
+
+    .timeline-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.5rem, 4.6vw, 2.05rem);
+      font-weight: 400;
+      line-height: 1.2;
+      color: var(--text-primary);
+      margin-bottom: 0.58rem;
+      transition: color 280ms ease;
+    }
+
+    .timeline-desc {
+      font-size: 0.98rem;
+      line-height: 1.76;
+      color: var(--text-secondary);
+      max-width: 48ch;
+    }
+
+    .timeline-thumb {
+      width: 100%;
+      max-width: 360px;
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      border-radius: 6px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+    }
+
+    .timeline-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 22%;
+      transition: transform 650ms var(--ease-editorial);
+    }
+
+    .timeline-item.is-active .timeline-thumb img,
+    .timeline-item.is-focus .timeline-thumb img,
+    .timeline-item.is-touch-active .timeline-thumb img {
+      transform: scale(1.045);
+    }
+
+    .timeline-item.is-focus,
+    .timeline-item.is-touch-active,
+    .timeline-item:hover {
+      background: var(--bg-surface);
+      border-color: var(--border-subtle);
+      transform: translateX(4px);
+    }
+
+    .timeline-item.is-focus .timeline-title,
+    .timeline-item.is-touch-active .timeline-title,
+    .timeline-item:hover .timeline-title {
+      color: var(--accent);
+    }
+
+    @media (min-width: 780px) {
+      .timeline-shell {
+        padding-left: 3rem;
+      }
+
+      .timeline-dot {
+        left: calc(-3rem + 1px + 1rem);
+      }
+
+      .timeline-item {
+        grid-template-columns: 1.15fr 0.85fr;
+        align-items: center;
+        gap: var(--space-5);
+      }
+
+      .timeline-thumb {
+        max-width: none;
+      }
+    }
+
+    /* =========================================================================
+       9. CHAPTER 03: ADVANCED ASYMMETRIC GALLERY (ANTI-OVERLAP MOBILE + 3D TILT)
+    ========================================================================= */
+    .editorial-gallery {
+      margin-top: var(--space-5);
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.5rem 0.95rem;
+      align-items: start;
+    }
+
+    .gallery-figure {
+      margin: 0;
+      min-width: 0;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      outline: none;
+      transform-style: preserve-3d;
+      perspective: 900px;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    /* Komposisi Asimetris Mobile: Foto 1, 4, 7... full-width featured */
+    .gallery-figure:nth-child(3n + 1) {
+      grid-column: span 2;
+    }
+
+    .gallery-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      overflow: hidden;
+      background: var(--bg-surface);
+      border-radius: 8px;
+      border: 1px solid var(--border-subtle);
+      transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) scale(var(--frame-scale, 1));
+      transition:
+        transform 420ms var(--ease-editorial),
+        box-shadow 380ms var(--ease-editorial),
+        border-color 300ms ease;
+      will-change: transform;
+    }
+
+    .gallery-figure.is-touching .gallery-frame {
+      transition:
+        transform 70ms linear,
+        box-shadow 260ms ease,
+        border-color 220ms ease;
+    }
+
+    .gallery-figure:nth-child(3n + 1) .gallery-frame {
+      aspect-ratio: 16 / 10;
+    }
+
+    .gallery-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 24%;
+      transition: transform 720ms var(--ease-editorial);
+    }
+
+    /* Kilau sheen diagonal lembut */
+    .gallery-frame::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      background: linear-gradient(
+        118deg,
+        transparent 22%,
+        rgba(255, 255, 255, 0.22) 48%,
+        transparent 72%
+      );
+      transform: translateX(-115%);
+      transition: transform 820ms var(--ease-editorial);
+      pointer-events: none;
+    }
+
+    /* Cahaya spekular halus mengikuti jari / kursor */
+    .gallery-frame::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      background: radial-gradient(
+        220px circle at var(--gx, 50%) var(--gy, 50%),
+        rgba(255, 255, 255, 0.24),
+        transparent 68%
+      );
+      opacity: 0;
+      transition: opacity 320ms ease;
+      pointer-events: none;
+    }
+
+    .gallery-figure:hover .gallery-frame::before,
+    .gallery-figure.is-focus .gallery-frame::before,
+    .gallery-figure.is-touch-active .gallery-frame::before {
+      transform: translateX(115%);
+    }
+
+    .gallery-figure:hover .gallery-frame::after,
+    .gallery-figure.is-touch-active .gallery-frame::after {
+      opacity: 1;
+    }
+
+    .gallery-figure:hover .gallery-frame,
+    .gallery-figure.is-focus .gallery-frame,
+    .gallery-figure.is-touch-active .gallery-frame {
+      border-color: var(--accent);
+      box-shadow: var(--shadow-editorial);
+    }
+
+    .gallery-figure:hover .gallery-frame img,
+    .gallery-figure.is-focus .gallery-frame img,
+    .gallery-figure.is-touch-active .gallery-frame img {
+      transform: scale(1.045);
+    }
+
+    .gallery-figure:focus-visible .gallery-frame {
+      outline: 2px solid var(--accent);
+      outline-offset: 4px;
+    }
+
+    .gallery-badge {
+      position: absolute;
+      right: 0.55rem;
+      bottom: 0.55rem;
+      z-index: 3;
+      background: rgba(15, 14, 13, 0.72);
+      color: #FFFFFF;
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      font-size: 0.58rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 0.28rem 0.62rem;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      transition: background-color 260ms ease, color 260ms ease, border-color 260ms ease, transform 300ms var(--ease-editorial);
+    }
+
+    .gallery-figure:nth-child(3n + 1) .gallery-badge {
+      right: 0.7rem;
+      bottom: 0.7rem;
+      font-size: 0.64rem;
+      padding: 0.34rem 0.74rem;
+    }
+
+    .gallery-figure:hover .gallery-badge,
+    .gallery-figure.is-focus .gallery-badge,
+    .gallery-figure.is-touch-active .gallery-badge {
+      background: var(--accent);
+      color: var(--accent-contrast);
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    /* Mobile 2-Kolom: Tanggal di atas Judul (Anti Tabrakan di Layar 360px) */
+    .gallery-caption-row {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.28rem;
+      padding-top: 0.72rem;
+      min-width: 0;
+      width: 100%;
+    }
+
+    .gallery-figure:nth-child(3n + 1) .gallery-caption-row {
+      flex-direction: row;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.3rem 0.75rem;
+      padding-top: 0.85rem;
+    }
+
+    .gallery-title {
+      font-family: var(--font-display);
+      font-size: 1.08rem;
+      font-weight: 500;
+      line-height: 1.26;
+      color: var(--text-primary);
+      position: relative;
+      display: inline-block;
+      max-width: 100%;
+      overflow-wrap: break-word;
+    }
+
+    .gallery-figure:nth-child(3n + 1) .gallery-title {
+      font-size: 1.32rem;
+      flex: 1 1 auto;
+      min-width: 0;
+    }
+
+    .gallery-title::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -3px;
+      width: 100%;
+      height: 1px;
+      background: var(--accent);
+      transform-origin: left center;
+      transform: scaleX(0);
+      transition: transform 420ms var(--ease-editorial);
+    }
+
+    .gallery-figure:hover .gallery-title::after,
+    .gallery-figure.is-focus .gallery-title::after,
+    .gallery-figure.is-touch-active .gallery-title::after {
+      transform: scaleX(1);
+    }
+
+    .gallery-date {
+      order: -1;
+      font-size: 0.62rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      line-height: 1.3;
+      max-width: 100%;
+    }
+
+    .gallery-figure:nth-child(3n + 1) .gallery-date {
+      order: 0;
+      font-size: 0.68rem;
+      flex-shrink: 0;
+      white-space: nowrap;
+    }
+
+    @media (min-width: 780px) {
+      .editorial-gallery {
+        grid-template-columns: repeat(12, minmax(0, 1fr));
+        gap: 2.2rem 1.75rem;
+      }
+
+      .gallery-figure:nth-child(3n + 1) {
+        grid-column: span 7;
+      }
+
+      .gallery-figure:nth-child(3n + 1) .gallery-frame {
+        aspect-ratio: 4 / 4.4;
+      }
+
+      .gallery-figure:nth-child(3n + 2) {
+        grid-column: span 5;
+        margin-top: 3.5rem;
+      }
+
+      .gallery-figure:nth-child(3n + 2) .gallery-frame {
+        aspect-ratio: 4 / 4.8;
+      }
+
+      .gallery-figure:nth-child(3n + 3) {
+        grid-column: 2 / span 10;
+      }
+
+      .gallery-figure:nth-child(3n + 3) .gallery-frame {
+        aspect-ratio: 16 / 9;
+      }
+
+      .gallery-badge,
+      .gallery-figure:nth-child(3n + 1) .gallery-badge {
+        right: 0.75rem;
+        bottom: 0.75rem;
+        font-size: 0.66rem;
+        padding: 0.34rem 0.72rem;
+      }
+
+      .gallery-caption-row,
+      .gallery-figure:nth-child(3n + 1) .gallery-caption-row {
+        flex-direction: row;
+        align-items: baseline;
+        justify-content: space-between;
+        flex-wrap: nowrap;
+        gap: 0.85rem;
+        padding-top: 0.8rem;
+      }
+
+      .gallery-title,
+      .gallery-figure:nth-child(3n + 1) .gallery-title {
+        font-size: 1.24rem;
+      }
+
+      .gallery-date,
+      .gallery-figure:nth-child(3n + 1) .gallery-date {
+        order: 0;
+        font-size: 0.7rem;
+        white-space: nowrap;
+        flex-shrink: 0;
+      }
+    }
+
+    /* =========================================================================
+       10. CHAPTER 04: SPECIAL MEMORY SPOTLIGHT (SINEMATIK KONTRAS TINGGI)
+    ========================================================================= */
+    .memory-spotlight-card {
+      margin-top: var(--space-5);
+      background: var(--memory-bg);
+      color: var(--memory-text);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 28px 64px -22px rgba(0, 0, 0, 0.45);
+      display: grid;
+      grid-template-columns: 1fr;
+    }
+
+    .memory-media {
+      position: relative;
+      aspect-ratio: 16 / 11;
+      overflow: hidden;
+      background: #0F0D0E;
+    }
+
+    .memory-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 30%;
+      transition: transform 900ms var(--ease-editorial);
+    }
+
+    .memory-spotlight-card:hover .memory-media img {
+      transform: scale(1.04);
+    }
+
+    .memory-stamp {
+      position: absolute;
+      left: 1rem;
+      bottom: 1rem;
+      background: rgba(14, 12, 13, 0.76);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      color: var(--memory-gold);
+      padding: 0.42rem 0.85rem;
+      border-radius: 999px;
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    .memory-body {
+      padding: var(--space-5) var(--space-4);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .memory-date {
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--memory-gold);
+      margin-bottom: 0.55rem;
+    }
+
+    .memory-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.75rem, 5.4vw, 2.45rem);
+      font-weight: 400;
+      line-height: 1.15;
+      color: #FFFFFF;
+      margin-bottom: var(--space-3);
+    }
+
+    .memory-story p {
+      font-size: 0.98rem;
+      line-height: 1.8;
+      color: rgba(247, 242, 236, 0.84);
+    }
+
+    .memory-story p + p {
+      margin-top: 1rem;
+    }
+
+    .memory-quote {
+      margin-top: var(--space-4);
+      padding-top: var(--space-3);
+      border-top: 1px solid rgba(255, 255, 255, 0.15);
+      font-family: var(--font-display);
+      font-style: italic;
+      font-size: 1.24rem;
+      line-height: 1.45;
+      color: var(--memory-gold);
+    }
+
+    @media (min-width: 820px) {
+      .memory-spotlight-card {
+        grid-template-columns: 1.05fr 0.95fr;
+      }
+
+      .memory-media {
+        aspect-ratio: auto;
+        min-height: 440px;
+      }
+
+      .memory-body {
+        padding: var(--space-6) var(--space-5);
+      }
+    }
+
+    /* =========================================================================
+       11. CHAPTER 05: INTERACTIVE LOVE LETTER (SEALED UNFOLD + SPOTLIGHT)
+    ========================================================================= */
+    .sealed-letter-envelope {
+      margin-top: var(--space-4);
+      background: var(--bg-card);
+      border: 1px solid var(--border-hairline);
+      border-radius: 10px;
+      padding: var(--space-6) var(--space-4);
+      text-align: center;
+      position: relative;
+      box-shadow: var(--shadow-editorial);
+      cursor: pointer;
+      transition: transform 320ms var(--ease-editorial), border-color 280ms ease;
+    }
+
+    .sealed-letter-envelope::before {
+      content: "";
+      position: absolute;
+      inset: 10px;
+      border: 1px solid var(--border-subtle);
+      border-radius: 6px;
+      pointer-events: none;
+    }
+
+    .sealed-letter-envelope:hover {
+      border-color: var(--accent);
+      transform: translateY(-3px);
+    }
+
+    .letter-wax-btn {
+      width: 86px;
+      height: 86px;
+      margin: 0 auto var(--space-3);
+      border-radius: 50%;
+      border: 1px solid var(--accent);
+      background: var(--accent);
+      color: var(--accent-contrast);
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      letter-spacing: 0.06em;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      position: relative;
+      box-shadow: 0 14px 28px -10px rgba(0, 0, 0, 0.34);
+      transition: transform 260ms var(--ease-editorial);
+    }
+
+    .letter-wax-btn::after {
+      content: "";
+      position: absolute;
+      inset: 5px;
+      border-radius: 50%;
+      border: 1px dashed rgba(255, 255, 255, 0.45);
+    }
+
+    .sealed-letter-envelope:hover .letter-wax-btn {
+      transform: scale(1.07);
+    }
+
+    .sealed-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.45rem, 4.8vw, 1.95rem);
+      font-weight: 400;
+      color: var(--text-primary);
+      margin-bottom: 0.45rem;
+    }
+
+    .sealed-hint {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-bottom: var(--space-3);
+    }
+
+    .sealed-cta-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      border-bottom: 1px solid var(--accent);
+      padding-bottom: 0.2rem;
+    }
+
+    /* Lembar Surat Terbuka (Drop Cap + Surface Spotlight) */
+    .letter-sheet {
+      position: relative;
+      margin-top: var(--space-4);
+      background: var(--bg-card);
+      border: 1px solid var(--border-hairline);
+      border-radius: 10px;
+      padding: var(--space-5) var(--space-4);
+      box-shadow: var(--shadow-editorial);
+      overflow: hidden;
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 720ms var(--ease-editorial), transform 720ms var(--ease-editorial);
+    }
+
+    .letter-sheet.is-unfolded {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .letter-sheet::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: radial-gradient(
+        460px circle at var(--mx, 50%) var(--my, 35%),
+        var(--spotlight-color),
+        transparent 70%
+      );
+      opacity: 0;
+      transition: opacity 420ms ease;
+    }
+
+    .letter-sheet.is-spotlight::before,
+    .letter-sheet:hover::before {
+      opacity: 1;
+    }
+
+    .letter-sheet-inner {
+      position: relative;
+      z-index: 1;
+      max-width: 60ch;
+      margin: 0 auto;
+    }
+
+    .letter-salutation {
+      font-family: var(--font-display);
+      font-style: italic;
+      font-size: clamp(1.45rem, 4.5vw, 1.88rem);
+      color: var(--text-primary);
+      margin-bottom: var(--space-4);
+    }
+
+    .letter-paragraphs p {
+      font-size: 1.03rem;
+      line-height: 1.88;
+      color: var(--text-secondary);
+    }
+
+    .letter-paragraphs p + p {
+      margin-top: 1.35rem;
+    }
+
+    .letter-paragraphs p:first-of-type::first-letter {
+      font-family: var(--font-display);
+      float: left;
+      font-size: 3.8rem;
+      line-height: 0.84;
+      padding-right: 0.65rem;
+      padding-top: 0.25rem;
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    .letter-closing-sign {
+      margin-top: var(--space-5);
+      padding-top: var(--space-4);
+      border-top: 1px solid var(--border-hairline);
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      text-align: right;
+    }
+
+    .letter-closing-label {
+      font-size: 0.76rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 0.35rem;
+    }
+
+    .letter-signature {
+      font-family: var(--font-display);
+      font-style: italic;
+      font-size: clamp(1.8rem, 5vw, 2.35rem);
+      color: var(--text-primary);
+      line-height: 1.15;
+    }
+
+    @media (min-width: 720px) {
+      .letter-sheet {
+        padding: var(--space-6) var(--space-6);
+      }
+    }
+
+    /* =========================================================================
+       12. CHAPTER 06: CUSTOM SURPRISE RITUAL (PRESS & HOLD -> 3D FOIL VOUCHER)
+    ========================================================================= */
+    .ritual-stage {
+      position: relative;
+      margin-top: var(--space-5);
+      background: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: 10px;
+      padding: var(--space-5) var(--space-4);
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .ritual-stage::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: radial-gradient(
+        420px circle at var(--mx, 50%) var(--my, 35%),
+        var(--spotlight-color),
+        transparent 70%
+      );
+      opacity: 0;
+      transition: opacity 420ms ease;
+    }
+
+    .ritual-stage.is-spotlight::before,
+    .ritual-stage:hover::before {
+      opacity: 1;
+    }
+
+    .ritual-stage > * {
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Ilustrasi Intertwined Rings / Heartbeat Emblem Minimalis */
+    .promise-crest-wrap {
+      width: 118px;
+      margin: 0 auto var(--space-3);
+      color: var(--accent);
+      user-select: none;
+    }
+
+    .promise-crest-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+      overflow: visible;
+    }
+
+    .crest-heart {
+      transform-origin: center;
+      transform-box: fill-box;
+      animation: gentlePulse 2.4s ease-in-out infinite;
+      transition: transform 350ms var(--ease-editorial);
+    }
+
+    .crest-halo {
+      transform-origin: center;
+      transform-box: fill-box;
+      transition: opacity 400ms ease, transform 400ms ease;
+    }
+
+    .promise-crest-wrap.is-charging .crest-heart {
+      animation: fastHeartbeat 0.36s ease-in-out infinite;
+    }
+
+    .promise-crest-wrap.is-charging .crest-halo {
+      opacity: 0.45;
+      transform: scale(1.18);
+    }
+
+    .promise-crest-wrap.is-unlocked .crest-heart {
+      animation: none;
+      transform: scale(1.12);
+    }
+
+    .ritual-status {
+      font-family: var(--font-display);
+      font-style: italic;
+      font-size: 1.25rem;
+      color: var(--text-primary);
+      margin-bottom: var(--space-4);
+      min-height: 1.6em;
+    }
+
+    /* Tombol Lingkaran Press-and-Hold (1.45 detik) */
+    .hold-control-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.85rem;
+    }
+
+    .hold-btn {
+      position: relative;
+      width: 118px;
+      height: 118px;
+      border-radius: 50%;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-card);
+      color: var(--text-primary);
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      user-select: none;
+      touch-action: none;
+      box-shadow: 0 10px 28px -12px rgba(0, 0, 0, 0.22);
+      transition: transform 220ms var(--ease-editorial), border-color 220ms ease, background-color 220ms ease;
+    }
+
+    .hold-btn:hover {
+      border-color: var(--accent);
+    }
+
+    .hold-btn.is-holding {
+      transform: scale(0.94);
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .hold-btn:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 5px;
+    }
+
+    .hold-ring {
+      position: absolute;
+      inset: -4px;
+      width: calc(100% + 8px);
+      height: calc(100% + 8px);
+      transform: rotate(-90deg);
+      pointer-events: none;
+    }
+
+    .hold-ring circle {
+      fill: none;
+      stroke-width: 2.5;
+    }
+
+    .hold-ring .ring-track {
+      stroke: var(--border-subtle);
+    }
+
+    .hold-ring .ring-progress {
+      stroke: var(--accent);
+      stroke-linecap: round;
+      stroke-dasharray: 364;
+      stroke-dashoffset: 364;
+    }
+
+    .hold-btn-text {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      line-height: 1.35;
+      padding: 0 0.7rem;
+      pointer-events: none;
+    }
+
+    .tap-fallback-btn {
+      appearance: none;
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      font-size: 0.78rem;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      cursor: pointer;
+      padding: 0.3rem 0.6rem;
+      transition: color 200ms ease;
+    }
+
+    .tap-fallback-btn:hover {
+      color: var(--text-primary);
+    }
+
+    /* Kartu Foil 3D Anniversary Date Voucher / Promise Card */
+    .voucher-reveal {
+      max-height: 0;
+      opacity: 0;
+      overflow: hidden;
+      transform: translateY(18px) scale(0.97);
+      transition:
+        max-height 800ms var(--ease-editorial),
+        opacity 650ms ease,
+        transform 650ms var(--ease-editorial),
+        margin 500ms ease,
+        padding 500ms ease;
+    }
+
+    .voucher-reveal.is-unlocked {
+      max-height: 780px;
+      opacity: 1;
+      overflow: visible;
+      transform: translateY(0) scale(1);
+      margin-top: var(--space-4);
+      padding: 16px 8px 18px;
+    }
+
+    .btn-motion-sensor {
+      appearance: none;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-card);
+      color: var(--text-secondary);
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 0.45rem 0.9rem;
+      border-radius: 999px;
+      margin-bottom: 1rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      transition: background-color 220ms ease, color 220ms ease, border-color 220ms ease;
+    }
+
+    .btn-motion-sensor.is-active {
+      background: var(--accent);
+      color: var(--accent-contrast);
+      border-color: var(--accent);
+    }
+
+    .voucher-card {
+      position: relative;
+      max-width: 520px;
+      margin: 0 auto;
+      background: var(--voucher-bg);
+      color: var(--voucher-text);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: 12px;
+      padding: var(--space-5) var(--space-4);
+      overflow: hidden;
+      text-align: left;
+      touch-action: pan-y;
+      box-shadow: 0 24px 52px -18px rgba(0, 0, 0, 0.52);
+      transform: perspective(1000px) rotateX(var(--vx, 0deg)) rotateY(var(--vy, 0deg));
+      transition: transform 280ms var(--ease-editorial), box-shadow 320ms ease;
+      will-change: transform;
+    }
+
+    .voucher-card::before {
+      content: "";
+      position: absolute;
+      inset: 9px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 7px;
+      pointer-events: none;
+    }
+
+    .voucher-card::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background:
+        radial-gradient(
+          320px circle at var(--fx, 50%) var(--fy, 35%),
+          rgba(255, 240, 200, 0.28),
+          transparent 66%
+        ),
+        linear-gradient(
+          115deg,
+          transparent 24%,
+          rgba(255, 255, 255, 0.14) 50%,
+          transparent 76%
+        );
+      opacity: var(--foil-opacity, 0.55);
+      transition: opacity 280ms ease;
+    }
+
+    .voucher-top {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin-bottom: var(--space-3);
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--voucher-gold);
+    }
+
+    .voucher-title {
+      position: relative;
+      z-index: 1;
+      font-family: var(--font-display);
+      font-size: clamp(1.65rem, 5vw, 2.15rem);
+      font-weight: 400;
+      line-height: 1.18;
+      color: #FFFFFF;
+      margin-bottom: 0.75rem;
+    }
+
+    .voucher-desc {
+      position: relative;
+      z-index: 1;
+      font-size: 0.94rem;
+      line-height: 1.72;
+      color: rgba(255, 255, 255, 0.84);
+      margin-bottom: var(--space-4);
+    }
+
+    .voucher-bottom {
+      position: relative;
+      z-index: 1;
+      padding-top: var(--space-3);
+      border-top: 1px dashed rgba(255, 255, 255, 0.24);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.85rem;
+    }
+
+    .voucher-validity {
+      font-size: 0.76rem;
+      color: rgba(255, 255, 255, 0.72);
+    }
+
+    .voucher-code-btn {
+      appearance: none;
+      border: 1px solid var(--voucher-gold);
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--voucher-gold);
+      font-size: 0.76rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      padding: 0.52rem 0.95rem;
+      min-height: 38px;
+      border-radius: 6px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      transition: background-color 200ms ease, color 200ms ease, transform 180ms ease;
+    }
+
+    .voucher-code-btn:hover {
+      background: var(--voucher-gold);
+      color: #1A1612;
+    }
+
+    .voucher-code-btn:active {
+      transform: scale(0.96);
+    }
+
+    .reset-ritual-btn {
+      margin-top: var(--space-4);
+      appearance: none;
+      background: transparent;
+      border: 1px solid var(--border-hairline);
+      color: var(--text-muted);
+      font-size: 0.74rem;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      padding: 0.56rem 1.2rem;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: border-color 220ms ease, color 220ms ease;
+    }
+
+    .reset-ritual-btn:hover {
+      border-color: var(--accent);
+      color: var(--text-primary);
+    }
+
+    /* =========================================================================
+       13. EPILOGUE: EMOTIONAL CLOSING & DIRECT WHATSAPP REPLY
+    ========================================================================= */
+    .epilogue {
+      position: relative;
+      padding: var(--space-8) 0 calc(var(--space-8) + 4.5rem);
+      text-align: center;
+      border-top: 1px solid var(--border-hairline);
+      background: var(--bg-page);
+    }
+
+    .epilogue-monogram {
+      width: 80px;
+      height: 80px;
+      margin: 0 auto var(--space-4);
+      border-radius: 50%;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-surface);
+      display: grid;
+      place-items: center;
+      position: relative;
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      font-weight: 500;
+      letter-spacing: 0.05em;
+      color: var(--accent);
+    }
+
+    .epilogue-monogram em {
+      font-style: italic;
+      font-size: 1.15rem;
+      margin: 0 0.08em;
+      opacity: 0.85;
+    }
+
+    .epilogue-monogram::after {
+      content: "";
+      position: absolute;
+      inset: 5px;
+      border-radius: 50%;
+      border: 1px dashed var(--border-hairline);
+      pointer-events: none;
+    }
+
+    .epilogue-headline {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 6.2vw, 3.1rem);
+      font-weight: 400;
+      line-height: 1.16;
+      letter-spacing: -0.015em;
+      color: var(--text-primary);
+      max-width: 22ch;
+      margin: 0 auto var(--space-3);
+    }
+
+    .epilogue-sub {
+      font-size: 1rem;
+      line-height: 1.75;
+      color: var(--text-muted);
+      max-width: 44ch;
+      margin: 0 auto var(--space-5);
+    }
+
+    .epilogue-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 0.85rem;
+      margin-bottom: var(--space-6);
+    }
+
+    .btn-editorial-primary {
+      appearance: none;
+      border: 1px solid var(--accent);
+      background: var(--accent);
+      color: var(--accent-contrast);
+      text-decoration: none;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      padding: 0.92rem 1.85rem;
+      min-height: 48px;
+      border-radius: 999px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.6rem;
+      box-shadow: 0 12px 28px -12px rgba(0, 0, 0, 0.32);
+      transition: transform 240ms var(--ease-editorial), filter 220ms ease, box-shadow 240ms ease;
+    }
+
+    .btn-editorial-primary:hover {
+      filter: brightness(1.06);
+      box-shadow: 0 16px 32px -12px rgba(0, 0, 0, 0.38);
+    }
+
+    .btn-editorial-primary:active {
+      transform: scale(0.97);
+    }
+
+    .btn-editorial-outline {
+      appearance: none;
+      border: 1px solid var(--border-hairline);
+      background: transparent;
+      color: var(--text-primary);
+      text-decoration: none;
+      font-size: 0.8rem;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      padding: 0.92rem 1.7rem;
+      min-height: 48px;
+      border-radius: 999px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.55rem;
+      transition: transform 240ms var(--ease-editorial), border-color 220ms ease, background-color 220ms ease, color 220ms ease;
+    }
+
+    .btn-editorial-outline:hover {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .btn-editorial-outline:active {
+      transform: scale(0.97);
+    }
+
+    .btn-editorial-primary:focus-visible,
+    .btn-editorial-outline:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 4px;
+    }
+
+    .epilogue-colophon {
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      opacity: 0.78;
+      padding-top: var(--space-4);
+      border-top: 1px solid var(--border-subtle);
+      display: inline-block;
+    }
+
+    /* =========================================================================
+       14. CINEMATIC STORY LIGHTBOX MODAL (SWIPEABLE)
+    ========================================================================= */
+    .story-lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 105;
+      background: rgba(12, 10, 11, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      color: #F6F2EB;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding:
+        max(1.25rem, env(safe-area-inset-top))
+        var(--space-4)
+        max(1.5rem, env(safe-area-inset-bottom));
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 320ms ease, visibility 320ms ease;
+    }
+
+    .story-lightbox.is-open {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+    }
+
+    .lb-close {
+      position: fixed;
+      top: max(1rem, env(safe-area-inset-top));
+      right: max(1rem, env(safe-area-inset-right));
+      z-index: 110;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      background: rgba(20, 19, 18, 0.72);
+      color: #FFFFFF;
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      transition: background-color 220ms ease, color 220ms ease, border-color 220ms ease, transform 200ms ease;
+    }
+
+    .lb-close:hover {
+      background: #FFFFFF;
+      color: #141210;
+      border-color: #FFFFFF;
+    }
+
+    .lightbox-shell {
+      width: min(960px, 100%);
+      max-height: 88dvh;
+      display: grid;
+      grid-template-columns: 1fr;
+      background: #171516;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 32px 72px rgba(0, 0, 0, 0.65);
+      transform: translateY(16px) scale(0.97);
+      transition: transform 380ms var(--ease-editorial);
+    }
+
+    .story-lightbox.is-open .lightbox-shell {
+      transform: translateY(0) scale(1);
+    }
+
+    .lb-media-box {
+      background: #0E0D0C;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      max-height: 46dvh;
+      overflow: hidden;
+    }
+
+    .lb-media-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 24%;
+    }
+
+    .lb-story-panel {
+      padding: var(--space-4);
+      display: flex;
+      flex-direction: column;
+      overflow-y: auto;
+    }
+
+    .lb-date {
+      display: block;
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--voucher-gold);
+      margin-bottom: 0.4rem;
+    }
+
+    .lb-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.45rem, 4.5vw, 2rem);
+      font-weight: 400;
+      line-height: 1.2;
+      color: #FFFFFF;
+      margin-bottom: 0.7rem;
+    }
+
+    .lb-text {
+      font-size: 0.96rem;
+      line-height: 1.75;
+      color: rgba(246, 242, 235, 0.84);
+      margin-bottom: var(--space-4);
+    }
+
+    .lb-controls {
+      margin-top: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      padding-top: var(--space-3);
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .lb-nav-btn {
+      appearance: none;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      background: rgba(255, 255, 255, 0.06);
+      color: #F6F2EB;
+      font-size: 0.74rem;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      padding: 0.48rem 0.78rem;
+      min-height: 38px;
+      border-radius: 999px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background-color 200ms ease, color 200ms ease, border-color 200ms ease;
+    }
+
+    .lb-nav-btn:hover {
+      background: #FFFFFF;
+      color: #141210;
+      border-color: #FFFFFF;
+    }
+
+    .lb-counter {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      color: rgba(246, 242, 235, 0.65);
+      white-space: nowrap;
+    }
+
+    @media (min-width: 780px) {
+      .lightbox-shell {
+        grid-template-columns: 1.25fr 0.75fr;
+        max-height: 78dvh;
+      }
+
+      .lb-media-box {
+        max-height: 78dvh;
+      }
+
+      .lb-story-panel {
+        padding: var(--space-5);
+      }
+
+      .lb-nav-btn {
+        font-size: 0.76rem;
+        padding: 0.5rem 0.95rem;
+      }
+    }
+
+    /* =========================================================================
+       15. CROSS-DEVICE INTERACTIVE CHOREOGRAPHY (DESKTOP MOUSE + MOBILE TOUCH)
+    ========================================================================= */
+    .editorial-cursor {
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: 140;
+      width: 30px;
+      height: 30px;
+      border-radius: 999px;
+      border: 1.5px solid var(--accent);
+      background: transparent;
+      color: var(--accent-contrast);
+      pointer-events: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.62rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      opacity: 0;
+      transform: translate3d(-100px, -100px, 0) translate(-50%, -50%) scale(0.86);
+      transition:
+        width 260ms var(--ease-editorial),
+        height 260ms var(--ease-editorial),
+        background-color 240ms ease,
+        border-color 240ms ease,
+        opacity 240ms ease;
+      will-change: transform, opacity;
+    }
+
+    .editorial-cursor.is-visible {
+      opacity: 1;
+    }
+
+    .editorial-cursor.is-on-dark {
+      border-color: rgba(255, 255, 255, 0.85);
+    }
+
+    .editorial-cursor.is-hover-interactive {
+      width: 44px;
+      height: 44px;
+      background: var(--accent-soft);
+    }
+
+    .editorial-cursor.is-on-dark.is-hover-interactive {
+      background: rgba(255, 255, 255, 0.16);
+      border-color: #FFFFFF;
+    }
+
+    .editorial-cursor.has-label {
+      width: auto;
+      min-width: 72px;
+      height: 32px;
+      padding: 0 0.85rem;
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--accent-contrast);
+      box-shadow: 0 12px 26px -8px rgba(0, 0, 0, 0.42);
+    }
+
+    .editorial-cursor.is-touch-mode {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+
+    .editorial-cursor.is-touch-mode.has-label {
+      background: var(--accent);
+      color: var(--accent-contrast);
+    }
+
+    .touch-ripple-layer {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 135;
+      overflow: hidden;
+    }
+
+    .touch-ripple-dot {
+      position: fixed;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: radial-gradient(circle, var(--accent-soft) 0%, transparent 72%);
+      border: 1px solid var(--accent);
+      transform: translate(-50%, -50%) scale(0.35);
+      opacity: 0.65;
+      pointer-events: none;
+      will-change: transform, opacity;
+      animation: touchRippleOut 620ms var(--ease-editorial) forwards;
+    }
+
+    .magnetic-el {
+      will-change: transform;
+    }
+
+    .magnetic-el.is-touching {
+      transition: transform 75ms linear !important;
+    }
+
+    /* =========================================================================
+       16. FLOATING TOAST & DEMO ARCHETYPE DOCK
+    ========================================================================= */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: max(5rem, calc(env(safe-area-inset-bottom) + 4.25rem));
+      transform: translate(-50%, 16px);
+      z-index: 130;
+      background: #1A1617;
+      color: #F7F3EC;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      padding: 0.7rem 1.25rem;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.36);
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      white-space: nowrap;
+      max-width: 90vw;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      transition: opacity 280ms ease, transform 280ms var(--ease-editorial), visibility 280ms ease;
+    }
+
+    .toast.is-shown {
+      opacity: 1;
+      visibility: visible;
+      transform: translate(-50%, 0);
+    }
+
+    .demo-dock {
+      position: fixed;
+      left: 50%;
+      bottom: max(0.85rem, env(safe-area-inset-bottom));
+      transform: translateX(-50%);
+      z-index: 88;
+      background: rgba(20, 17, 18, 0.88);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 999px;
+      padding: 0.38rem 0.5rem 0.38rem 0.8rem;
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.42);
+      max-width: calc(100vw - 1.25rem);
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    .demo-dock::-webkit-scrollbar {
+      display: none;
+    }
+
+    .demo-dock-label {
+      font-size: 0.62rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.66);
+      white-space: nowrap;
+      margin-right: 0.1rem;
+    }
+
+    .demo-preset-btn {
+      appearance: none;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: rgba(255, 255, 255, 0.08);
+      color: rgba(255, 255, 255, 0.9);
+      font-size: 0.7rem;
+      font-weight: 500;
+      padding: 0.34rem 0.68rem;
+      border-radius: 999px;
+      cursor: pointer;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.32rem;
+      transition: background-color 200ms ease, color 200ms ease, border-color 200ms ease;
+    }
+
+    .demo-preset-btn:hover {
+      background: rgba(255, 255, 255, 0.18);
+    }
+
+    .demo-preset-btn.is-active {
+      background: #FFFFFF;
+      color: #141210;
+      border-color: #FFFFFF;
+    }
+
+    .demo-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+    }
+
+    @media (max-width: 460px) {
+      .demo-dock {
+        padding: 0.34rem 0.45rem;
+        gap: 0.28rem;
+      }
+
+      .demo-dock-label {
+        display: none;
+      }
+
+      .demo-preset-btn {
+        font-size: 0.66rem;
+        padding: 0.32rem 0.56rem;
+      }
+    }
+
+    /* =========================================================================
+       17. KEYFRAMES & PREFERS-REDUCED-MOTION
+    ========================================================================= */
+    @keyframes lockShake {
+      0%, 100% { transform: translateX(0); }
+      20% { transform: translateX(-8px); }
+      40% { transform: translateX(8px); }
+      60% { transform: translateX(-6px); }
+      80% { transform: translateX(6px); }
+    }
+
+    @keyframes touchRippleOut {
+      to {
+        transform: translate(-50%, -50%) scale(4.8);
+        opacity: 0;
+      }
+    }
+
+    @keyframes coverSlowZoom {
+      0% { transform: scale(1); }
+      100% { transform: scale(1.07); }
+    }
+
+    @keyframes editorialRise {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes eqPulse {
+      0%, 100% { height: 3px; }
+      50% { height: 12px; }
+    }
+
+    @keyframes gentlePulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.06); }
+    }
+
+    @keyframes fastHeartbeat {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.18); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+      [data-reveal],
+      .cover-kicker,
+      .cover-title,
+      .cover-subtitle,
+      .cover-footer-cta {
+        opacity: 1;
+        transform: none;
+      }
+      .editorial-cursor,
+      .touch-ripple-layer {
+        display: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="is-locked">
+
+  <!-- Canvas Partikel Starlight & Kelopak Lembut (Auto-Stop) -->
+  <canvas id="ember-canvas" aria-hidden="true"></canvas>
+
+  <!-- Elemen Audio HTML5 (Dipakai otomatis jika config.music.url diisi file MP3 bebas royalti) -->
+  <audio id="bg-audio" loop preload="none"></audio>
+
+  <!-- =========================================================================
+       OPTIONAL LAYER 0: ROMANTIC MEMORY LOCK (PRIVATE PASSCODE GATE)
+  ========================================================================= -->
+  <section class="passcode-gate" id="passcode-gate" aria-label="Kunci Ruang Pribadi Pasangan" hidden>
+    <div class="lock-panel">
+      <div class="lock-emblem" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+          <rect x="4" y="11" width="16" height="10" rx="2.5" stroke="currentColor" stroke-width="1.5" />
+          <path d="M8 11V7.5a4 4 0 0 1 8 0V11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+          <circle cx="12" cy="16" r="1.4" fill="currentColor" />
+        </svg>
+      </div>
+
+      <p class="lock-kicker" id="lock-kicker">Private Archive of Us</p>
+      <h1 class="lock-title" id="lock-title">Raka &amp; Nabila</h1>
+      <p class="lock-prompt" id="lock-prompt">Masukkan tanggal spesial kita (DDMMYY) untuk membuka ruang cerita ini.</p>
+
+      <div class="pin-dots" id="pin-dots" aria-live="polite" aria-label="Status digit kode rahasia"></div>
+      <p class="lock-feedback" id="lock-feedback" role="alert"></p>
+
+      <!-- Keypad Taktil 0-9 + Petunjuk + Hapus -->
+      <div class="keypad-grid" id="keypad-grid" role="group" aria-label="Keypad kode rahasia">
+        <button type="button" class="keypad-btn" data-key="1">1</button>
+        <button type="button" class="keypad-btn" data-key="2">2</button>
+        <button type="button" class="keypad-btn" data-key="3">3</button>
+        <button type="button" class="keypad-btn" data-key="4">4</button>
+        <button type="button" class="keypad-btn" data-key="5">5</button>
+        <button type="button" class="keypad-btn" data-key="6">6</button>
+        <button type="button" class="keypad-btn" data-key="7">7</button>
+        <button type="button" class="keypad-btn" data-key="8">8</button>
+        <button type="button" class="keypad-btn" data-key="9">9</button>
+        <button type="button" class="keypad-btn is-action" id="lock-hint-btn">Hint</button>
+        <button type="button" class="keypad-btn" data-key="0">0</button>
+        <button type="button" class="keypad-btn is-action" id="lock-del-btn" aria-label="Hapus digit">Hapus</button>
+      </div>
+
+      <p class="lock-hint-box" id="lock-hint-box" hidden></p>
+      <p class="lock-demo-note" id="lock-demo-note" hidden></p>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       STICKY EDITORIAL HEADER (PROGRESS BAR + BAB AKTIF + MINI AUDIO PLAYER)
+  ========================================================================= -->
+  <header class="editorial-header" id="editorial-header" aria-label="Navigasi Cerita">
+    <div class="reading-progress-track" aria-hidden="true">
+      <div class="reading-progress-bar" id="reading-progress"></div>
+    </div>
+
+    <div class="header-inner">
+      <div class="header-brand">
+        <span class="header-edition" id="header-edition">CHAPTER II • RAKA &amp; NABILA</span>
+        <span class="header-chapter" id="header-chapter">01 / Prolog</span>
+      </div>
+
+      <button
+        type="button"
+        class="mini-audio-btn magnetic-el"
+        id="mini-audio-btn"
+        aria-label="Putar atau jeda musik latar"
+        aria-pressed="false"
+        hidden
+      >
+        <span class="mini-eq" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </span>
+        <span class="mini-audio-title" id="mini-audio-title">Nocturne for Two</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- =========================================================================
+       LAYER 1: CINEMATIC FULL-BLEED OPENING (CURTAIN REVEAL)
+  ========================================================================= -->
+  <section class="cover-curtain" id="cover-curtain" aria-label="Sampul Monograf Kisah Cinta">
+    <div class="cover-bg-media" id="cover-bg-media" aria-hidden="true">
+      <img id="cover-image" src="" alt="" decoding="async" />
+    </div>
+    <div class="cover-scrim" aria-hidden="true"></div>
+
+    <div class="cover-content">
+      <div class="cover-masthead">
+        <span id="cover-issue">CHAPTER II • 2 YEARS</span>
+        <span id="cover-date">14 FEBRUARI 2026</span>
+      </div>
+
+      <div class="cover-center">
+        <p class="cover-kicker" id="cover-kicker">A Private Romance Monograph</p>
+        <h2 class="cover-title" id="cover-title">
+          <span id="cover-p1">Raka</span><span class="amp">&amp;</span><span id="cover-p2">Nabila</span>
+        </h2>
+        <p class="cover-subtitle" id="cover-subtitle">“Dua Tahun Memilih Satu Sama Lain di Setiap Musim”</p>
+      </div>
+
+      <div class="cover-footer-cta">
+        <button type="button" class="btn-cover-enter magnetic-el" id="enter-story-btn">
+          <span id="cover-btn-label">Mulai Cerita Kita</span>
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+
+        <button type="button" class="btn-cover-silent" id="enter-silent-btn">
+          Masuk tanpa suara
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       MAIN SCROLLYTELLING EXPERIENCE (6 MODULAR CHAPTERS + EPILOGUE)
+  ========================================================================= -->
+  <main class="story-main" id="story-main" aria-hidden="true">
+
+    <!-- CHAPTER 01: PROLOG & LIVE EDITORIAL TIME CHRONICLE -->
+    <section class="chapter-section" id="ch-opening" data-chapter-name="Prolog">
+      <div class="editorial-container editorial-narrow">
+        <div class="chapter-meta" data-reveal>
+          <span class="chapter-num" data-chapter-num>01</span>
+          <span class="chapter-line" aria-hidden="true"></span>
+          <span class="chapter-label" id="opening-label">Prolog</span>
+        </div>
+
+        <p class="opening-quote" id="opening-quote" data-reveal></p>
+
+        <!-- Real-Time Relationship Duration Chronicle -->
+        <div class="time-chronicle" data-reveal aria-label="Penghitung waktu hubungan secara langsung">
+          <div class="chronicle-top">
+            <span class="chronicle-label" id="chronicle-label">Waktu yang Telah Kita Rajut</span>
+            <span class="chronicle-total" id="chronicle-total">0 Hari Bersama</span>
+          </div>
+          <div class="chronicle-grid">
+            <div class="chronicle-cell">
+              <span class="chronicle-num" id="t-years">00</span>
+              <span class="chronicle-unit">Tahun</span>
+            </div>
+            <div class="chronicle-cell">
+              <span class="chronicle-num" id="t-months">00</span>
+              <span class="chronicle-unit">Bulan</span>
+            </div>
+            <div class="chronicle-cell">
+              <span class="chronicle-num" id="t-days">00</span>
+              <span class="chronicle-unit">Hari</span>
+            </div>
+            <div class="chronicle-cell">
+              <span class="chronicle-num" id="t-hours">00</span>
+              <span class="chronicle-unit">Jam</span>
+            </div>
+            <div class="chronicle-cell">
+              <span class="chronicle-num" id="t-mins">00</span>
+              <span class="chronicle-unit">Menit</span>
+            </div>
+            <div class="chronicle-cell">
+              <span class="chronicle-num" id="t-secs">00</span>
+              <span class="chronicle-unit">Detik</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="opening-reflection" data-reveal>
+          <p class="opening-dedication" id="opening-dedication">Sejak 14 Februari 2024</p>
+          <p id="opening-text"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER 02: DETAILED RELATIONSHIP TIMELINE (SCROLL-DRIVEN LINE DRAW) -->
+    <section class="chapter-section" id="ch-timeline" data-chapter-name="Jejak Waktu">
+      <div class="editorial-container">
+        <div class="chapter-meta" data-reveal>
+          <span class="chapter-num" data-chapter-num>02</span>
+          <span class="chapter-line" aria-hidden="true"></span>
+          <span class="chapter-label" id="timeline-label">Jejak Waktu</span>
+        </div>
+
+        <h2 class="chapter-heading" id="timeline-heading" data-reveal>Bab-Bab Kecil yang Membentuk Kita</h2>
+        <p class="chapter-lead" id="timeline-lead" data-reveal></p>
+
+        <div class="timeline-shell" id="timeline-shell">
+          <div class="timeline-rail" aria-hidden="true">
+            <div class="timeline-rail-fill" id="timeline-rail-fill"></div>
+          </div>
+          <div class="timeline-list" id="timeline-list">
+            <!-- Milestone dirender otomatis dari ANNIVERSARY_CONFIG.timeline -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER 03: ADVANCED ASYMMETRIC GALLERY -->
+    <section class="chapter-section" id="ch-gallery" data-chapter-name="Arsip Kenangan">
+      <div class="editorial-container">
+        <div class="chapter-meta" data-reveal>
+          <span class="chapter-num" data-chapter-num>03</span>
+          <span class="chapter-line" aria-hidden="true"></span>
+          <span class="chapter-label" id="gallery-label">Arsip Kenangan</span>
+        </div>
+
+        <h2 class="chapter-heading" id="gallery-heading" data-reveal>Bingkai-Bingkai yang Ingin Kusimpan Lama</h2>
+        <p class="chapter-lead" id="gallery-lead" data-reveal></p>
+
+        <div class="editorial-gallery" id="editorial-gallery">
+          <!-- Asymmetric Figures dirender otomatis dari ANNIVERSARY_CONFIG.gallery -->
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER 04: SPECIAL MEMORY SPOTLIGHT (1 MOMEN PALING BERMAKNA) -->
+    <section class="chapter-section" id="ch-memory" data-chapter-name="Kenangan Terindah">
+      <div class="editorial-container">
+        <div class="chapter-meta" data-reveal>
+          <span class="chapter-num" data-chapter-num>04</span>
+          <span class="chapter-line" aria-hidden="true"></span>
+          <span class="chapter-label" id="memory-label">Kenangan Terindah</span>
+        </div>
+
+        <h2 class="chapter-heading" id="memory-heading" data-reveal>Satu Malam yang Tak Pernah Pudar</h2>
+
+        <article class="memory-spotlight-card" id="memory-spotlight-card" data-reveal>
+          <div class="memory-media">
+            <img id="memory-image" src="" alt="" loading="lazy" decoding="async" />
+            <span class="memory-stamp" id="memory-stamp">8.6905° S, 115.2625° E • SANUR</span>
+          </div>
+
+          <div class="memory-body">
+            <span class="memory-date" id="memory-date">18 AGUSTUS 2024</span>
+            <h3 class="memory-title" id="memory-title">Malam Tenang di Pinggir Pantai</h3>
+            <div class="memory-story" id="memory-story"></div>
+            <blockquote class="memory-quote" id="memory-quote"></blockquote>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CHAPTER 05: INTERACTIVE LOVE LETTER (SEALED PAPER UNFOLD) -->
+    <section class="chapter-section" id="ch-letter" data-chapter-name="Surat Untukmu">
+      <div class="editorial-container editorial-narrow">
+        <div class="chapter-meta" data-reveal>
+          <span class="chapter-num" data-chapter-num>05</span>
+          <span class="chapter-line" aria-hidden="true"></span>
+          <span class="chapter-label" id="letter-label">Surat Untukmu</span>
+        </div>
+
+        <h2 class="chapter-heading" id="letter-heading" data-reveal>Sepucuk Surat yang Tersegel Untukmu</h2>
+
+        <!-- State 1: Amplop / Segel Monogram Tertutup -->
+        <div
+          class="sealed-letter-envelope"
+          id="sealed-letter-envelope"
+          role="button"
+          tabindex="0"
+          data-reveal
+          data-cursor-label="BUKA"
+          aria-label="Ketuk segel monogram untuk membuka surat cinta"
+        >
+          <div class="letter-wax-btn" id="letter-wax-monogram" aria-hidden="true">R&amp;N</div>
+          <h3 class="sealed-title" id="sealed-title">Surat Cinta Tersegel untuk Nabila</h3>
+          <p class="sealed-hint" id="sealed-hint">Ketuk segel monogram di atas untuk membuka lipatan surat ini.</p>
+          <span class="sealed-cta-pill">Buka Lipatan Surat →</span>
+        </div>
+
+        <!-- State 2: Lembar Surat Editorial Terbuka (Drop Cap + Spotlight) -->
+        <article class="letter-sheet" id="letter-sheet" hidden>
+          <div class="letter-sheet-inner">
+            <p class="letter-salutation" id="letter-salutation"></p>
+            <div class="letter-paragraphs" id="letter-paragraphs"></div>
+            <div class="letter-closing-sign">
+              <span class="letter-closing-label" id="letter-closing-label">Selalu memilihmu,</span>
+              <span class="letter-signature" id="letter-signature">Raka Pratama</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CHAPTER 06: CUSTOM SURPRISE RITUAL (PRESS & HOLD -> 3D FOIL VOUCHER) -->
+    <section class="chapter-section" id="ch-surprise" data-chapter-name="Janji & Kejutan">
+      <div class="editorial-container editorial-narrow">
+        <div class="chapter-meta" data-reveal>
+          <span class="chapter-num" data-chapter-num>06</span>
+          <span class="chapter-line" aria-hidden="true"></span>
+          <span class="chapter-label" id="surprise-label">Janji &amp; Kejutan</span>
+        </div>
+
+        <h2 class="chapter-heading" id="surprise-heading" data-reveal>Satu Janji untuk Bab Berikutnya</h2>
+        <p class="chapter-lead" id="surprise-lead" data-reveal></p>
+
+        <div class="ritual-stage" id="ritual-stage" data-reveal>
+          <!-- Ornamen Cincin & Detak Hati Minimalis -->
+          <div class="promise-crest-wrap" id="promise-crest-wrap">
+            <svg class="promise-crest-svg" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Lambang janji hati">
+              <circle class="crest-halo" cx="60" cy="60" r="46" fill="currentColor" opacity="0.1" />
+              <circle cx="52" cy="60" r="28" stroke="currentColor" stroke-width="1.15" opacity="0.55" />
+              <circle cx="68" cy="60" r="28" stroke="currentColor" stroke-width="1.15" opacity="0.55" />
+              <path
+                class="crest-heart"
+                d="M60 73C60 73 46 64 46 54.5C46 50.1 49.4 47 53.5 47C56.2 47 58.6 48.5 60 50.8C61.4 48.5 63.8 47 66.5 47C70.6 47 74 50.1 74 54.5C74 64 60 73 60 73Z"
+                fill="currentColor"
+              />
+            </svg>
+          </div>
+
+          <p class="ritual-status" id="ritual-status" aria-live="polite">
+            Tekan &amp; tahan lingkaran di bawah sambil mengingat satu harapan kita...
+          </p>
+
+          <!-- Tahap A: Press & Hold Progress Ring -->
+          <div class="hold-control-wrap" id="hold-control-wrap">
+            <button
+              type="button"
+              class="hold-btn magnetic-el"
+              id="hold-ritual-btn"
+              data-cursor-label="TAHAN"
+              aria-label="Tekan dan tahan selama satu setengah detik untuk membuka kejutan anniversary"
+            >
+              <svg class="hold-ring" viewBox="0 0 124 124" aria-hidden="true">
+                <circle class="ring-track" cx="62" cy="62" r="58" />
+                <circle class="ring-progress" id="hold-ring-progress" cx="62" cy="62" r="58" />
+              </svg>
+              <span class="hold-btn-text" id="hold-btn-text">Tahan<br />Buka Janji</span>
+            </button>
+
+            <button type="button" class="tap-fallback-btn" id="tap-ritual-btn">
+              Atau ketuk sekali di sini
+            </button>
+          </div>
+
+          <!-- Tahap B: Exclusive 3D Metallic Foil Voucher / Time Capsule -->
+          <div class="voucher-reveal" id="voucher-reveal" aria-hidden="true">
+            <button type="button" class="btn-motion-sensor" id="motion-sensor-btn" hidden>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="6" y="2" width="12" height="20" rx="2.5" stroke="currentColor" stroke-width="1.8" />
+                <path d="M10 18h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+              </svg>
+              <span id="motion-sensor-label">Aktifkan Sensor Miring HP</span>
+            </button>
+
+            <div class="voucher-card" id="voucher-card" data-cursor-label="KILAU">
+              <div class="voucher-top">
+                <span id="voucher-eyebrow">✦ Exclusive Anniversary Pass</span>
+                <span id="voucher-edition">CHAPTER II • PRIVATE</span>
+              </div>
+
+              <h3 class="voucher-title" id="voucher-title">Weekend Escape &amp; Candlelight Dinner</h3>
+              <p class="voucher-desc" id="voucher-desc"></p>
+
+              <div class="voucher-bottom">
+                <span class="voucher-validity" id="voucher-validity">Berlaku kapan saja kamu mau</span>
+                <button type="button" class="voucher-code-btn" id="voucher-code-btn" aria-label="Salin kode voucher">
+                  <span id="voucher-code-text">ANNIV-RN-02</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <rect x="9" y="9" width="13" height="13" rx="2" stroke="currentColor" stroke-width="1.8" />
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" stroke="currentColor" stroke-width="1.8" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <button type="button" class="reset-ritual-btn" id="reset-ritual-btn">
+              Tutup &amp; Ulangi Ritual
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EPILOGUE: EMOTIONAL CLOSING & DIRECT WHATSAPP REPLY -->
+    <footer class="epilogue" id="epilogue">
+      <div class="editorial-container editorial-narrow" data-reveal>
+        <div class="epilogue-monogram" id="epilogue-monogram" aria-hidden="true"></div>
+        <h2 class="epilogue-headline" id="epilogue-headline">Selamat anniversary ke-2, Nabila.</h2>
+        <p class="epilogue-sub" id="epilogue-sub"></p>
+
+        <div class="epilogue-actions">
+          <a
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-editorial-primary magnetic-el"
+            id="wa-reply-btn"
+            hidden
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <span id="wa-btn-label">Balas Pesan ke WhatsApp</span>
+          </a>
+
+          <button type="button" class="btn-editorial-outline magnetic-el" id="replay-story-btn">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M3 12a9 9 0 1 0 2.64-6.36L3 8M3 3v5h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <span>Baca Ulang Cerita</span>
+          </button>
+        </div>
+
+        <p class="epilogue-colophon" id="epilogue-colophon"></p>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- =========================================================================
+       CINEMATIC STORY LIGHTBOX MODAL (SWIPEABLE)
+  ========================================================================= -->
+  <div
+    class="story-lightbox"
+    id="story-lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lb-title"
+    aria-hidden="true"
+  >
+    <button type="button" class="lb-close" id="lb-close" aria-label="Tutup cerita foto">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+      </svg>
+    </button>
+
+    <div class="lightbox-shell" id="lightbox-shell">
+      <div class="lb-media-box">
+        <img id="lb-img" src="" alt="" />
+      </div>
+
+      <div class="lb-story-panel">
+        <span class="lb-date" id="lb-date"></span>
+        <h3 class="lb-title" id="lb-title"></h3>
+        <p class="lb-text" id="lb-text"></p>
+
+        <div class="lb-controls">
+          <button type="button" class="lb-nav-btn" id="lb-prev">← Sebelumnya</button>
+          <span class="lb-counter" id="lb-counter">01 / 06</span>
+          <button type="button" class="lb-nav-btn" id="lb-next">Berikutnya →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Custom Editorial Cursor (Desktop Mouse) & Floating Badge (Mobile Touch) -->
+  <div class="editorial-cursor" id="editorial-cursor" aria-hidden="true"></div>
+
+  <!-- Layer Ripple Sentuhan Halus Mobile -->
+  <div class="touch-ripple-layer" id="touch-ripple-layer" aria-hidden="true"></div>
+
+  <!-- Notifikasi Toast Elegan (Pengganti alert()) -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- =========================================================================
+       DEMO ARCHETYPE DOCK (Otomatis hilang saat config.demoMode = false)
+  ========================================================================= -->
+  <aside class="demo-dock" id="demo-dock" aria-label="Pratinjau Archetype & Passcode Lock" hidden>
+    <span class="demo-dock-label">Gaya:</span>
+    <button type="button" class="demo-preset-btn is-active" data-demo-archetype="heirloom-ivory">
+      <span class="demo-dot" style="background:#8C4A4F"></span>Heirloom
+    </button>
+    <button type="button" class="demo-preset-btn" data-demo-archetype="velvet-noir">
+      <span class="demo-dot" style="background:#0E0D10"></span>Noir
+    </button>
+    <button type="button" class="demo-preset-btn" data-demo-archetype="garden-poetics">
+      <span class="demo-dot" style="background:#536E5A"></span>Garden
+    </button>
+    <button type="button" class="demo-preset-btn" data-demo-archetype="parisian-editorial">
+      <span class="demo-dot" style="background:#8E1F2F"></span>Parisian
+    </button>
+    <button type="button" class="demo-preset-btn" id="demo-lock-btn" title="Uji Layar Kunci Pasangan">
+      🔒 Uji Lock
+    </button>
+  </aside>
+
+  <!-- =========================================================================
+       KONFIGURASI PELANGGAN TERPUSAT (SINGLE SOURCE OF TRUTH)
+       Admin HANYA perlu mengedit objek ANNIVERSARY_CONFIG di bawah ini.
+       Setiap bab dapat diaktifkan/dimatikan lewat `enabled: true/false`, dan
+       penomoran bab (01, 02, 03...) otomatis dihitung ulang oleh sistem.
+  ========================================================================= -->
+  <script id="anniversary-config">
+    window.ANNIVERSARY_CONFIG = {
+      // Ubah ke `false` sebelum link dikirim ke pelanggan
+      demoMode: true,
+
+      // 4 Relationship Archetypes (Tipografi + Palet + Atmosfer):
+      // "heirloom-ivory" | "velvet-noir" | "garden-poetics" | "parisian-editorial"
+      archetype: "heirloom-ivory",
+
+      // Opsional: Kode hex (contoh "#7A3B48") untuk menimpa warna aksen archetype.
+      // Biarkan kosong ("") agar memakai harmoni warna terkurasi bawaan.
+      customAccent: "",
+
+      // Identitas Pasangan & Tanggal Hubungan
+      couple: {
+        partner1Name: "Raka",
+        partner2Name: "Nabila",
+        senderName: "Raka Pratama",
+        // WAJIB format "YYYY-MM-DD" untuk akurasi kalender lokal 100%
+        startDate: "2024-02-14",
+        editionLabel: "CHAPTER II • 2 YEARS",
+        dateText: "14 FEBRUARI 2026"
+      },
+
+      // OPTIONAL ROMANTIC MEMORY LOCK (Passcode Pembuka Privat)
+      // - Ubah `enabled: false` jika klien ingin langsung masuk ke Sampul Sinematik.
+      // - Admin cukup isi `plainCode` (misal 6 digit tanggal jadian DDMMYY) ATAU `sha256Hash`
+      //   (untuk menyembunyikan kode mentah di file produksi).
+      //   Hash SHA-256 untuk "140224" = "1e70d3e23c6c67580348eb153166702883c4c4f44a627f8c3a25f1f6d743f0d2"
+      passcode: {
+        enabled: true,
+        length: 6,
+        // Untuk produksi: kosongkan plainCode dan isi sha256Hash agar kode tidak terbaca langsung
+        plainCode: "140224",
+        sha256Hash: "",
+        kicker: "Private Archive of Us",
+        prompt: "Masukkan 6 digit tanggal hari kita mulai berjalan bersama (DDMMYY).",
+        hint: "Petunjuk: Hari kasih sayang di bulan Februari 2024 (140224)"
+      },
+
+      // Layer 1: Sampul Sinematik Full-Bleed
+      cover: {
+        imageUrl: "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=1400&q=80",
+        kicker: "A Private Romance Monograph",
+        subtitle: "“Dua Tahun Memilih Satu Sama Lain di Setiap Musim”",
+        buttonLabel: "Mulai Cerita Kita"
+      },
+
+      // Musik Latar Personal
+      // - Isi `url` dengan file MP3 bebas royalti (misal "./assets/nocturne.mp3").
+      // - Biarkan `url: ""` untuk otomatis memainkan alunan Romantic Nocturne Piano bawaan (0 KB, bebas hak cipta!).
+      music: {
+        enabled: true,
+        url: "",
+        title: "Nocturne for Two",
+        volume: 0.42
+      },
+
+      // BAB 01: PROLOG & LIVE TIME CHRONICLE
+      opening: {
+        enabled: true,
+        label: "Prolog",
+        quoteBefore: "Dari sekian banyak kebetulan di dunia, bertemu denganmu dan berjalan sejauh ini adalah hal yang paling ",
+        quoteHighlight: "ingin kusyukuri setiap pagi.",
+        chronicleLabel: "Waktu yang Telah Kita Rajut",
+        dedication: "Sejak 14 Februari 2024",
+        reflection: "Monograf digital ini bukan sekadar ucapan di hari jadi kita—melainkan arsip kecil tempat aku menyimpan tawa kita, perjalanan yang mengubah cara pandangku, serta janji tenang yang ingin terus aku jaga bersamamu."
+      },
+
+      // BAB 02: DETAILED RELATIONSHIP TIMELINE (4–6 Momen Kunci + Foto)
+      timeline: {
+        enabled: true,
+        label: "Jejak Waktu",
+        heading: "Bab-Bab Kecil yang Membentuk Kita",
+        lead: "Setiap tanggal menyimpan ceritanya sendiri—perlahan menyusun rumah yang kini kita sebut 'kita'.",
+        milestones: [
+          {
+            year: "Januari 2024 • Pertemuan Pertama",
+            title: "Dua Cangkir Kopi & Obrolan yang Terlalu Cepat Berlalu",
+            description: "Sore itu hujan turun pelan di luar jendela. Rencananya hanya bertemu satu jam, tetapi kita malah terus bercerita sampai lampu kafe mulai diredupkan—di situlah aku tahu kamu berbeda.",
+            imageUrl: "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=760&q=80"
+          },
+          {
+            year: "14 Februari 2024 • Awal Perjalanan",
+            title: "Hari Kita Memutuskan Melangkah Berdampingan",
+            description: "Tidak ada kembang api atau dekorasi mewah—hanya kejujuran sederhana, genggaman tangan yang sedikit gugup, dan keyakinan bahwa kita ingin mengenal dunia bersama.",
+            imageUrl: "https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=760&q=80"
+          },
+          {
+            year: "Agustus 2024 • Perjalanan Pertama",
+            title: "Mengejar Matahari Terbenam di Tepi Laut",
+            description: "Perjalanan jauh pertama berdua yang mengajari kita banyak hal: bagaimana tetap tertawa saat rencana meleset, dan bagaimana keheningan pun terasa hangat selama ada kamu.",
+            imageUrl: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=760&q=80"
+          },
+          {
+            year: "2025 • Musim Bertumbuh",
+            title: "Belajar Saling Menguatkan di Hari-Hari yang Tidak Mudah",
+            description: "Tahun ketika kesibukan dan lelah sempat menguji, namun justru membuat kita mengerti arti pulang yang sesungguhnya: saling mendengarkan tanpa menghakimi.",
+            imageUrl: "https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=760&q=80"
+          },
+          {
+            year: "14 Februari 2026 • Hari Ini",
+            title: "Dua Tahun & Halaman-Halaman Baru di Depan Kita",
+            description: "Hari ini kita berhenti sejenak untuk merayakan betapa jauh kita sudah melangkah—dan menyambut ribuan hari baru yang menunggu untuk kita tulis bersama.",
+            imageUrl: "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=760&q=80"
+          }
+        ]
+      },
+
+      // BAB 03: ADVANCED ASYMMETRIC GALLERY (Disarankan 6–12 Foto)
+      gallery: {
+        enabled: true,
+        label: "Arsip Kenangan",
+        heading: "Bingkai-Bingkai yang Ingin Kusimpan Lama",
+        lead: "Ketuk foto mana saja untuk membuka cerita personal di balik setiap bingkai.",
+        items: [
+          {
+            url: "https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=900&q=80",
+            title: "Ritual Kopi Minggu Pagi",
+            date: "Maret 2024",
+            story: "Salah satu kebiasaan kecil yang paling aku rindukan setiap minggu—duduk berhadapan tanpa terburu-buru sambil menukar cerita yang tertunda."
+          },
+          {
+            url: "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=900&q=80",
+            title: "Langit Sore Tanpa Rencana",
+            date: "Juli 2024",
+            story: "Kita hanya berkendara mengikuti jalan yang belum pernah dilewati, dan malah menemukan tempat paling tenang untuk melihat senja."
+          },
+          {
+            url: "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1100&q=80",
+            title: "Tawa Paling Lepas",
+            date: "November 2024",
+            story: "Tidak ada pose yang diatur—hanya momen jujur saat kita lupa waktu dan tertawa karena lelucon kecil yang cuma kita berdua yang paham."
+          },
+          {
+            url: "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=900&q=80",
+            title: "Pagi Dingin di Pegunungan",
+            date: "April 2025",
+            story: "Bangun sebelum matahari terbit, dua jaket tebal, uap hangat dari gelas teh, dan pemandangan kabut yang perlahan membuka hari."
+          },
+          {
+            url: "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?auto=format&fit=crop&w=900&q=80",
+            title: "Merayakan Kemenangan Kecil",
+            date: "September 2025",
+            story: "Sepotong kue sederhana di malam hari—pengingat bahwa bersama kamu, pencapaian sekecil apa pun selalu terasa layak dirayakan."
+          },
+          {
+            url: "https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1100&q=80",
+            title: "Menyambut Tahun Kedua",
+            date: "Februari 2026",
+            story: "Satu bingkai penutup untuk tahun kedua kita, dan sebuah awal hangat untuk petualangan-petualangan baru yang siap kita jemput."
+          }
+        ]
+      },
+
+      // BAB 04: SPECIAL MEMORY SPOTLIGHT (1 Momen Paling Tak Terlupakan)
+      specialMemory: {
+        enabled: true,
+        label: "Kenangan Terindah",
+        heading: "Satu Malam yang Tak Pernah Pudar",
+        imageUrl: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1000&q=80",
+        locationStamp: "8.6905° S, 115.2625° E • SANUR",
+        date: "18 AGUSTUS 2024",
+        title: "Duduk Lama Mendengarkan Ombak Malam",
+        paragraphs: [
+          "Malam itu tidak ada agenda mewah. Kita hanya duduk di pinggir pantai dengan sandal terlepas, angin laut yang pelan, dan cahaya lampu perahu di kejauhan.",
+          "Di antara suara ombak yang berulang, kamu bercerita tentang mimpi-mimpi yang selama ini jarang kamu ucapkan keras-keras. Saat itulah aku sadar: aku tidak hanya ingin menjadi bagian dari hari-hari bahagiamu, tapi juga tempat paling tenang untukmu saat dunia terasa terlalu bising."
+        ],
+        rememberedQuote: "“Kalau suatu hari kita lelah dengan ramai, kita selalu bisa pulang ke tempat setenang ini—cukup berdua.”"
+      },
+
+      // BAB 05: INTERACTIVE LOVE LETTER (SEALED UNFOLD)
+      letter: {
+        enabled: true,
+        label: "Surat Untukmu",
+        heading: "Sepucuk Surat yang Tersegel Untukmu",
+        sealedTitle: "Surat Cinta Tersegel untuk Nabila",
+        sealedHint: "Ketuk segel monogram di atas untuk membuka lipatan surat ini.",
+        salutation: "Untuk Nabila, rumah paling tenang yang pernah kutemui,",
+        paragraphs: [
+          "Dua tahun mungkin terasa singkat jika diukur oleh kalender, tetapi bersamamu setiap bulannya penuh dengan pelajaran lembut tentang kesabaran, kejujuran, dan rasa syukur. Kamu mengajariku bahwa cinta bukan hanya tentang momen-momen besar yang dramatis, melainkan tentang bagaimana kita saling menjaga di hari-hari yang biasa saja.",
+          "Terima kasih sudah menerima segala kekuranganku tanpa membuatku merasa kecil, dan terima kasih sudah terus mendukungku bertumbuh dengan caramu yang paling tulus. Setiap kali aku melihatmu tertawa atau bercerita dengan mata berbinar, aku selalu merasa menjadi orang paling beruntung di ruangan itu.",
+          "Ke depan, aku tidak tahu kejutan apa saja yang akan disiapkan hidup untuk kita. Yang pasti aku tahu: aku ingin menghadapi semuanya dengan tanganmu di dalam genggamanku—tetap saling memilih, tetap saling mendengarkan, dan tetap merayakan hal-hal kecil bersama.",
+          "Selamat merayakan dua tahun perjalanan kita, sayang. Terima kasih sudah tinggal dan membuat hidupku jauh lebih hangat."
+        ],
+        closingLabel: "Selalu memilihmu,"
+      },
+
+      // BAB 06: CUSTOM SURPRISE RITUAL & 3D FOIL VOUCHER
+      surprise: {
+        enabled: true,
+        label: "Janji & Kejutan",
+        heading: "Satu Janji untuk Bab Berikutnya",
+        lead: "Tekan dan tahan lingkaran di bawah selama 1,5 detik untuk membuka kejutan anniversary yang sudah aku siapkan.",
+        voucher: {
+          eyebrow: "✦ Exclusive Anniversary Pass",
+          editionNo: "CHAPTER II • RAKA & NABILA",
+          title: "Weekend Escape & Candlelight Dinner",
+          description: "Berlaku untuk satu akhir pekan santai bebas dari kesibukan, lengkap dengan makan malam romantis di tempat pilihanmu dan satu keinginan bebas yang akan aku wujudkan tanpa syarat.",
+          validity: "Berlaku: Kapan saja kamu siap berangkat",
+          code: "ANNIV-RN-02"
+        }
+      },
+
+      // EPILOGUE: PENUTUP EMOSIONAL & DIRECT WHATSAPP REPLY
+      epilogue: {
+        headline: "Selamat anniversary ke-2, Nabila.",
+        subtext: "Mari terus menulis bab-bab berikutnya dengan tawa yang sama hangatnya dan genggaman yang tak pernah lepas.",
+        // Format internasional tanpa tanda + atau spasi (contoh: "6281234567890").
+        // Biarkan kosong ("") jika klien tidak ingin menampilkan tombol balas WhatsApp.
+        whatsappNumber: "6281234567890",
+        whatsappButtonLabel: "Balas Pesan ke WhatsApp Raka",
+        whatsappPrefillText: "Sayang, aku baru selesai baca website anniversary kita! Suka banget sama semua cerita dan suratnya. Happy anniversary buat kita berdua 🤍",
+        colophon: "Private Romance Monograph • Raka & Nabila"
+      }
+    };
+  </script>
+
+  <!-- =========================================================================
+       APPLICATION ENGINE (MODULAR VANILLA JAVASCRIPT)
+       Mencakup: Relationship Archetype Engine, Romantic Memory Lock (SHA-256),
+       Real-Time Calendar Chronicle, Romantic Nocturne Piano + MP3 Audio Engine,
+       Scroll Choreography, Swipeable Story Lightbox, Sealed Love Letter Unfold,
+       Press-and-Hold Promise Ritual, Golden Ember Canvas, & Cross-Device 60fps
+       Interactive Engine (Desktop Mouse + Mobile Touch/Scroll/Gyroscope).
+  ========================================================================= -->
+  <script>
+    (function () {
+      'use strict';
+
+      const ARCHETYPE_META_COLORS = {
+        'heirloom-ivory': '#F7F3ED',
+        'velvet-noir': '#0E0D10',
+        'garden-poetics': '#F3F6F2',
+        'parisian-editorial': '#FAF9F7'
+      };
+
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      /**
+       * Membuat placeholder SVG editorial elegan jika foto gagal dimuat.
+       */
+      function createEditorialFallbackSVG(title) {
+        const safe = (title || 'Arsip Kita').replace(/[<>&"']/g, '');
+        const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+          <rect width="800" height="600" fill="#231D1E"/>
+          <rect x="28" y="28" width="744" height="544" fill="none" stroke="#B6988A" stroke-width="1" opacity="0.4"/>
+          <text x="400" y="292" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="30" fill="#EFE5DC">${safe}</text>
+          <text x="400" y="334" text-anchor="middle" font-family="sans-serif" font-size="13" letter-spacing="4" fill="#B6988A">PRIVATE MONOGRAPH</text>
+        </svg>`;
+        return 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg);
+      }
+
+      function firstInitial(name, fallback) {
+        if (!name || typeof name !== 'string') return fallback;
+        const t = name.trim();
+        return t ? t[0].toUpperCase() : fallback;
+      }
+
+      function padTwo(n) {
+        return n < 10 ? '0' + n : String(n);
+      }
+
+      function getContrastText(hex) {
+        const clean = hex.replace('#', '');
+        if (!/^[0-9A-Fa-f]{6}$/.test(clean)) return '#FFFFFF';
+        const r = parseInt(clean.substring(0, 2), 16);
+        const g = parseInt(clean.substring(2, 4), 16);
+        const b = parseInt(clean.substring(4, 6), 16);
+        const lum = (0.299 * r + 0.587 * g + 0.114 * b) / 255;
+        return lum > 0.62 ? '#161312' : '#FFFFFF';
+      }
+
+      /**
+       * Notifikasi Toast lembut (pengganti alert()).
+       */
+      const showToast = (function () {
+        const el = document.getElementById('toast');
+        let timer = null;
+        return function (msg) {
+          if (!el) return;
+          el.textContent = msg;
+          el.classList.add('is-shown');
+          clearTimeout(timer);
+          timer = setTimeout(() => el.classList.remove('is-shown'), 2700);
+        };
+      })();
+
+      /**
+       * Salin teks aman ke clipboard (kompatibel iFrame & WebView).
+       */
+      function copyTextSafely(text) {
+        const fallback = () => {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          ta.setAttribute('readonly', '');
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          try {
+            document.execCommand('copy');
+            showToast(`Kode "${text}" berhasil disalin`);
+          } catch (e) {
+            showToast(`Kode: ${text}`);
+          }
+          document.body.removeChild(ta);
+        };
+
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text)
+            .then(() => showToast(`Kode "${text}" berhasil disalin`))
+            .catch(fallback);
+        } else {
+          fallback();
+        }
+      }
+
+      /**
+       * SHA-256 helper via Web Crypto API (fallback aman untuk konteks non-HTTPS).
+       */
+      async function sha256Hex(str) {
+        if (window.crypto && window.crypto.subtle) {
+          const data = new TextEncoder().encode(str);
+          const hashBuf = await window.crypto.subtle.digest('SHA-256', data);
+          return Array.from(new Uint8Array(hashBuf))
+            .map((b) => b.toString(16).padStart(2, '0'))
+            .join('');
+        }
+        return null;
+      }
+
+      /* =======================================================================
+         MODULE 1: RELATIONSHIP ARCHETYPE ENGINE
+      ======================================================================= */
+      function applyArchetype(name, customAccent) {
+        const valid = Object.keys(ARCHETYPE_META_COLORS);
+        const safe = valid.includes(name) ? name : 'heirloom-ivory';
+
+        document.documentElement.setAttribute('data-archetype', safe);
+        const meta = document.getElementById('meta-theme-color');
+        if (meta) meta.setAttribute('content', ARCHETYPE_META_COLORS[safe]);
+
+        if (customAccent && /^#[0-9A-Fa-f]{6}$/.test(customAccent.trim())) {
+          const acc = customAccent.trim();
+          document.documentElement.style.setProperty('--accent', acc);
+          document.documentElement.style.setProperty('--accent-contrast', getContrastText(acc));
+        } else {
+          document.documentElement.style.removeProperty('--accent');
+          document.documentElement.style.removeProperty('--accent-contrast');
+        }
+      }
+
+      /* =======================================================================
+         MODULE 2: OPTIONAL ROMANTIC MEMORY LOCK (PASSCODE GATE)
+      ======================================================================= */
+      const PasscodeGate = (function () {
+        const gateEl = document.getElementById('passcode-gate');
+        const dotsWrap = document.getElementById('pin-dots');
+        const feedbackEl = document.getElementById('lock-feedback');
+        const hintBtn = document.getElementById('lock-hint-btn');
+        const hintBox = document.getElementById('lock-hint-box');
+        const delBtn = document.getElementById('lock-del-btn');
+        const keypad = document.getElementById('keypad-grid');
+        const demoNote = document.getElementById('lock-demo-note');
+
+        let cfg = null;
+        let maxLen = 6;
+        let entered = '';
+        let unlocked = true;
+        let checking = false;
+
+        function renderDots() {
+          if (!dotsWrap) return;
+          dotsWrap.innerHTML = '';
+          for (let i = 0; i < maxLen; i++) {
+            const dot = document.createElement('span');
+            dot.className = 'pin-dot' + (i < entered.length ? ' is-filled' : '');
+            dotsWrap.appendChild(dot);
+          }
+        }
+
+        function triggerWrongFeedback() {
+          if (feedbackEl) feedbackEl.textContent = 'Kode belum cocok — coba ingat lagi ya ♡';
+          if (dotsWrap) {
+            dotsWrap.classList.remove('is-error');
+            void dotsWrap.offsetWidth;
+            dotsWrap.classList.add('is-error');
+          }
+          setTimeout(() => {
+            entered = '';
+            renderDots();
+            checking = false;
+          }, 480);
+        }
+
+        function unlockSuccess() {
+          unlocked = true;
+          checking = false;
+          if (feedbackEl) feedbackEl.textContent = '';
+          if (gateEl) {
+            gateEl.classList.add('is-unlocked');
+            gateEl.setAttribute('aria-hidden', 'true');
+            setTimeout(() => {
+              if (unlocked) gateEl.hidden = true;
+            }, 680);
+          }
+          showToast('Ruang cerita terbuka ♡');
+        }
+
+        async function verify() {
+          if (checking || !cfg) return;
+          checking = true;
+
+          const plain = (cfg.plainCode || '').trim();
+          const hashTarget = (cfg.sha256Hash || '').trim().toLowerCase();
+          let ok = false;
+
+          if (hashTarget) {
+            const computed = await sha256Hex(entered);
+            if (computed && computed === hashTarget) ok = true;
+            else if (!computed && plain && entered === plain) ok = true;
+          } else if (plain) {
+            ok = entered === plain;
+          } else {
+            ok = true;
+          }
+
+          if (ok) unlockSuccess();
+          else triggerWrongFeedback();
+        }
+
+        function pushDigit(d) {
+          if (unlocked || checking || entered.length >= maxLen) return;
+          if (feedbackEl) feedbackEl.textContent = '';
+          entered += d;
+          renderDots();
+          if (entered.length === maxLen) {
+            setTimeout(verify, 160);
+          }
+        }
+
+        function popDigit() {
+          if (unlocked || checking || !entered.length) return;
+          entered = entered.slice(0, -1);
+          renderDots();
+        }
+
+        function lockNow() {
+          if (!gateEl) return;
+          unlocked = false;
+          checking = false;
+          entered = '';
+          if (feedbackEl) feedbackEl.textContent = '';
+          gateEl.hidden = false;
+          gateEl.setAttribute('aria-hidden', 'false');
+          requestAnimationFrame(() => gateEl.classList.remove('is-unlocked'));
+          renderDots();
+        }
+
+        function init(appCfg) {
+          cfg = appCfg.passcode || {};
+          maxLen = Math.max(4, Math.min(Number(cfg.length) || 6, 8));
+
+          const p1 = appCfg.couple?.partner1Name || 'Aku';
+          const p2 = appCfg.couple?.partner2Name || 'Kamu';
+          const set = (id, v) => {
+            const el = document.getElementById(id);
+            if (el && typeof v === 'string') el.textContent = v;
+          };
+
+          set('lock-kicker', cfg.kicker || 'Private Archive of Us');
+          set('lock-title', `${p1} & ${p2}`);
+          set('lock-prompt', cfg.prompt || 'Masukkan kode rahasia kita.');
+          set('lock-hint-box', cfg.hint || '');
+
+          if (appCfg.demoMode && cfg.plainCode && demoNote) {
+            demoNote.textContent = `Mode Demo — Kode uji coba: ${cfg.plainCode}`;
+            demoNote.hidden = false;
+          }
+
+          if (keypad) {
+            keypad.querySelectorAll('[data-key]').forEach((btn) => {
+              btn.addEventListener('click', () => pushDigit(btn.getAttribute('data-key')));
+            });
+          }
+
+          if (delBtn) delBtn.addEventListener('click', popDigit);
+
+          if (hintBtn && hintBox) {
+            hintBtn.addEventListener('click', () => {
+              hintBox.hidden = !hintBox.hidden;
+            });
+          }
+
+          // Mendukung ketikan keyboard langsung pada desktop
+          document.addEventListener('keydown', (e) => {
+            if (unlocked || !gateEl || gateEl.hidden) return;
+            if (/^[0-9]$/.test(e.key)) pushDigit(e.key);
+            else if (e.key === 'Backspace') popDigit();
+          });
+
+          if (cfg.enabled) {
+            lockNow();
+          } else {
+            unlocked = true;
+            if (gateEl) gateEl.hidden = true;
+          }
+        }
+
+        return { init, lockNow, isLocked: () => !unlocked };
+      })();
+
+      /* =======================================================================
+         MODULE 3: REAL-TIME PRECISION CALENDAR CHRONICLE
+      ======================================================================= */
+      const TimeChronicle = (function () {
+        let startStr = '';
+        let intervalId = null;
+
+        function compute(str) {
+          if (!str || typeof str !== 'string') {
+            return { years: 0, months: 0, days: 0, hours: 0, mins: 0, secs: 0, totalDays: 0 };
+          }
+          const parts = str.trim().split('-').map(Number);
+          if (parts.length !== 3 || parts.some(Number.isNaN)) {
+            return { years: 0, months: 0, days: 0, hours: 0, mins: 0, secs: 0, totalDays: 0 };
+          }
+
+          const [sy, sm, sd] = parts;
+          const start = new Date(sy, sm - 1, sd, 0, 0, 0);
+          const now = new Date();
+          if (now < start) {
+            return { years: 0, months: 0, days: 0, hours: 0, mins: 0, secs: 0, totalDays: 0 };
+          }
+
+          const utcStart = Date.UTC(sy, sm - 1, sd);
+          const utcToday = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
+          const totalDays = Math.max(0, Math.floor((utcToday - utcStart) / 86400000));
+
+          let years = now.getFullYear() - start.getFullYear();
+          let months = now.getMonth() - start.getMonth();
+          let days = now.getDate() - start.getDate();
+
+          if (days < 0) {
+            const prevDays = new Date(now.getFullYear(), now.getMonth(), 0).getDate();
+            days += prevDays;
+            months -= 1;
+          }
+          if (months < 0) {
+            months += 12;
+            years -= 1;
+          }
+
+          return {
+            years: Math.max(0, years),
+            months: Math.max(0, months),
+            days: Math.max(0, days),
+            hours: now.getHours(),
+            mins: now.getMinutes(),
+            secs: now.getSeconds(),
+            totalDays
+          };
+        }
+
+        function tick() {
+          const d = compute(startStr);
+          const set = (id, v) => {
+            const el = document.getElementById(id);
+            if (el) el.textContent = v;
+          };
+          set('t-years', padTwo(d.years));
+          set('t-months', padTwo(d.months));
+          set('t-days', padTwo(d.days));
+          set('t-hours', padTwo(d.hours));
+          set('t-mins', padTwo(d.mins));
+          set('t-secs', padTwo(d.secs));
+          set('chronicle-total', `${d.totalDays.toLocaleString('id-ID')} Hari Bersama`);
+        }
+
+        function start(dateStr) {
+          startStr = dateStr;
+          clearInterval(intervalId);
+          tick();
+          intervalId = setInterval(tick, 1000);
+        }
+
+        return { start };
+      })();
+
+      /* =======================================================================
+         MODULE 4: GOLDEN STARLIGHT & PETAL EMBER CANVAS (ZERO IDLE CPU)
+      ======================================================================= */
+      const EmberCanvas = (function () {
+        const canvas = document.getElementById('ember-canvas');
+        const ctx = canvas ? canvas.getContext('2d') : null;
+        let sparks = [];
+        let rafId = null;
+
+        function resize() {
+          if (!canvas) return;
+          const dpr = Math.min(window.devicePixelRatio || 1, 2);
+          canvas.width = Math.floor(window.innerWidth * dpr);
+          canvas.height = Math.floor(window.innerHeight * dpr);
+          if (ctx) ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        }
+
+        window.addEventListener('resize', resize);
+        resize();
+
+        function burst(count) {
+          if (!ctx || prefersReducedMotion) return;
+          resize();
+
+          const style = getComputedStyle(document.documentElement);
+          const accent = style.getPropertyValue('--accent').trim() || '#D8AE7E';
+          const palette = [accent, '#E8C58E', '#F7E7CE', '#FFFFFF'];
+          const w = window.innerWidth;
+          const h = window.innerHeight;
+          const total = Math.min(count || 54, 72);
+
+          for (let i = 0; i < total; i++) {
+            const angle = Math.random() * Math.PI * 2;
+            const speed = 1.3 + Math.random() * 4.6;
+            sparks.push({
+              x: w * (0.28 + Math.random() * 0.44),
+              y: h * (0.42 + Math.random() * 0.16),
+              vx: Math.cos(angle) * speed,
+              vy: Math.sin(angle) * speed - 2.1,
+              r: 1.5 + Math.random() * 2.8,
+              color: palette[i % palette.length],
+              alpha: 1,
+              decay: 0.0085 + Math.random() * 0.007
+            });
+          }
+
+          if (!rafId) rafId = requestAnimationFrame(tick);
+        }
+
+        function tick() {
+          if (!ctx || !canvas) return;
+          const w = window.innerWidth;
+          const h = window.innerHeight;
+          ctx.clearRect(0, 0, w, h);
+
+          for (let i = sparks.length - 1; i >= 0; i--) {
+            const s = sparks[i];
+            s.vy += 0.05;
+            s.vx *= 0.985;
+            s.x += s.vx;
+            s.y += s.vy;
+            s.alpha -= s.decay;
+
+            if (s.alpha <= 0) {
+              sparks.splice(i, 1);
+              continue;
+            }
+
+            ctx.save();
+            ctx.globalAlpha = Math.max(0, s.alpha);
+            ctx.fillStyle = s.color;
+            ctx.beginPath();
+            ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+            ctx.fill();
+            ctx.restore();
+          }
+
+          if (sparks.length > 0) {
+            rafId = requestAnimationFrame(tick);
+          } else {
+            ctx.clearRect(0, 0, w, h);
+            rafId = null;
+          }
+        }
+
+        return { burst };
+      })();
+
+      /* =======================================================================
+         MODULE 5: HYBRID ROMANTIC NOCTURNE AUDIO ENGINE
+      ======================================================================= */
+      const AudioEngine = (function () {
+        const audioEl = document.getElementById('bg-audio');
+        const btn = document.getElementById('mini-audio-btn');
+        const titleEl = document.getElementById('mini-audio-title');
+
+        let cfg = { enabled: true, url: '', title: 'Nocturne for Two', volume: 0.42 };
+        let isPlaying = false;
+        let useFile = false;
+
+        let ctx = null;
+        let masterGain = null;
+        let seqTimer = null;
+        let stepIdx = 0;
+
+        // Progresi Nocturne Romantis (Ebmaj7 -> Cm9 -> Abmaj7 -> Bb6)
+        const NOCTURNE_CHORDS = [
+          [155.56, 233.08, 311.13, 392.00, 466.16],
+          [130.81, 196.00, 293.66, 311.13, 392.00],
+          [207.65, 261.63, 311.13, 392.00, 466.16],
+          [233.08, 293.66, 349.23, 392.00, 466.16]
+        ];
+
+        function init(musicCfg) {
+          cfg = { ...cfg, ...(musicCfg || {}) };
+          useFile = Boolean(cfg.url && cfg.url.trim());
+
+          if (!cfg.enabled) {
+            if (btn) btn.hidden = true;
+            return;
+          }
+
+          if (titleEl) titleEl.textContent = cfg.title || 'Nocturne for Two';
+          if (useFile && audioEl) {
+            audioEl.src = cfg.url.trim();
+            audioEl.volume = 0;
+          }
+
+          if (btn) {
+            btn.hidden = false;
+            btn.addEventListener('click', toggle);
+          }
+        }
+
+        function syncUI() {
+          if (!btn || !cfg.enabled) return;
+          btn.classList.toggle('is-playing', isPlaying);
+          btn.setAttribute('aria-pressed', String(isPlaying));
+        }
+
+        function triggerNote(freq, delaySec, peakGain) {
+          if (!ctx || !masterGain) return;
+          const t0 = ctx.currentTime + delaySec;
+
+          const osc = ctx.createOscillator();
+          const over = ctx.createOscillator();
+          const env = ctx.createGain();
+          const overGain = ctx.createGain();
+
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(freq, t0);
+
+          over.type = 'triangle';
+          over.frequency.setValueAtTime(freq * 2, t0);
+          overGain.gain.setValueAtTime(0.05, t0);
+
+          env.gain.setValueAtTime(0.0001, t0);
+          env.gain.linearRampToValueAtTime(peakGain, t0 + 0.09);
+          env.gain.exponentialRampToValueAtTime(0.0006, t0 + 3.6);
+
+          osc.connect(env);
+          over.connect(overGain);
+          overGain.connect(env);
+          env.connect(masterGain);
+
+          osc.start(t0);
+          over.start(t0);
+          osc.stop(t0 + 3.8);
+          over.stop(t0 + 3.8);
+        }
+
+        function scheduleChord() {
+          if (!isPlaying) return;
+          const chord = NOCTURNE_CHORDS[stepIdx % NOCTURNE_CHORDS.length];
+          chord.forEach((freq, i) => {
+            triggerNote(freq, i * 0.42, i === 0 ? 0.2 : 0.12);
+          });
+          stepIdx++;
+          seqTimer = setTimeout(scheduleChord, 3800);
+        }
+
+        function startAmbient() {
+          const AC = window.AudioContext || window.webkitAudioContext;
+          if (!AC) return;
+
+          if (!ctx) {
+            ctx = new AC();
+            masterGain = ctx.createGain();
+            masterGain.gain.setValueAtTime(0.001, ctx.currentTime);
+            masterGain.connect(ctx.destination);
+          }
+
+          if (ctx.state === 'suspended') ctx.resume();
+
+          const vol = Math.min(Math.max(cfg.volume || 0.42, 0.1), 0.75);
+          masterGain.gain.cancelScheduledValues(ctx.currentTime);
+          masterGain.gain.setTargetAtTime(vol, ctx.currentTime, 0.5);
+
+          clearTimeout(seqTimer);
+          scheduleChord();
+        }
+
+        function stopAmbient() {
+          clearTimeout(seqTimer);
+          if (ctx && masterGain) {
+            masterGain.gain.cancelScheduledValues(ctx.currentTime);
+            masterGain.gain.setTargetAtTime(0.0001, ctx.currentTime, 0.22);
+          }
+        }
+
+        function fadeInAudioEl() {
+          if (!audioEl) return;
+          const target = Math.min(Math.max(cfg.volume || 0.42, 0.1), 1);
+          audioEl.volume = 0;
+          const inc = target / 18;
+          const t = setInterval(() => {
+            if (!isPlaying || !audioEl) {
+              clearInterval(t);
+              return;
+            }
+            const next = Math.min(audioEl.volume + inc, target);
+            audioEl.volume = next;
+            if (next >= target) clearInterval(t);
+          }, 80);
+        }
+
+        function play() {
+          if (!cfg.enabled || isPlaying) {
+            syncUI();
+            return;
+          }
+          isPlaying = true;
+          if (useFile && audioEl) {
+            audioEl.play().then(() => {
+              fadeInAudioEl();
+              syncUI();
+            }).catch(() => {
+              useFile = false;
+              startAmbient();
+              syncUI();
+            });
+          } else {
+            startAmbient();
+            syncUI();
+          }
+        }
+
+        function pause() {
+          if (!isPlaying) {
+            syncUI();
+            return;
+          }
+          isPlaying = false;
+          if (useFile && audioEl) audioEl.pause();
+          else stopAmbient();
+          syncUI();
+        }
+
+        function toggle() {
+          if (isPlaying) pause();
+          else play();
+        }
+
+        return { init, play, pause, toggle };
+      })();
+
+      /* =======================================================================
+         MODULE 6: ASYMMETRIC GALLERY & SWIPEABLE STORY LIGHTBOX
+      ======================================================================= */
+      const StoryGallery = (function () {
+        let items = [];
+        let activeIdx = 0;
+        let touchStartX = 0;
+
+        const lightbox = document.getElementById('story-lightbox');
+        const shell = document.getElementById('lightbox-shell');
+        const lbImg = document.getElementById('lb-img');
+        const lbDate = document.getElementById('lb-date');
+        const lbTitle = document.getElementById('lb-title');
+        const lbText = document.getElementById('lb-text');
+        const lbCounter = document.getElementById('lb-counter');
+        const closeBtn = document.getElementById('lb-close');
+        const prevBtn = document.getElementById('lb-prev');
+        const nextBtn = document.getElementById('lb-next');
+
+        function render(galleryItems) {
+          items = Array.isArray(galleryItems) ? galleryItems : [];
+          const container = document.getElementById('editorial-gallery');
+          if (!container) return;
+          container.innerHTML = '';
+
+          items.forEach((item, idx) => {
+            const fig = document.createElement('figure');
+            fig.className = 'gallery-figure';
+            fig.tabIndex = 0;
+            fig.setAttribute('role', 'button');
+            fig.setAttribute('data-reveal', '');
+            fig.setAttribute('data-cursor-label', 'CERITA');
+            fig.setAttribute('aria-label', `Baca cerita foto: ${item.title || 'Kenangan ' + (idx + 1)}`);
+
+            const frame = document.createElement('div');
+            frame.className = 'gallery-frame';
+
+            const img = document.createElement('img');
+            img.src = item.url || createEditorialFallbackSVG(item.title);
+            img.alt = item.title || `Foto arsip ${idx + 1}`;
+            img.loading = 'lazy';
+            img.decoding = 'async';
+            img.addEventListener('error', () => {
+              img.src = createEditorialFallbackSVG(item.title);
+            }, { once: true });
+
+            const badge = document.createElement('span');
+            badge.className = 'gallery-badge';
+            badge.textContent = 'Baca Cerita';
+
+            frame.append(img, badge);
+
+            const capRow = document.createElement('figcaption');
+            capRow.className = 'gallery-caption-row';
+
+            const titleEl = document.createElement('span');
+            titleEl.className = 'gallery-title';
+            titleEl.textContent = item.title || '';
+
+            const dateEl = document.createElement('span');
+            dateEl.className = 'gallery-date';
+            dateEl.textContent = item.date || '';
+
+            capRow.append(titleEl, dateEl);
+            fig.append(frame, capRow);
+
+            fig.addEventListener('click', () => open(idx));
+            fig.addEventListener('keydown', (e) => {
+              if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                open(idx);
+              }
+            });
+
+            container.appendChild(fig);
+          });
+        }
+
+        function updateModal() {
+          const item = items[activeIdx];
+          if (!item || !lbImg) return;
+          lbImg.src = item.url || createEditorialFallbackSVG(item.title);
+          lbImg.alt = item.title || 'Foto arsip';
+          lbImg.onerror = () => {
+            lbImg.src = createEditorialFallbackSVG(item.title);
+          };
+          if (lbDate) lbDate.textContent = item.date || '';
+          if (lbTitle) lbTitle.textContent = item.title || '';
+          if (lbText) lbText.textContent = item.story || '';
+          if (lbCounter) {
+            lbCounter.textContent = `${padTwo(activeIdx + 1)} / ${padTwo(items.length)}`;
+          }
+        }
+
+        function open(idx) {
+          if (!lightbox || items.length === 0) return;
+          activeIdx = idx;
+          updateModal();
+          lightbox.classList.add('is-open');
+          lightbox.setAttribute('aria-hidden', 'false');
+          document.body.classList.add('is-locked');
+          if (closeBtn) closeBtn.focus();
+        }
+
+        function close() {
+          if (!lightbox) return;
+          lightbox.classList.remove('is-open');
+          lightbox.setAttribute('aria-hidden', 'true');
+          document.body.classList.remove('is-locked');
+        }
+
+        function step(delta) {
+          if (items.length === 0) return;
+          activeIdx = (activeIdx + delta + items.length) % items.length;
+          updateModal();
+        }
+
+        function bindEvents() {
+          if (closeBtn) closeBtn.addEventListener('click', close);
+          if (prevBtn) prevBtn.addEventListener('click', () => step(-1));
+          if (nextBtn) nextBtn.addEventListener('click', () => step(1));
+
+          if (lightbox) {
+            lightbox.addEventListener('click', (e) => {
+              if (e.target === lightbox) close();
+            });
+          }
+
+          if (shell) {
+            shell.addEventListener('touchstart', (e) => {
+              if (e.changedTouches && e.changedTouches[0]) {
+                touchStartX = e.changedTouches[0].clientX;
+              }
+            }, { passive: true });
+
+            shell.addEventListener('touchend', (e) => {
+              if (!e.changedTouches || !e.changedTouches[0]) return;
+              const diff = e.changedTouches[0].clientX - touchStartX;
+              if (Math.abs(diff) > 48) step(diff < 0 ? 1 : -1);
+            }, { passive: true });
+          }
+
+          document.addEventListener('keydown', (e) => {
+            if (!lightbox || !lightbox.classList.contains('is-open')) return;
+            if (e.key === 'Escape') close();
+            if (e.key === 'ArrowLeft') step(-1);
+            if (e.key === 'ArrowRight') step(1);
+          });
+        }
+
+        return { render, bindEvents };
+      })();
+
+      /* =======================================================================
+         MODULE 7: INTERACTIVE SEALED LOVE LETTER UNFOLD
+      ======================================================================= */
+      const LoveLetterModule = (function () {
+        const sealedEl = document.getElementById('sealed-letter-envelope');
+        const sheetEl = document.getElementById('letter-sheet');
+        let unfolded = false;
+
+        function unfold() {
+          if (unfolded || !sealedEl || !sheetEl) return;
+          unfolded = true;
+          sealedEl.hidden = true;
+          sheetEl.hidden = false;
+          requestAnimationFrame(() => {
+            sheetEl.classList.add('is-unfolded');
+          });
+        }
+
+        function reset() {
+          if (!sealedEl || !sheetEl) return;
+          unfolded = false;
+          sheetEl.classList.remove('is-unfolded');
+          sheetEl.hidden = true;
+          sealedEl.hidden = false;
+        }
+
+        function init() {
+          if (!sealedEl) return;
+          sealedEl.addEventListener('click', unfold);
+          sealedEl.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+              e.preventDefault();
+              unfold();
+            }
+          });
+        }
+
+        return { init, reset };
+      })();
+
+      /* =======================================================================
+         MODULE 8: CUSTOM SURPRISE RITUAL (PRESS & HOLD -> 3D FOIL VOUCHER)
+      ======================================================================= */
+      const RitualModule = (function () {
+        const crestWrap = document.getElementById('promise-crest-wrap');
+        const statusEl = document.getElementById('ritual-status');
+        const holdWrap = document.getElementById('hold-control-wrap');
+        const holdBtn = document.getElementById('hold-ritual-btn');
+        const holdRing = document.getElementById('hold-ring-progress');
+        const tapBtn = document.getElementById('tap-ritual-btn');
+        const voucherWrap = document.getElementById('voucher-reveal');
+        const codeBtn = document.getElementById('voucher-code-btn');
+        const resetBtn = document.getElementById('reset-ritual-btn');
+
+        const HOLD_DURATION = 1450;
+        const RING_CIRCUMFERENCE = 364;
+
+        let isUnlocked = false;
+        let holding = false;
+        let holdStart = 0;
+        let holdRaf = null;
+        let voucherCode = '';
+
+        function setRingProgress(ratio) {
+          if (!holdRing) return;
+          const clamped = Math.min(Math.max(ratio, 0), 1);
+          holdRing.style.strokeDashoffset = String(RING_CIRCUMFERENCE * (1 - clamped));
+        }
+
+        function completeRitual() {
+          if (isUnlocked) return;
+          isUnlocked = true;
+          holding = false;
+          cancelAnimationFrame(holdRaf);
+          setRingProgress(1);
+
+          if (crestWrap) {
+            crestWrap.classList.remove('is-charging');
+            crestWrap.classList.add('is-unlocked');
+          }
+          if (holdBtn) holdBtn.classList.remove('is-holding');
+          if (holdWrap) holdWrap.hidden = true;
+          if (statusEl) {
+            statusEl.textContent = 'Janji tersimpan — ini kejutan istimewa untuk merayakan kita berdua.';
+          }
+          if (voucherWrap) {
+            voucherWrap.classList.add('is-unlocked');
+            voucherWrap.setAttribute('aria-hidden', 'false');
+          }
+
+          EmberCanvas.burst(60);
+        }
+
+        function tickHold(now) {
+          if (!holding || isUnlocked) return;
+          const ratio = (now - holdStart) / HOLD_DURATION;
+          setRingProgress(ratio);
+          if (ratio >= 1) {
+            completeRitual();
+            return;
+          }
+          holdRaf = requestAnimationFrame(tickHold);
+        }
+
+        function startHold(e) {
+          if (isUnlocked) return;
+          if (e && e.cancelable) e.preventDefault();
+          holding = true;
+          holdStart = performance.now();
+          if (holdBtn) holdBtn.classList.add('is-holding');
+          if (crestWrap) crestWrap.classList.add('is-charging');
+          if (statusEl) statusEl.textContent = 'Tahan sejenak... simpan harapan kita...';
+          cancelAnimationFrame(holdRaf);
+          holdRaf = requestAnimationFrame(tickHold);
+        }
+
+        function cancelHold() {
+          if (!holding || isUnlocked) return;
+          holding = false;
+          cancelAnimationFrame(holdRaf);
+          setRingProgress(0);
+          if (holdBtn) holdBtn.classList.remove('is-holding');
+          if (crestWrap) crestWrap.classList.remove('is-charging');
+          if (statusEl) {
+            statusEl.textContent = 'Tekan & tahan lingkaran di bawah sambil mengingat satu harapan kita...';
+          }
+        }
+
+        function reset() {
+          isUnlocked = false;
+          holding = false;
+          cancelAnimationFrame(holdRaf);
+          setRingProgress(0);
+          if (crestWrap) crestWrap.classList.remove('is-unlocked', 'is-charging');
+          if (holdWrap) holdWrap.hidden = false;
+          if (voucherWrap) {
+            voucherWrap.classList.remove('is-unlocked');
+            voucherWrap.setAttribute('aria-hidden', 'true');
+          }
+          if (statusEl) {
+            statusEl.textContent = 'Tekan & tahan lingkaran di bawah sambil mengingat satu harapan kita...';
+          }
+        }
+
+        function init(code) {
+          voucherCode = code || '';
+          if (holdBtn) {
+            holdBtn.addEventListener('pointerdown', startHold);
+            holdBtn.addEventListener('pointerup', cancelHold);
+            holdBtn.addEventListener('pointerleave', cancelHold);
+            holdBtn.addEventListener('pointercancel', cancelHold);
+            holdBtn.addEventListener('keydown', (e) => {
+              if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                completeRitual();
+              }
+            });
+          }
+
+          if (tapBtn) tapBtn.addEventListener('click', completeRitual);
+          if (resetBtn) resetBtn.addEventListener('click', reset);
+
+          if (codeBtn) {
+            if (!voucherCode) codeBtn.hidden = true;
+            else codeBtn.addEventListener('click', () => copyTextSafely(voucherCode));
+          }
+        }
+
+        return { init, reset };
+      })();
+
+      /* =======================================================================
+         MODULE 9: SCROLL CHOREOGRAPHY (PROGRESS + ACTIVE CHAPTER + TIMELINE)
+      ======================================================================= */
+      const ScrollChoreography = (function () {
+        const progressBar = document.getElementById('reading-progress');
+        const headerChapter = document.getElementById('header-chapter');
+        const timelineShell = document.getElementById('timeline-shell');
+        const railFill = document.getElementById('timeline-rail-fill');
+
+        let ticking = false;
+        let activeChapters = [];
+        let timelineItems = [];
+
+        function refreshTargets() {
+          activeChapters = Array.from(document.querySelectorAll('.chapter-section:not([hidden])'));
+          timelineItems = Array.from(document.querySelectorAll('.timeline-item'));
+        }
+
+        function updateOnScroll() {
+          ticking = false;
+
+          const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+          const progress = docHeight > 0 ? Math.min(Math.max(window.scrollY / docHeight, 0), 1) : 0;
+          if (progressBar) {
+            progressBar.style.transform = `scaleX(${progress.toFixed(4)})`;
+          }
+
+          const probeY = window.innerHeight * 0.35;
+          let current = activeChapters[0];
+          for (let i = 0; i < activeChapters.length; i++) {
+            const rect = activeChapters[i].getBoundingClientRect();
+            if (rect.top <= probeY) current = activeChapters[i];
+          }
+
+          if (current && headerChapter) {
+            const num = current.querySelector('[data-chapter-num]')?.textContent || '';
+            const name = current.getAttribute('data-chapter-name') || '';
+            headerChapter.textContent = num ? `${num} / ${name}` : name;
+          }
+
+          if (timelineShell && railFill && !timelineShell.closest('[hidden]')) {
+            const rect = timelineShell.getBoundingClientRect();
+            const vh = window.innerHeight;
+            const total = rect.height;
+            const passed = vh * 0.62 - rect.top;
+            const ratio = total > 0 ? Math.min(Math.max(passed / total, 0), 1) : 0;
+            railFill.style.transform = `scaleY(${ratio.toFixed(4)})`;
+
+            timelineItems.forEach((item) => {
+              const ir = item.getBoundingClientRect();
+              item.classList.toggle('is-active', ir.top <= vh * 0.62);
+            });
+          }
+        }
+
+        function init() {
+          refreshTargets();
+
+          window.addEventListener('scroll', () => {
+            if (!ticking) {
+              ticking = true;
+              requestAnimationFrame(updateOnScroll);
+            }
+          }, { passive: true });
+
+          window.addEventListener('resize', updateOnScroll);
+
+          const revealEls = document.querySelectorAll('[data-reveal]');
+          if ('IntersectionObserver' in window && !prefersReducedMotion) {
+            const obs = new IntersectionObserver(
+              (entries, observer) => {
+                entries.forEach((entry) => {
+                  if (entry.isIntersecting) {
+                    entry.target.classList.add('is-in');
+                    observer.unobserve(entry.target);
+                  }
+                });
+              },
+              { threshold: 0.12, rootMargin: '0px 0px -30px 0px' }
+            );
+            revealEls.forEach((el) => obs.observe(el));
+          } else {
+            revealEls.forEach((el) => el.classList.add('is-in'));
+          }
+
+          updateOnScroll();
+        }
+
+        return { init, refreshTargets, updateOnScroll };
+      })();
+
+      /* =======================================================================
+         MODULE 10: CROSS-DEVICE 60FPS INTERACTIVE ENGINE
+         - Desktop: Custom trailing cursor (kontras otomatis di area gelap),
+           magnetic CTA, cover parallax, gallery 3D tilt, spotlight, 3D foil.
+         - Mobile: 60fps rAF-lerp touch tilt & specular light, floating badge,
+           deteksi scroll vertikal pintar (bebas lag), touch-drag & gyroscope 3D.
+      ======================================================================= */
+      const CrossDeviceFX = (function () {
+        const hasFinePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+        const cursorEl = document.getElementById('editorial-cursor');
+        const rippleLayer = document.getElementById('touch-ripple-layer');
+        const coverCurtain = document.getElementById('cover-curtain');
+        const coverMedia = document.getElementById('cover-bg-media');
+        const voucherCard = document.getElementById('voucher-card');
+        const sensorBtn = document.getElementById('motion-sensor-btn');
+        const sensorLabel = document.getElementById('motion-sensor-label');
+
+        let cursorX = -100;
+        let cursorY = -100;
+        let targetX = -100;
+        let targetY = -100;
+        let cursorRaf = null;
+        let hideTouchBadgeTimer = null;
+        let gyroEnabled = false;
+
+        function spawnTouchRipple(x, y) {
+          if (!rippleLayer || prefersReducedMotion) return;
+          const dot = document.createElement('span');
+          dot.className = 'touch-ripple-dot';
+          dot.style.left = `${x}px`;
+          dot.style.top = `${y}px`;
+          rippleLayer.appendChild(dot);
+          setTimeout(() => dot.remove(), 640);
+        }
+
+        function updateDesktopCursor() {
+          cursorX += (targetX - cursorX) * 0.22;
+          cursorY += (targetY - cursorY) * 0.22;
+          if (cursorEl) {
+            cursorEl.style.transform =
+              `translate3d(${cursorX.toFixed(2)}px, ${cursorY.toFixed(2)}px, 0) translate(-50%, -50%)`;
+          }
+          if (Math.abs(targetX - cursorX) > 0.25 || Math.abs(targetY - cursorY) > 0.25) {
+            cursorRaf = requestAnimationFrame(updateDesktopCursor);
+          } else {
+            cursorRaf = null;
+          }
+        }
+
+        function initDesktopMouse() {
+          if (!cursorEl) return;
+
+          document.addEventListener('mousemove', (e) => {
+            targetX = e.clientX;
+            targetY = e.clientY;
+            cursorEl.classList.add('is-visible');
+            cursorEl.classList.remove('is-touch-mode');
+
+            const overDarkSurface = Boolean(
+              PasscodeGate.isLocked() ||
+              (coverCurtain && !coverCurtain.classList.contains('is-lifted')) ||
+              (e.target && e.target.closest && e.target.closest('.memory-spotlight-card, .story-lightbox'))
+            );
+            cursorEl.classList.toggle('is-on-dark', overDarkSurface);
+
+            if (!cursorRaf) cursorRaf = requestAnimationFrame(updateDesktopCursor);
+          }, { passive: true });
+
+          document.addEventListener('mouseleave', () => {
+            cursorEl.classList.remove('is-visible');
+          });
+
+          document.addEventListener('mouseover', (e) => {
+            const labelTarget = e.target.closest('[data-cursor-label]');
+            const interactiveTarget = e.target.closest('button, a, .gallery-figure, .timeline-item, .sealed-letter-envelope');
+
+            if (labelTarget) {
+              cursorEl.textContent = labelTarget.getAttribute('data-cursor-label');
+              cursorEl.classList.add('has-label');
+              cursorEl.classList.remove('is-hover-interactive');
+            } else if (interactiveTarget) {
+              cursorEl.textContent = '';
+              cursorEl.classList.remove('has-label');
+              cursorEl.classList.add('is-hover-interactive');
+            } else {
+              cursorEl.textContent = '';
+              cursorEl.classList.remove('has-label', 'is-hover-interactive');
+            }
+          });
+
+          if (coverCurtain && coverMedia) {
+            coverCurtain.addEventListener('mousemove', (e) => {
+              const rx = (e.clientX / window.innerWidth - 0.5) * -22;
+              const ry = (e.clientY / window.innerHeight - 0.5) * -18;
+              coverMedia.style.setProperty('--px', `${rx.toFixed(1)}px`);
+              coverMedia.style.setProperty('--py', `${ry.toFixed(1)}px`);
+            }, { passive: true });
+          }
+
+          document.querySelectorAll('.magnetic-el').forEach((el) => {
+            el.addEventListener('mousemove', (e) => {
+              const r = el.getBoundingClientRect();
+              const dx = (e.clientX - (r.left + r.width / 2)) * 0.22;
+              const dy = (e.clientY - (r.top + r.height / 2)) * 0.22;
+              el.style.transform = `translate3d(${dx.toFixed(1)}px, ${dy.toFixed(1)}px, 0)`;
+            });
+            el.addEventListener('mouseleave', () => {
+              el.style.transform = '';
+            });
+          });
+
+          document.querySelectorAll('.gallery-figure').forEach((fig) => {
+            const frame = fig.querySelector('.gallery-frame');
+            if (!frame) return;
+            fig.addEventListener('mousemove', (e) => {
+              const r = frame.getBoundingClientRect();
+              const px = (e.clientX - r.left) / r.width;
+              const py = (e.clientY - r.top) / r.height;
+              frame.style.setProperty('--ry', `${((px - 0.5) * 9).toFixed(2)}deg`);
+              frame.style.setProperty('--rx', `${(-(py - 0.5) * 9).toFixed(2)}deg`);
+              frame.style.setProperty('--gx', `${(px * 100).toFixed(1)}%`);
+              frame.style.setProperty('--gy', `${(py * 100).toFixed(1)}%`);
+            });
+            fig.addEventListener('mouseleave', () => {
+              frame.style.setProperty('--ry', '0deg');
+              frame.style.setProperty('--rx', '0deg');
+            });
+          });
+
+          ['letter-sheet', 'ritual-stage'].forEach((id) => {
+            const surface = document.getElementById(id);
+            if (!surface) return;
+            surface.addEventListener('mousemove', (e) => {
+              const r = surface.getBoundingClientRect();
+              surface.style.setProperty('--mx', `${(e.clientX - r.left).toFixed(1)}px`);
+              surface.style.setProperty('--my', `${(e.clientY - r.top).toFixed(1)}px`);
+            }, { passive: true });
+          });
+
+          if (voucherCard) {
+            voucherCard.addEventListener('mousemove', (e) => {
+              const r = voucherCard.getBoundingClientRect();
+              const px = (e.clientX - r.left) / r.width;
+              const py = (e.clientY - r.top) / r.height;
+              voucherCard.style.setProperty('--vy', `${((px - 0.5) * 14).toFixed(2)}deg`);
+              voucherCard.style.setProperty('--vx', `${(-(py - 0.5) * 12).toFixed(2)}deg`);
+              voucherCard.style.setProperty('--fx', `${(px * 100).toFixed(1)}%`);
+              voucherCard.style.setProperty('--fy', `${(py * 100).toFixed(1)}%`);
+              voucherCard.style.setProperty('--foil-opacity', '0.95');
+            });
+            voucherCard.addEventListener('mouseleave', () => {
+              voucherCard.style.setProperty('--vy', '0deg');
+              voucherCard.style.setProperty('--vx', '0deg');
+              voucherCard.style.setProperty('--foil-opacity', '0.55');
+            });
+          }
+        }
+
+        function initMobileTouchAndScroll() {
+          const lerp = (a, b, t) => a + (b - a) * t;
+
+          let touchStartX = 0;
+          let touchStartY = 0;
+          let isScrollingGesture = false;
+
+          let badgeVisible = false;
+          let badgeScale = 0.82;
+          let targetBadgeScale = 0.82;
+          let badgeRaf = null;
+
+          let activeGalleryFig = null;
+          let activeGalleryFrame = null;
+          let gCurrRx = 0, gCurrRy = 0, gTargRx = 0, gTargRy = 0;
+          let gCurrGx = 50, gCurrGy = 50, gTargGx = 50, gTargGy = 50;
+          let galleryRaf = null;
+
+          let activeTimelineItem = null;
+          let activeMagneticEl = null;
+
+          let vCurrX = 0, vCurrY = 0, vTargX = 0, vTargY = 0;
+          let vCurrFx = 50, vCurrFy = 35, vTargFx = 50, vTargFy = 35;
+          let voucherRaf = null;
+
+          function stepTouchBadge() {
+            cursorX = lerp(cursorX, targetX, 0.28);
+            cursorY = lerp(cursorY, targetY, 0.28);
+            badgeScale = lerp(badgeScale, targetBadgeScale, 0.24);
+
+            if (cursorEl) {
+              cursorEl.style.transform =
+                `translate3d(${cursorX.toFixed(2)}px, ${cursorY.toFixed(2)}px, 0) translate(-50%, -50%) scale(${badgeScale.toFixed(3)})`;
+            }
+
+            const moving =
+              Math.abs(targetX - cursorX) > 0.3 ||
+              Math.abs(targetY - cursorY) > 0.3 ||
+              Math.abs(targetBadgeScale - badgeScale) > 0.01;
+
+            if (badgeVisible || moving) badgeRaf = requestAnimationFrame(stepTouchBadge);
+            else badgeRaf = null;
+          }
+
+          function hideTouchBadge(delay) {
+            clearTimeout(hideTouchBadgeTimer);
+            const run = () => {
+              badgeVisible = false;
+              targetBadgeScale = 0.82;
+              if (cursorEl) cursorEl.classList.remove('is-visible', 'has-label', 'is-touch-mode');
+              if (!badgeRaf) badgeRaf = requestAnimationFrame(stepTouchBadge);
+            };
+            if (delay) hideTouchBadgeTimer = setTimeout(run, delay);
+            else run();
+          }
+
+          function stepGalleryTilt() {
+            gCurrRx = lerp(gCurrRx, gTargRx, 0.2);
+            gCurrRy = lerp(gCurrRy, gTargRy, 0.2);
+            gCurrGx = lerp(gCurrGx, gTargGx, 0.22);
+            gCurrGy = lerp(gCurrGy, gTargGy, 0.22);
+
+            if (activeGalleryFrame) {
+              activeGalleryFrame.style.setProperty('--rx', `${gCurrRx.toFixed(2)}deg`);
+              activeGalleryFrame.style.setProperty('--ry', `${gCurrRy.toFixed(2)}deg`);
+              activeGalleryFrame.style.setProperty('--gx', `${gCurrGx.toFixed(1)}%`);
+              activeGalleryFrame.style.setProperty('--gy', `${gCurrGy.toFixed(1)}%`);
+            }
+
+            const settled =
+              Math.abs(gTargRx - gCurrRx) < 0.06 &&
+              Math.abs(gTargRy - gCurrRy) < 0.06 &&
+              Math.abs(gTargGx - gCurrGx) < 0.3 &&
+              Math.abs(gTargGy - gCurrGy) < 0.3;
+
+            if (!settled && activeGalleryFrame) galleryRaf = requestAnimationFrame(stepGalleryTilt);
+            else galleryRaf = null;
+          }
+
+          function releaseGalleryTouch() {
+            if (!activeGalleryFig) return;
+            const fig = activeGalleryFig;
+            const frame = activeGalleryFrame;
+            fig.classList.remove('is-touching', 'is-touch-active');
+            gTargRx = 0;
+            gTargRy = 0;
+            if (frame) {
+              frame.style.setProperty('--frame-scale', '1');
+              frame.style.setProperty('--rx', '0deg');
+              frame.style.setProperty('--ry', '0deg');
+            }
+            cancelAnimationFrame(galleryRaf);
+            galleryRaf = null;
+            activeGalleryFig = null;
+            activeGalleryFrame = null;
+          }
+
+          function stepVoucherFoil() {
+            if (!voucherCard) {
+              voucherRaf = null;
+              return;
+            }
+            vCurrX = lerp(vCurrX, vTargX, 0.16);
+            vCurrY = lerp(vCurrY, vTargY, 0.16);
+            vCurrFx = lerp(vCurrFx, vTargFx, 0.18);
+            vCurrFy = lerp(vCurrFy, vTargFy, 0.18);
+
+            voucherCard.style.setProperty('--vx', `${vCurrX.toFixed(2)}deg`);
+            voucherCard.style.setProperty('--vy', `${vCurrY.toFixed(2)}deg`);
+            voucherCard.style.setProperty('--fx', `${vCurrFx.toFixed(1)}%`);
+            voucherCard.style.setProperty('--fy', `${vCurrFy.toFixed(1)}%`);
+
+            const settled =
+              Math.abs(vTargX - vCurrX) < 0.05 &&
+              Math.abs(vTargY - vCurrY) < 0.05 &&
+              Math.abs(vTargFx - vCurrFx) < 0.25 &&
+              Math.abs(vTargFy - vCurrFy) < 0.25;
+
+            if (!settled) voucherRaf = requestAnimationFrame(stepVoucherFoil);
+            else voucherRaf = null;
+          }
+
+          function requestVoucherFrame() {
+            if (!voucherRaf) voucherRaf = requestAnimationFrame(stepVoucherFoil);
+          }
+
+          document.addEventListener('touchstart', (e) => {
+            const touch = e.touches && e.touches[0];
+            if (!touch) return;
+            touchStartX = touch.clientX;
+            touchStartY = touch.clientY;
+            isScrollingGesture = false;
+
+            const interactive = e.target.closest('button, a, .gallery-figure, .timeline-item, .voucher-card, .sealed-letter-envelope');
+            if (interactive) spawnTouchRipple(touch.clientX, touch.clientY);
+
+            const labelTarget = e.target.closest('[data-cursor-label]');
+            if (cursorEl && labelTarget) {
+              clearTimeout(hideTouchBadgeTimer);
+              const bx = touch.clientX;
+              const by = Math.max(36, touch.clientY - 54);
+              if (!badgeVisible) {
+                cursorX = bx;
+                cursorY = by + 10;
+              }
+              targetX = bx;
+              targetY = by;
+              badgeVisible = true;
+              targetBadgeScale = 1;
+
+              cursorEl.textContent = labelTarget.getAttribute('data-cursor-label');
+              cursorEl.classList.add('is-visible', 'is-touch-mode', 'has-label');
+              if (!badgeRaf) badgeRaf = requestAnimationFrame(stepTouchBadge);
+            }
+
+            const fig = e.target.closest('.gallery-figure');
+            if (fig) {
+              const frame = fig.querySelector('.gallery-frame');
+              if (frame) {
+                activeGalleryFig = fig;
+                activeGalleryFrame = frame;
+                fig.classList.add('is-touching', 'is-touch-active');
+                const r = frame.getBoundingClientRect();
+                const px = Math.min(Math.max((touch.clientX - r.left) / r.width, 0), 1);
+                const py = Math.min(Math.max((touch.clientY - r.top) / r.height, 0), 1);
+                gCurrRx = 0;
+                gCurrRy = 0;
+                gCurrGx = px * 100;
+                gCurrGy = py * 100;
+                gTargRy = (px - 0.5) * 9;
+                gTargRx = -(py - 0.5) * 9;
+                gTargGx = px * 100;
+                gTargGy = py * 100;
+                frame.style.setProperty('--frame-scale', '0.985');
+                if (!galleryRaf) galleryRaf = requestAnimationFrame(stepGalleryTilt);
+              }
+            }
+
+            const tl = e.target.closest('.timeline-item');
+            if (tl) {
+              activeTimelineItem = tl;
+              tl.classList.add('is-touch-active');
+            }
+
+            const mag = e.target.closest('.magnetic-el');
+            if (mag) {
+              activeMagneticEl = mag;
+              mag.classList.add('is-touching');
+            }
+          }, { passive: true });
+
+          document.addEventListener('touchmove', (e) => {
+            const touch = e.touches && e.touches[0];
+            if (!touch) return;
+            const dx = Math.abs(touch.clientX - touchStartX);
+            const dy = Math.abs(touch.clientY - touchStartY);
+
+            if (!isScrollingGesture && dy > 14 && dy > dx * 1.25) {
+              isScrollingGesture = true;
+              hideTouchBadge(0);
+              releaseGalleryTouch();
+              if (activeTimelineItem) {
+                activeTimelineItem.classList.remove('is-touch-active');
+                activeTimelineItem = null;
+              }
+              if (activeMagneticEl) {
+                activeMagneticEl.classList.remove('is-touching');
+                activeMagneticEl.style.transform = '';
+                activeMagneticEl = null;
+              }
+              return;
+            }
+
+            if (isScrollingGesture) return;
+
+            if (badgeVisible) {
+              targetX = touch.clientX;
+              targetY = Math.max(36, touch.clientY - 54);
+              if (!badgeRaf) badgeRaf = requestAnimationFrame(stepTouchBadge);
+            }
+
+            if (activeGalleryFrame) {
+              const r = activeGalleryFrame.getBoundingClientRect();
+              const px = Math.min(Math.max((touch.clientX - r.left) / r.width, 0), 1);
+              const py = Math.min(Math.max((touch.clientY - r.top) / r.height, 0), 1);
+              gTargRy = (px - 0.5) * 11;
+              gTargRx = -(py - 0.5) * 11;
+              gTargGx = px * 100;
+              gTargGy = py * 100;
+              if (!galleryRaf) galleryRaf = requestAnimationFrame(stepGalleryTilt);
+            }
+
+            if (activeMagneticEl) {
+              const r = activeMagneticEl.getBoundingClientRect();
+              const mx = Math.max(-9, Math.min(9, (touch.clientX - (r.left + r.width / 2)) * 0.16));
+              const my = Math.max(-9, Math.min(9, (touch.clientY - (r.top + r.height / 2)) * 0.16));
+              activeMagneticEl.style.transform = `translate3d(${mx.toFixed(1)}px, ${my.toFixed(1)}px, 0)`;
+            }
+          }, { passive: true });
+
+          const onTouchFinish = () => {
+            hideTouchBadge(220);
+            releaseGalleryTouch();
+            if (activeTimelineItem) {
+              activeTimelineItem.classList.remove('is-touch-active');
+              activeTimelineItem = null;
+            }
+            if (activeMagneticEl) {
+              activeMagneticEl.classList.remove('is-touching');
+              activeMagneticEl.style.transform = '';
+              activeMagneticEl = null;
+            }
+          };
+
+          document.addEventListener('touchend', onTouchFinish, { passive: true });
+          document.addEventListener('touchcancel', onTouchFinish, { passive: true });
+
+          if (coverCurtain && coverMedia) {
+            coverCurtain.addEventListener('touchmove', (e) => {
+              const t = e.touches && e.touches[0];
+              if (!t) return;
+              const rx = (t.clientX / window.innerWidth - 0.5) * -18;
+              const ry = (t.clientY / window.innerHeight - 0.5) * -14;
+              coverMedia.style.setProperty('--px', `${rx.toFixed(1)}px`);
+              coverMedia.style.setProperty('--py', `${ry.toFixed(1)}px`);
+            }, { passive: true });
+          }
+
+          ['letter-sheet', 'ritual-stage'].forEach((id) => {
+            const surface = document.getElementById(id);
+            if (!surface) return;
+            const moveSpot = (e) => {
+              const t = e.touches && e.touches[0];
+              if (!t) return;
+              const r = surface.getBoundingClientRect();
+              surface.style.setProperty('--mx', `${(t.clientX - r.left).toFixed(1)}px`);
+              surface.style.setProperty('--my', `${(t.clientY - r.top).toFixed(1)}px`);
+            };
+            surface.addEventListener('touchstart', moveSpot, { passive: true });
+            surface.addEventListener('touchmove', moveSpot, { passive: true });
+          });
+
+          if (voucherCard) {
+            const handleVoucherTouch = (e) => {
+              const t = e.touches && e.touches[0];
+              if (!t) return;
+              const r = voucherCard.getBoundingClientRect();
+              const px = Math.min(Math.max((t.clientX - r.left) / r.width, 0), 1);
+              const py = Math.min(Math.max((t.clientY - r.top) / r.height, 0), 1);
+              vTargY = (px - 0.5) * 14;
+              vTargX = -(py - 0.5) * 12;
+              vTargFx = px * 100;
+              vTargFy = py * 100;
+              voucherCard.style.setProperty('--foil-opacity', '0.96');
+              requestVoucherFrame();
+            };
+
+            voucherCard.addEventListener('touchstart', handleVoucherTouch, { passive: true });
+            voucherCard.addEventListener('touchmove', handleVoucherTouch, { passive: true });
+            voucherCard.addEventListener('touchend', () => {
+              if (!gyroEnabled) {
+                vTargY = 0;
+                vTargX = 0;
+                voucherCard.style.setProperty('--foil-opacity', '0.6');
+                requestVoucherFrame();
+              }
+            }, { passive: true });
+          }
+
+          // Scroll-Focus Highlighting + Reading Spotlight
+          const letterSheet = document.getElementById('letter-sheet');
+          const ritualStage = document.getElementById('ritual-stage');
+          let focusRaf = false;
+
+          function updateMobileScrollFocus() {
+            focusRaf = false;
+            const vh = window.innerHeight;
+            const center = vh * 0.48;
+
+            document.querySelectorAll('.timeline-item, .gallery-figure').forEach((el) => {
+              const r = el.getBoundingClientRect();
+              const mid = r.top + r.height / 2;
+              el.classList.toggle('is-focus', Math.abs(mid - center) < vh * 0.25);
+            });
+
+            [letterSheet, ritualStage].forEach((surface) => {
+              if (!surface || surface.hidden) return;
+              const r = surface.getBoundingClientRect();
+              const visible = r.top < vh && r.bottom > 0;
+              surface.classList.toggle('is-spotlight', visible);
+              if (visible) {
+                const relY = Math.min(Math.max(((center - r.top) / r.height) * 100, 12), 88);
+                surface.style.setProperty('--mx', '50%');
+                surface.style.setProperty('--my', `${relY.toFixed(1)}%`);
+              }
+            });
+          }
+
+          window.addEventListener('scroll', () => {
+            if (!focusRaf) {
+              focusRaf = true;
+              requestAnimationFrame(updateMobileScrollFocus);
+            }
+          }, { passive: true });
+          updateMobileScrollFocus();
+
+          // Gyroscope Sensor (Cover Parallax + 3D Foil Voucher)
+          function onOrientation(e) {
+            if (typeof e.gamma !== 'number' || typeof e.beta !== 'number') return;
+            const gx = Math.max(-25, Math.min(25, e.gamma));
+            const gy = Math.max(-25, Math.min(25, e.beta - 42));
+
+            if (coverCurtain && !coverCurtain.classList.contains('is-lifted') && coverMedia) {
+              coverMedia.style.setProperty('--px', `${(-gx * 0.65).toFixed(1)}px`);
+              coverMedia.style.setProperty('--py', `${(-gy * 0.55).toFixed(1)}px`);
+            }
+
+            if (voucherCard) {
+              vTargY = gx * 0.45;
+              vTargX = -gy * 0.35;
+              vTargFx = 50 + gx * 1.6;
+              vTargFy = 50 + gy * 1.4;
+              voucherCard.style.setProperty('--foil-opacity', '0.92');
+              requestVoucherFrame();
+            }
+          }
+
+          if ('DeviceOrientationEvent' in window) {
+            if (typeof DeviceOrientationEvent.requestPermission === 'function') {
+              if (sensorBtn) {
+                sensorBtn.hidden = false;
+                sensorBtn.addEventListener('click', () => {
+                  DeviceOrientationEvent.requestPermission()
+                    .then((state) => {
+                      if (state === 'granted') {
+                        gyroEnabled = true;
+                        window.addEventListener('deviceorientation', onOrientation, { passive: true });
+                        sensorBtn.classList.add('is-active');
+                        if (sensorLabel) sensorLabel.textContent = 'Sensor Miring Aktif ✦';
+                        showToast('Miringkan ponsel untuk efek kilau foil 3D');
+                      } else {
+                        showToast('Geser kartu dengan jari untuk melihat kilau foil 3D');
+                      }
+                    })
+                    .catch(() => showToast('Geser kartu dengan jari untuk kilau foil 3D'));
+                });
+              }
+            } else {
+              gyroEnabled = true;
+              window.addEventListener('deviceorientation', onOrientation, { passive: true });
+            }
+          }
+        }
+
+        function init() {
+          if (prefersReducedMotion) return;
+          if (hasFinePointer) initDesktopMouse();
+          else initMobileTouchAndScroll();
+        }
+
+        return { init };
+      })();
+
+      /* =======================================================================
+         MODULE 11: CONTENT HYDRATION & MODULAR CHAPTER AUTO-RENUMBERING
+      ======================================================================= */
+      function populateContent(cfg) {
+        const setText = (id, val) => {
+          const el = document.getElementById(id);
+          if (el && typeof val === 'string') el.textContent = val;
+        };
+
+        const p1 = cfg.couple?.partner1Name || 'Aku';
+        const p2 = cfg.couple?.partner2Name || 'Kamu';
+        const i1 = firstInitial(p1, 'A');
+        const i2 = firstInitial(p2, 'B');
+
+        document.title = `Private Monograph: ${p1} & ${p2}`;
+
+        // Sticky Header & Cover
+        setText('header-edition', `${cfg.couple?.editionLabel || 'PRIVATE EDITION'} • ${p1} & ${p2}`);
+        setText('cover-issue', cfg.couple?.editionLabel || 'PRIVATE EDITION');
+        setText('cover-date', cfg.couple?.dateText || '');
+        setText('cover-kicker', cfg.cover?.kicker || 'A Private Romance Monograph');
+        setText('cover-p1', p1);
+        setText('cover-p2', p2);
+        setText('cover-subtitle', cfg.cover?.subtitle || '');
+        setText('cover-btn-label', cfg.cover?.buttonLabel || 'Mulai Cerita Kita');
+
+        const coverImg = document.getElementById('cover-image');
+        if (coverImg) {
+          coverImg.src = cfg.cover?.imageUrl || createEditorialFallbackSVG(`${p1} & ${p2}`);
+          coverImg.alt = `Sampul monograf ${p1} dan ${p2}`;
+          coverImg.addEventListener('error', () => {
+            coverImg.src = createEditorialFallbackSVG(`${p1} & ${p2}`);
+          }, { once: true });
+        }
+
+        if (cfg.music && cfg.music.enabled === false) {
+          const silentBtn = document.getElementById('enter-silent-btn');
+          if (silentBtn) silentBtn.hidden = true;
+        }
+
+        // Helper toggle bab modular
+        const setChapterVisible = (id, enabled, label) => {
+          const sec = document.getElementById(id);
+          if (!sec) return;
+          sec.hidden = enabled === false;
+          if (label) sec.setAttribute('data-chapter-name', label);
+        };
+
+        // BAB 01: Opening & Time Chronicle
+        setChapterVisible('ch-opening', cfg.opening?.enabled !== false, cfg.opening?.label || 'Prolog');
+        setText('opening-label', cfg.opening?.label || 'Prolog');
+        setText('chronicle-label', cfg.opening?.chronicleLabel || 'Waktu yang Telah Kita Rajut');
+        setText('opening-dedication', cfg.opening?.dedication || '');
+        setText('opening-text', cfg.opening?.reflection || '');
+
+        const openingQuote = document.getElementById('opening-quote');
+        if (openingQuote) {
+          openingQuote.innerHTML = '';
+          openingQuote.appendChild(document.createTextNode(cfg.opening?.quoteBefore || ''));
+          if (cfg.opening?.quoteHighlight) {
+            const em = document.createElement('em');
+            em.textContent = cfg.opening.quoteHighlight;
+            openingQuote.appendChild(em);
+          }
+        }
+        TimeChronicle.start(cfg.couple?.startDate);
+
+        // BAB 02: Timeline
+        setChapterVisible('ch-timeline', cfg.timeline?.enabled !== false, cfg.timeline?.label || 'Jejak Waktu');
+        setText('timeline-label', cfg.timeline?.label || 'Jejak Waktu');
+        setText('timeline-heading', cfg.timeline?.heading || '');
+        setText('timeline-lead', cfg.timeline?.lead || '');
+
+        const timelineList = document.getElementById('timeline-list');
+        if (timelineList) {
+          timelineList.innerHTML = '';
+          const list = Array.isArray(cfg.timeline?.milestones) ? cfg.timeline.milestones : [];
+          list.forEach((m) => {
+            const item = document.createElement('article');
+            item.className = 'timeline-item';
+            item.setAttribute('data-reveal', '');
+
+            const dot = document.createElement('span');
+            dot.className = 'timeline-dot';
+            dot.setAttribute('aria-hidden', 'true');
+
+            const col = document.createElement('div');
+            const yr = document.createElement('p');
+            yr.className = 'timeline-year';
+            yr.textContent = m.year || '';
+
+            const ttl = document.createElement('h3');
+            ttl.className = 'timeline-title';
+            ttl.textContent = m.title || '';
+
+            const desc = document.createElement('p');
+            desc.className = 'timeline-desc';
+            desc.textContent = m.description || '';
+
+            col.append(yr, ttl, desc);
+            item.append(dot, col);
+
+            if (m.imageUrl) {
+              const thumb = document.createElement('div');
+              thumb.className = 'timeline-thumb';
+              const img = document.createElement('img');
+              img.src = m.imageUrl;
+              img.alt = m.title || 'Momen timeline';
+              img.loading = 'lazy';
+              img.decoding = 'async';
+              img.addEventListener('error', () => {
+                img.src = createEditorialFallbackSVG(m.title);
+              }, { once: true });
+              thumb.appendChild(img);
+              item.appendChild(thumb);
+            }
+
+            timelineList.appendChild(item);
+          });
+        }
+
+        // BAB 03: Asymmetric Gallery
+        setChapterVisible('ch-gallery', cfg.gallery?.enabled !== false, cfg.gallery?.label || 'Arsip Kenangan');
+        setText('gallery-label', cfg.gallery?.label || 'Arsip Kenangan');
+        setText('gallery-heading', cfg.gallery?.heading || '');
+        setText('gallery-lead', cfg.gallery?.lead || '');
+        StoryGallery.render(cfg.gallery?.items || []);
+
+        // BAB 04: Special Memory Spotlight
+        const mem = cfg.specialMemory || {};
+        setChapterVisible('ch-memory', mem.enabled !== false, mem.label || 'Kenangan Terindah');
+        setText('memory-label', mem.label || 'Kenangan Terindah');
+        setText('memory-heading', mem.heading || '');
+        setText('memory-stamp', mem.locationStamp || '');
+        setText('memory-date', mem.date || '');
+        setText('memory-title', mem.title || '');
+        setText('memory-quote', mem.rememberedQuote || '');
+
+        const memImg = document.getElementById('memory-image');
+        if (memImg) {
+          memImg.src = mem.imageUrl || createEditorialFallbackSVG(mem.title);
+          memImg.alt = mem.title || 'Kenangan spesial';
+          memImg.addEventListener('error', () => {
+            memImg.src = createEditorialFallbackSVG(mem.title);
+          }, { once: true });
+        }
+
+        const memStory = document.getElementById('memory-story');
+        if (memStory) {
+          memStory.innerHTML = '';
+          (Array.isArray(mem.paragraphs) ? mem.paragraphs : []).forEach((txt) => {
+            if (typeof txt === 'string' && txt.trim()) {
+              const p = document.createElement('p');
+              p.textContent = txt.trim();
+              memStory.appendChild(p);
+            }
+          });
+        }
+
+        // BAB 05: Interactive Sealed Love Letter
+        setChapterVisible('ch-letter', cfg.letter?.enabled !== false, cfg.letter?.label || 'Surat Untukmu');
+        setText('letter-label', cfg.letter?.label || 'Surat Untukmu');
+        setText('letter-heading', cfg.letter?.heading || '');
+        setText('sealed-title', cfg.letter?.sealedTitle || `Surat Cinta untuk ${p2}`);
+        setText('sealed-hint', cfg.letter?.sealedHint || 'Ketuk segel di atas untuk membuka surat.');
+        setText('letter-salutation', cfg.letter?.salutation || '');
+        setText('letter-closing-label', cfg.letter?.closingLabel || 'Selalu memilihmu,');
+        setText('letter-signature', cfg.couple?.senderName || p1);
+
+        const waxEl = document.getElementById('letter-wax-monogram');
+        if (waxEl) waxEl.textContent = `${i1}&${i2}`;
+
+        const letterParas = document.getElementById('letter-paragraphs');
+        if (letterParas) {
+          letterParas.innerHTML = '';
+          (Array.isArray(cfg.letter?.paragraphs) ? cfg.letter.paragraphs : []).forEach((txt) => {
+            if (typeof txt === 'string' && txt.trim()) {
+              const p = document.createElement('p');
+              p.textContent = txt.trim();
+              letterParas.appendChild(p);
+            }
+          });
+        }
+
+        // BAB 06: Surprise Ritual & 3D Foil Voucher
+        setChapterVisible('ch-surprise', cfg.surprise?.enabled !== false, cfg.surprise?.label || 'Janji & Kejutan');
+        setText('surprise-label', cfg.surprise?.label || 'Janji & Kejutan');
+        setText('surprise-heading', cfg.surprise?.heading || '');
+        setText('surprise-lead', cfg.surprise?.lead || '');
+
+        const v = cfg.surprise?.voucher || {};
+        setText('voucher-eyebrow', v.eyebrow || '✦ Exclusive Anniversary Pass');
+        setText('voucher-edition', v.editionNo || 'PRIVATE EDITION');
+        setText('voucher-title', v.title || '');
+        setText('voucher-desc', v.description || '');
+        setText('voucher-validity', v.validity || '');
+        setText('voucher-code-text', v.code || '');
+
+        // Auto-Renumbering Bab Aktif (01, 02, 03...)
+        const visibleChapters = document.querySelectorAll('.chapter-section:not([hidden])');
+        visibleChapters.forEach((sec, idx) => {
+          const numEl = sec.querySelector('[data-chapter-num]');
+          if (numEl) numEl.textContent = padTwo(idx + 1);
+        });
+
+        // Epilogue & Combined Couple Monogram
+        const epiMono = document.getElementById('epilogue-monogram');
+        if (epiMono) {
+          epiMono.innerHTML = '';
+          epiMono.appendChild(document.createTextNode(i1));
+          const em = document.createElement('em');
+          em.textContent = '&';
+          epiMono.appendChild(em);
+          epiMono.appendChild(document.createTextNode(i2));
+        }
+
+        setText('epilogue-headline', cfg.epilogue?.headline || `Selamat anniversary, ${p2}.`);
+        setText('epilogue-sub', cfg.epilogue?.subtext || '');
+        setText('epilogue-colophon', cfg.epilogue?.colophon || '');
+
+        const waBtn = document.getElementById('wa-reply-btn');
+        const waPhone = (cfg.epilogue?.whatsappNumber || '').replace(/[^0-9]/g, '');
+        if (waBtn && waPhone) {
+          const msg = encodeURIComponent(
+            cfg.epilogue?.whatsappPrefillText || 'Terima kasih untuk website anniversary-nya! 🤍'
+          );
+          waBtn.href = `https://wa.me/${waPhone}?text=${msg}`;
+          setText('wa-btn-label', cfg.epilogue?.whatsappButtonLabel || 'Balas Pesan ke WhatsApp');
+          waBtn.hidden = false;
+        }
+      }
+
+      /* =======================================================================
+         MODULE 12: CURTAIN FLOW & DEMO ARCHETYPE DOCK
+      ======================================================================= */
+      function initStoryFlow(cfg) {
+        const curtain = document.getElementById('cover-curtain');
+        const header = document.getElementById('editorial-header');
+        const mainEl = document.getElementById('story-main');
+        const enterBtn = document.getElementById('enter-story-btn');
+        const silentBtn = document.getElementById('enter-silent-btn');
+        const replayBtn = document.getElementById('replay-story-btn');
+
+        let entered = false;
+
+        function enterStory(withAudio) {
+          if (entered || !curtain || !mainEl) return;
+          entered = true;
+
+          if (withAudio && cfg.music?.enabled !== false) {
+            AudioEngine.play();
+          }
+
+          window.scrollTo(0, 0);
+          curtain.classList.add('is-lifted');
+          curtain.setAttribute('aria-hidden', 'true');
+          document.body.classList.remove('is-locked');
+          mainEl.setAttribute('aria-hidden', 'false');
+
+          setTimeout(() => {
+            if (header) header.classList.add('is-visible');
+            ScrollChoreography.updateOnScroll();
+          }, 420);
+        }
+
+        function replayStory() {
+          if (!curtain || !mainEl) return;
+          entered = false;
+          AudioEngine.pause();
+          LoveLetterModule.reset();
+          RitualModule.reset();
+
+          if (header) header.classList.remove('is-visible');
+          curtain.classList.remove('is-lifted');
+          curtain.setAttribute('aria-hidden', 'false');
+          mainEl.setAttribute('aria-hidden', 'true');
+          document.body.classList.add('is-locked');
+          window.scrollTo(0, 0);
+        }
+
+        if (enterBtn) enterBtn.addEventListener('click', () => enterStory(true));
+        if (silentBtn) silentBtn.addEventListener('click', () => enterStory(false));
+        if (replayBtn) replayBtn.addEventListener('click', replayStory);
+
+        return { replayStory };
+      }
+
+      function initDemoDock(cfg, flowApi) {
+        const dock = document.getElementById('demo-dock');
+        if (!dock || !cfg.demoMode) return;
+        dock.hidden = false;
+
+        const buttons = dock.querySelectorAll('[data-demo-archetype]');
+        const lockTestBtn = document.getElementById('demo-lock-btn');
+
+        const sync = (active) => {
+          buttons.forEach((btn) => {
+            btn.classList.toggle('is-active', btn.getAttribute('data-demo-archetype') === active);
+          });
+        };
+
+        sync(cfg.archetype || 'heirloom-ivory');
+
+        buttons.forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const next = btn.getAttribute('data-demo-archetype');
+            applyArchetype(next, '');
+            sync(next);
+            showToast(`Gaya editorial: ${btn.textContent.trim()}`);
+          });
+        });
+
+        if (lockTestBtn) {
+          lockTestBtn.addEventListener('click', () => {
+            if (flowApi && flowApi.replayStory) flowApi.replayStory();
+            PasscodeGate.lockNow();
+            showToast(`Kunci aktif — masukkan kode ${cfg.passcode?.plainCode || ''}`);
+          });
+        }
+      }
+
+      /* =======================================================================
+         BOOTSTRAP
+      ======================================================================= */
+      function init() {
+        try {
+          const cfg = window.ANNIVERSARY_CONFIG || {};
+          applyArchetype(cfg.archetype, cfg.customAccent);
+          populateContent(cfg);
+          PasscodeGate.init(cfg);
+          AudioEngine.init(cfg.music);
+          StoryGallery.bindEvents();
+          LoveLetterModule.init();
+          RitualModule.init(cfg.surprise?.voucher?.code || '');
+          ScrollChoreography.init();
+          const flowApi = initStoryFlow(cfg);
+          CrossDeviceFX.init();
+          initDemoDock(cfg, flowApi);
+        } catch (err) {
+          console.error('Gagal menginisialisasi Anniversary Exclusive:', err);
+        }
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', init);
+      } else {
+        init();
+      }
+    })();
+  </script>
+</body>
+</html>

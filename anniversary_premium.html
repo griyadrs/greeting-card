@@ -1,0 +1,3130 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="burgundy-velvet" data-pattern="linen-dots">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#FDF6F6" id="meta-theme-color" />
+
+  <!-- =========================================================================
+       OPEN GRAPH & SEO META TAGS (Preview Romantis Saat Dikirim di WhatsApp)
+       Tips Admin: Perbarui nama pasangan pada meta tag di bawah saat deploy.
+  ========================================================================= -->
+  <title>Happy Anniversary — Raka &amp; Nabila</title>
+  <meta name="description" content="Sebuah amplop kado digital, album kenangan, dan surat cinta untuk merayakan hari anniversary kita." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Untuk Nabila — Ada Amplop Kenangan Anniversary Kita 💌" />
+  <meta property="og:description" content="Ketuk tautan ini untuk membuka amplop surat cinta, musik romantis, perjalanan waktu, dan kejutan spesial." />
+  <meta name="robots" content="noindex, nofollow" />
+
+  <!-- Google Fonts: Fraunces (Soft Romantic Serif), Plus Jakarta Sans (Clean UI), Caveat (Handwriting) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    /* =========================================================================
+       1. DESIGN TOKENS & 5 CURATED ROMANTIC PALETTES (The Interactive Love Scrapbook)
+       Seluruh warna tema dikontrol lewat atribut data-theme pada elemen <html>.
+    ========================================================================= */
+    :root {
+      --font-display: 'Fraunces', Georgia, serif;
+      --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --font-hand: 'Caveat', cursive;
+
+      /* 8px Base Spacing Scale */
+      --space-1: 0.25rem;
+      --space-2: 0.5rem;
+      --space-3: 1rem;
+      --space-4: 1.5rem;
+      --space-5: 2rem;
+      --space-6: 3rem;
+      --space-7: 4.25rem;
+
+      /* Radius & Motion */
+      --radius-sm: 12px;
+      --radius-md: 20px;
+      --radius-lg: 26px;
+      --radius-pill: 999px;
+      --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+
+      /* PRESET 1 (DEFAULT): Burgundy Velvet */
+      --bg-page: #FDF6F6;
+      --bg-surface: #FFFFFF;
+      --bg-highlight: #F6DFE3;
+      --bg-tape: rgba(128, 37, 55, 0.18);
+      --pattern-color: rgba(128, 37, 55, 0.11);
+      --border-soft: rgba(46, 27, 31, 0.1);
+      --text-primary: #2E1B1F;
+      --text-secondary: #51383D;
+      --text-muted: #7C6166;
+      --accent: #802537;
+      --accent-hover: #691D2C;
+      --accent-contrast: #FFFFFF;
+      --envelope-body: #F8E8EB;
+      --envelope-flap: #F1D3D9;
+      --envelope-inner: #DFB5BE;
+      --shadow-soft: 0 12px 32px -10px rgba(46, 27, 31, 0.12);
+      --shadow-card: 0 2px 6px rgba(46, 27, 31, 0.04), 0 16px 36px -14px rgba(46, 27, 31, 0.13);
+      --shadow-polaroid: 0 10px 24px -10px rgba(46, 27, 31, 0.18), 0 2px 6px rgba(46, 27, 31, 0.06);
+      --polaroid-paper: #FFFFFF;
+      --polaroid-text: #342327;
+    }
+
+    /* PRESET 2: Dusty Rose Cream */
+    :root[data-theme="dusty-rose"] {
+      --bg-page: #FCF5F3;
+      --bg-surface: #FFFFFF;
+      --bg-highlight: #F8E3E2;
+      --bg-tape: rgba(194, 107, 109, 0.22);
+      --pattern-color: rgba(194, 107, 109, 0.13);
+      --border-soft: rgba(51, 35, 34, 0.1);
+      --text-primary: #332322;
+      --text-secondary: #57413F;
+      --text-muted: #826967;
+      --accent: #C26B6D;
+      --accent-hover: #AA5759;
+      --accent-contrast: #FFFFFF;
+      --envelope-body: #FAECEB;
+      --envelope-flap: #F3D9D8;
+      --envelope-inner: #E2BEBC;
+      --shadow-soft: 0 12px 32px -10px rgba(51, 35, 34, 0.11);
+      --shadow-card: 0 2px 6px rgba(51, 35, 34, 0.04), 0 16px 36px -14px rgba(51, 35, 34, 0.12);
+      --shadow-polaroid: 0 10px 24px -10px rgba(51, 35, 34, 0.17), 0 2px 6px rgba(51, 35, 34, 0.06);
+    }
+
+    /* PRESET 3: Twilight Lavender */
+    :root[data-theme="twilight-lavender"] {
+      --bg-page: #F7F4FB;
+      --bg-surface: #FFFFFF;
+      --bg-highlight: #EAE1F7;
+      --bg-tape: rgba(116, 86, 158, 0.2);
+      --pattern-color: rgba(116, 86, 158, 0.12);
+      --border-soft: rgba(41, 33, 54, 0.1);
+      --text-primary: #292136;
+      --text-secondary: #483D5B;
+      --text-muted: #706584;
+      --accent: #74569E;
+      --accent-hover: #5E4384;
+      --accent-contrast: #FFFFFF;
+      --envelope-body: #EFE8F8;
+      --envelope-flap: #E1D5F3;
+      --envelope-inner: #C8B7E4;
+      --shadow-soft: 0 12px 32px -10px rgba(41, 33, 54, 0.12);
+      --shadow-card: 0 2px 6px rgba(41, 33, 54, 0.04), 0 16px 36px -14px rgba(41, 33, 54, 0.12);
+      --shadow-polaroid: 0 10px 24px -10px rgba(41, 33, 54, 0.17), 0 2px 6px rgba(41, 33, 54, 0.06);
+    }
+
+    /* PRESET 4: Warm Terracotta */
+    :root[data-theme="warm-terracotta"] {
+      --bg-page: #FBF6F0;
+      --bg-surface: #FFFFFF;
+      --bg-highlight: #F5E2D6;
+      --bg-tape: rgba(181, 98, 67, 0.2);
+      --pattern-color: rgba(181, 98, 67, 0.13);
+      --border-soft: rgba(47, 36, 29, 0.1);
+      --text-primary: #2F241D;
+      --text-secondary: #534237;
+      --text-muted: #7E6A5E;
+      --accent: #B56243;
+      --accent-hover: #994F34;
+      --accent-contrast: #FFFFFF;
+      --envelope-body: #F8EAE0;
+      --envelope-flap: #EED7C8;
+      --envelope-inner: #DCBCA7;
+      --shadow-soft: 0 12px 32px -10px rgba(47, 36, 29, 0.11);
+      --shadow-card: 0 2px 6px rgba(47, 36, 29, 0.04), 0 16px 36px -14px rgba(47, 36, 29, 0.12);
+      --shadow-polaroid: 0 10px 24px -10px rgba(47, 36, 29, 0.17), 0 2px 6px rgba(47, 36, 29, 0.06);
+    }
+
+    /* PRESET 5: Midnight Wine (Dark Romantic) */
+    :root[data-theme="midnight-wine"] {
+      --bg-page: #161116;
+      --bg-surface: #221A22;
+      --bg-highlight: #332531;
+      --bg-tape: rgba(224, 145, 163, 0.25);
+      --pattern-color: rgba(224, 145, 163, 0.12);
+      --border-soft: rgba(246, 239, 242, 0.11);
+      --text-primary: #F6EFF2;
+      --text-secondary: #D7C8CE;
+      --text-muted: #A4929A;
+      --accent: #E091A3;
+      --accent-hover: #CC7B8E;
+      --accent-contrast: #1B1217;
+      --envelope-body: #2A1F29;
+      --envelope-flap: #362735;
+      --envelope-inner: #1B131B;
+      --shadow-soft: 0 14px 36px -10px rgba(0, 0, 0, 0.5);
+      --shadow-card: 0 4px 14px rgba(0, 0, 0, 0.3), 0 18px 42px -14px rgba(0, 0, 0, 0.56);
+      --shadow-polaroid: 0 14px 28px -10px rgba(0, 0, 0, 0.56);
+      --polaroid-paper: #FAF7F5;
+      --polaroid-text: #2C1E22;
+    }
+
+    /* =========================================================================
+       2. 3 SUBTLE BACKGROUND PATTERNS (Ramah Keterbacaan)
+    ========================================================================= */
+    :root[data-pattern="linen-dots"] body {
+      background-image: radial-gradient(var(--pattern-color) 1.4px, transparent 1.4px);
+      background-size: 26px 26px;
+    }
+
+    :root[data-pattern="love-grid"] body {
+      background-image:
+        linear-gradient(to right, var(--pattern-color) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--pattern-color) 1px, transparent 1px);
+      background-size: 30px 30px;
+    }
+
+    :root[data-pattern="clean-solid"] body {
+      background-image: none;
+    }
+
+    /* =========================================================================
+       3. BASE RESET & MOBILE-FIRST FOUNDATION
+    ========================================================================= */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      font-size: 16px;
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      font-family: var(--font-body);
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      line-height: 1.72;
+      min-height: 100vh;
+      min-height: 100dvh;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      transition: background-color 350ms ease, color 350ms ease;
+    }
+
+    body.is-locked {
+      overflow: hidden;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    button {
+      font-family: inherit;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    /* Canvas Kelopak & Hati Lembut (Auto-Stop, Zero Idle CPU) */
+    #petal-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 90;
+    }
+
+    /* =========================================================================
+       4. DEMO PREVIEW BAR (Otomatis hilang saat config.demoMode = false)
+    ========================================================================= */
+    .demo-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 80;
+      background: rgba(255, 255, 255, 0.86);
+      color: #242022;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+      padding: 0.48rem 0.75rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 0.38rem 0.75rem;
+      font-size: 0.72rem;
+    }
+
+    :root[data-theme="midnight-wine"] .demo-bar {
+      background: rgba(26, 19, 26, 0.88);
+      color: #F6EFF2;
+      border-bottom-color: rgba(255, 255, 255, 0.1);
+    }
+
+    .demo-bar[hidden] {
+      display: none;
+    }
+
+    .demo-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 0.32rem;
+    }
+
+    .demo-label {
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      font-size: 0.64rem;
+      opacity: 0.72;
+    }
+
+    .demo-chip {
+      border: 1px solid var(--border-soft);
+      background: var(--bg-surface);
+      color: var(--text-primary);
+      font-size: 0.69rem;
+      font-weight: 600;
+      padding: 0.25rem 0.58rem;
+      border-radius: var(--radius-pill);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      transition: transform 160ms ease, background-color 180ms ease, color 180ms ease;
+    }
+
+    .demo-chip:active {
+      transform: scale(0.95);
+    }
+
+    .demo-chip.is-active {
+      background: var(--accent);
+      color: var(--accent-contrast);
+      border-color: var(--accent);
+    }
+
+    .swatch {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      border: 1px solid rgba(0, 0, 0, 0.2);
+    }
+
+    /* =========================================================================
+       5. SECTION 0: INTERACTIVE 3D ENVELOPE GATE (AUDIO & PETAL TRIGGER)
+    ========================================================================= */
+    .envelope-gate {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      background-color: var(--bg-page);
+      background-image: inherit;
+      background-size: inherit;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding:
+        max(4.75rem, env(safe-area-inset-top))
+        var(--space-4)
+        max(var(--space-5), env(safe-area-inset-bottom));
+      text-align: center;
+      transition: opacity 620ms var(--ease-spring), transform 620ms var(--ease-spring), visibility 620ms ease;
+    }
+
+    .envelope-gate.is-dismissed {
+      opacity: 0;
+      transform: scale(1.04);
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .gate-kicker {
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: var(--space-2);
+    }
+
+    .gate-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.6rem, 6vw, 2.25rem);
+      font-weight: 500;
+      line-height: 1.24;
+      color: var(--text-primary);
+      margin-bottom: var(--space-5);
+      max-width: 24ch;
+    }
+
+    /* Amplop Cinta 3D Taktil */
+    .envelope-scene {
+      perspective: 1000px;
+      width: min(312px, 86vw);
+      margin-bottom: var(--space-5);
+      cursor: pointer;
+      outline: none;
+    }
+
+    .envelope-scene:focus-visible .envelope-box {
+      outline: 3px solid var(--accent);
+      outline-offset: 6px;
+    }
+
+    .envelope-box {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 1.48 / 1;
+      border-radius: 16px;
+      background-color: var(--envelope-inner);
+      box-shadow: var(--shadow-soft);
+      transition: transform 320ms var(--ease-spring);
+      transform-style: preserve-3d;
+    }
+
+    .envelope-scene:hover .envelope-box {
+      transform: translateY(-4px);
+    }
+
+    .envelope-scene:active .envelope-box {
+      transform: scale(0.98);
+    }
+
+    /* Kartu Surat yang Menyembul Saat Amplop Dibuka */
+    .envelope-letter-peek {
+      position: absolute;
+      left: 8%;
+      right: 8%;
+      bottom: 10%;
+      height: 82%;
+      background: var(--bg-surface);
+      border-radius: 12px;
+      border: 1px solid var(--border-soft);
+      padding: 0.9rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.25rem;
+      z-index: 2;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+      transform: translateY(0);
+      transition: transform 620ms var(--ease-spring) 220ms;
+    }
+
+    .peek-label {
+      font-family: var(--font-hand);
+      font-size: 1.38rem;
+      color: var(--accent);
+      line-height: 1.1;
+    }
+
+    .peek-couple {
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      color: var(--text-primary);
+    }
+
+    /* Kantong Depan Amplop */
+    .envelope-pocket {
+      position: absolute;
+      inset: 0;
+      z-index: 3;
+      border-radius: 16px;
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    .envelope-pocket::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(32deg, var(--envelope-body) 50%, transparent 50.5%),
+        linear-gradient(-32deg, var(--envelope-body) 50%, transparent 50.5%);
+      filter: drop-shadow(0 -2px 4px rgba(0, 0, 0, 0.05));
+    }
+
+    .envelope-front-tag {
+      position: absolute;
+      left: 50%;
+      bottom: 14%;
+      transform: translateX(-50%);
+      z-index: 4;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-soft);
+      padding: 0.28rem 0.9rem;
+      border-radius: var(--radius-pill);
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      white-space: nowrap;
+      max-width: 84%;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+      pointer-events: none;
+    }
+
+    /* Tutup Atas Amplop (3D RotateX) */
+    .envelope-flap {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 58%;
+      z-index: 5;
+      transform-origin: top center;
+      transition: transform 560ms var(--ease-spring), z-index 0ms linear 240ms;
+      pointer-events: none;
+    }
+
+    .envelope-flap::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-color: var(--envelope-flap);
+      clip-path: polygon(0 0, 100% 0, 50% 100%);
+      border-top-left-radius: 16px;
+      border-top-right-radius: 16px;
+      filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.08));
+    }
+
+    /* Segel Lilin Hati */
+    .wax-seal {
+      position: absolute;
+      left: 50%;
+      top: 52%;
+      transform: translate(-50%, -50%);
+      z-index: 6;
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      background: var(--accent);
+      color: var(--accent-contrast);
+      display: grid;
+      place-items: center;
+      box-shadow:
+        0 6px 16px -4px rgba(0, 0, 0, 0.28),
+        inset 0 2px 4px rgba(255, 255, 255, 0.3),
+        inset 0 -3px 6px rgba(0, 0, 0, 0.18);
+      transition: transform 300ms var(--ease-spring), opacity 260ms ease;
+      animation: sealBeat 2.4s ease-in-out infinite;
+    }
+
+    .wax-seal svg {
+      width: 22px;
+      height: 22px;
+    }
+
+    /* State Saat Amplop Dibuka */
+    .envelope-scene.is-opening .wax-seal {
+      opacity: 0;
+      transform: translate(-50%, -50%) scale(1.35);
+      animation: none;
+    }
+
+    .envelope-scene.is-opening .envelope-flap {
+      transform: rotateX(180deg);
+      z-index: 1;
+    }
+
+    .envelope-scene.is-opening .envelope-letter-peek {
+      transform: translateY(-48%);
+    }
+
+    /* Tombol Aksi Gerbang Pembuka */
+    .gate-actions {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.7rem;
+    }
+
+    .btn-primary {
+      appearance: none;
+      border: none;
+      background-color: var(--accent);
+      color: var(--accent-contrast);
+      font-size: 0.94rem;
+      font-weight: 600;
+      padding: 0.92rem 1.85rem;
+      border-radius: var(--radius-pill);
+      min-height: 48px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.55rem;
+      box-shadow: 0 10px 24px -8px rgba(0, 0, 0, 0.25);
+      transition: transform 200ms var(--ease-spring), background-color 200ms ease, box-shadow 200ms ease;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      transform: translateY(-2px);
+    }
+
+    .btn-primary:active {
+      transform: scale(0.96);
+    }
+
+    .btn-primary:focus-visible,
+    .btn-secondary:focus-visible,
+    .btn-link-subtle:focus-visible,
+    .audio-pill:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 4px;
+    }
+
+    .btn-link-subtle {
+      appearance: none;
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      font-size: 0.82rem;
+      font-weight: 500;
+      padding: 0.4rem 0.8rem;
+      min-height: 36px;
+      cursor: pointer;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+      transition: color 180ms ease;
+    }
+
+    .btn-link-subtle:hover {
+      color: var(--text-primary);
+    }
+
+    .btn-link-subtle[hidden] {
+      display: none;
+    }
+
+    /* =========================================================================
+       6. FLOATING AUDIO CONTROL PILL (POJOK KANAN BAWAH)
+    ========================================================================= */
+    .audio-pill {
+      position: fixed;
+      right: max(1rem, env(safe-area-inset-right));
+      bottom: max(1rem, env(safe-area-inset-bottom));
+      z-index: 55;
+      background: var(--bg-surface);
+      color: var(--text-primary);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-pill);
+      padding: 0.52rem 0.95rem 0.52rem 0.76rem;
+      min-height: 44px;
+      max-width: 210px;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.52rem;
+      box-shadow: var(--shadow-soft);
+      cursor: pointer;
+      font-size: 0.78rem;
+      font-weight: 600;
+      transition: transform 220ms var(--ease-spring), border-color 200ms ease, background-color 250ms ease;
+    }
+
+    .audio-pill[hidden] {
+      display: none;
+    }
+
+    .audio-pill:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    .audio-pill:active {
+      transform: scale(0.95);
+    }
+
+    .audio-bars {
+      display: inline-flex;
+      align-items: flex-end;
+      gap: 2.5px;
+      height: 13px;
+      width: 13px;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .audio-bars span {
+      display: block;
+      width: 2.5px;
+      height: 4px;
+      border-radius: 2px;
+      background-color: var(--accent);
+    }
+
+    .audio-pill.is-playing .audio-bars span:nth-child(1) {
+      animation: eqBar 0.85s ease-in-out infinite;
+    }
+    .audio-pill.is-playing .audio-bars span:nth-child(2) {
+      animation: eqBar 0.65s ease-in-out 0.2s infinite;
+    }
+    .audio-pill.is-playing .audio-bars span:nth-child(3) {
+      animation: eqBar 0.95s ease-in-out 0.1s infinite;
+    }
+
+    .audio-pill-label {
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    /* =========================================================================
+       7. MAIN SCRAPBOOK FLOW & SHARED SECTION STYLING
+    ========================================================================= */
+    .scrapbook-main {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      opacity: 0;
+      transition: opacity 600ms ease;
+    }
+
+    .scrapbook-main.is-visible {
+      opacity: 1;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 0 var(--space-4);
+    }
+
+    .container-narrow {
+      max-width: 600px;
+    }
+
+    .section {
+      padding: var(--space-6) 0;
+      position: relative;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: var(--space-5);
+    }
+
+    .section-eyebrow {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.42rem;
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.65rem, 5.2vw, 2.35rem);
+      font-weight: 500;
+      line-height: 1.2;
+      color: var(--text-primary);
+    }
+
+    .section-subtitle {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      margin-top: 0.5rem;
+      max-width: 46ch;
+      margin-inline: auto;
+    }
+
+    /* Scroll Reveal 1x */
+    [data-reveal] {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 660ms var(--ease-spring), transform 660ms var(--ease-spring);
+    }
+
+    [data-reveal].is-revealed {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Ornamen Hati Melayang Sangat Halus (Hanya di Hero, < 4 elemen, tidak mengganggu teks) */
+    .floating-motif {
+      position: absolute;
+      pointer-events: none;
+      color: var(--accent);
+      opacity: 0.2;
+      animation: floatGentle 6.4s ease-in-out infinite;
+    }
+
+    /* =========================================================================
+       8. SECTION 1: ROMANTIC HERO & LIVE RELATIONSHIP DURATION LEDGER
+    ========================================================================= */
+    .hero-section {
+      min-height: 94dvh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding-top: calc(var(--space-6) + 2.2rem);
+      padding-bottom: var(--space-5);
+    }
+
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      background: var(--bg-highlight);
+      color: var(--text-primary);
+      padding: 0.42rem 1.05rem;
+      border-radius: var(--radius-pill);
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      margin-bottom: var(--space-3);
+    }
+
+    .hero-couple {
+      font-family: var(--font-display);
+      font-size: clamp(2.35rem, 9vw, 3.65rem);
+      font-weight: 500;
+      line-height: 1.12;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+      margin-bottom: var(--space-2);
+    }
+
+    .hero-couple .amp {
+      font-style: italic;
+      font-weight: 400;
+      color: var(--accent);
+      margin: 0 0.14em;
+    }
+
+    .hero-date {
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      margin-bottom: var(--space-4);
+    }
+
+    /* Foto Pasangan Bingkai Arch dengan Washi Tape */
+    .hero-photo-wrap {
+      position: relative;
+      width: min(244px, 66vw);
+      margin: 0 auto var(--space-4);
+    }
+
+    .washi-tape {
+      position: absolute;
+      top: -10px;
+      left: 50%;
+      transform: translateX(-50%) rotate(-3deg);
+      width: 78px;
+      height: 22px;
+      background: var(--bg-tape);
+      backdrop-filter: blur(2px);
+      z-index: 3;
+      border-radius: 3px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+    }
+
+    .hero-photo-frame {
+      background: var(--bg-surface);
+      padding: 10px;
+      border-radius: 136px 136px 22px 22px;
+      border: 1px solid var(--border-soft);
+      box-shadow: var(--shadow-card);
+      overflow: hidden;
+    }
+
+    .hero-photo-frame img {
+      width: 100%;
+      aspect-ratio: 4 / 4.8;
+      object-fit: cover;
+      object-position: center 20%;
+      border-radius: 128px 128px 14px 14px;
+      background-color: var(--bg-highlight);
+    }
+
+    /* Live Duration Ledger (4 Kolom: Tahun | Bulan | Hari | Jam) */
+    .duration-ledger {
+      position: relative;
+      width: 100%;
+      max-width: 410px;
+      margin: 0 auto var(--space-4);
+      background: var(--bg-surface);
+      border: 1px solid var(--border-soft);
+      border-radius: 18px;
+      padding: 0.95rem 0.35rem;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      align-items: center;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .duration-cell {
+      position: relative;
+      padding: 0.1rem 0.25rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .duration-cell + .duration-cell::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 1px;
+      height: 28px;
+      background: var(--border-soft);
+    }
+
+    .duration-num {
+      font-family: var(--font-display);
+      font-size: clamp(1.45rem, 5.2vw, 1.9rem);
+      font-weight: 600;
+      line-height: 1;
+      color: var(--text-primary);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .duration-unit {
+      margin-top: 0.32rem;
+      font-size: 0.62rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    .hero-tagline {
+      font-family: var(--font-hand);
+      font-size: clamp(1.5rem, 5vw, 1.95rem);
+      color: var(--accent);
+      line-height: 1.25;
+      max-width: 28ch;
+      margin: 0 auto var(--space-4);
+    }
+
+    .scroll-cue {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.35rem;
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      text-decoration: none;
+      opacity: 0.85;
+      transition: opacity 200ms ease, color 200ms ease;
+    }
+
+    .scroll-cue:hover {
+      opacity: 1;
+      color: var(--accent);
+    }
+
+    .scroll-cue svg {
+      width: 18px;
+      height: 18px;
+      animation: bounceDown 1.8s ease-in-out infinite;
+    }
+
+    /* =========================================================================
+       9. SECTION 2: COMPACT RELATIONSHIP TIMELINE (3–4 MILESTONE RINGKAS)
+    ========================================================================= */
+    .compact-timeline {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 1.15rem;
+      padding-left: 1.85rem;
+    }
+
+    /* Garis vertikal lembut penghubung milestone */
+    .compact-timeline::before {
+      content: "";
+      position: absolute;
+      left: 7px;
+      top: 0.85rem;
+      bottom: 0.85rem;
+      width: 1.5px;
+      background: linear-gradient(
+        to bottom,
+        var(--accent) 0%,
+        var(--border-soft) 100%
+      );
+      opacity: 0.55;
+    }
+
+    .milestone-card {
+      position: relative;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 1.15rem 1.25rem;
+      box-shadow: var(--shadow-soft);
+      transition: transform 260ms var(--ease-spring), border-color 240ms ease;
+    }
+
+    .milestone-card:hover {
+      transform: translateX(4px);
+      border-color: var(--accent);
+    }
+
+    /* Penanda Hati / Titik di Garis Timeline */
+    .milestone-marker {
+      position: absolute;
+      left: calc(-1.85rem - 1px);
+      top: 1.2rem;
+      width: 17px;
+      height: 17px;
+      border-radius: 50%;
+      background: var(--accent);
+      color: var(--accent-contrast);
+      display: grid;
+      place-items: center;
+      box-shadow: 0 0 0 4px var(--bg-page);
+    }
+
+    .milestone-marker svg {
+      width: 9px;
+      height: 9px;
+    }
+
+    .milestone-date {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--bg-highlight);
+      padding: 0.2rem 0.65rem;
+      border-radius: var(--radius-pill);
+      margin-bottom: 0.5rem;
+    }
+
+    .milestone-title {
+      font-family: var(--font-display);
+      font-size: 1.22rem;
+      font-weight: 500;
+      line-height: 1.25;
+      color: var(--text-primary);
+      margin-bottom: 0.35rem;
+    }
+
+    .milestone-desc {
+      font-size: 0.94rem;
+      line-height: 1.65;
+      color: var(--text-secondary);
+    }
+
+    /* =========================================================================
+       10. SECTION 3: POLAROID MEMORY GALLERY (SWIPE MOBILE / GRID DESKTOP)
+    ========================================================================= */
+    .gallery-track {
+      display: flex;
+      gap: 1.2rem;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scroll-padding-inline: var(--space-4);
+      padding: 1.2rem var(--space-4) 1.9rem;
+      margin: 0 calc(var(--space-4) * -1);
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+    }
+
+    .gallery-track::-webkit-scrollbar {
+      display: none;
+    }
+
+    .polaroid-card {
+      flex: 0 0 76%;
+      max-width: 276px;
+      scroll-snap-align: center;
+      background: var(--polaroid-paper);
+      color: var(--polaroid-text);
+      padding: 11px 11px 17px;
+      border-radius: 8px;
+      box-shadow: var(--shadow-polaroid);
+      position: relative;
+      cursor: pointer;
+      border: 1px solid rgba(0, 0, 0, 0.05);
+      transition: transform 320ms var(--ease-spring), box-shadow 320ms ease;
+      text-align: left;
+    }
+
+    .polaroid-card:nth-child(odd) {
+      transform: rotate(-1.5deg);
+    }
+
+    .polaroid-card:nth-child(even) {
+      transform: rotate(1.4deg);
+    }
+
+    .polaroid-card:hover,
+    .polaroid-card:focus-visible {
+      transform: rotate(0deg) translateY(-6px) scale(1.02);
+      z-index: 3;
+      outline: 2px solid var(--accent);
+      outline-offset: 4px;
+    }
+
+    .polaroid-tape {
+      position: absolute;
+      top: -9px;
+      left: 50%;
+      transform: translateX(-50%) rotate(2deg);
+      width: 60px;
+      height: 17px;
+      background: var(--bg-tape);
+      border-radius: 2px;
+      pointer-events: none;
+    }
+
+    .polaroid-card:nth-child(even) .polaroid-tape {
+      transform: translateX(-50%) rotate(-3deg);
+    }
+
+    .polaroid-img-wrap {
+      width: 100%;
+      aspect-ratio: 4 / 4.2;
+      overflow: hidden;
+      border-radius: 4px;
+      background-color: var(--bg-highlight);
+      margin-bottom: 0.72rem;
+    }
+
+    .polaroid-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 22%;
+      transition: transform 420ms var(--ease-spring);
+    }
+
+    .polaroid-card:hover .polaroid-img-wrap img {
+      transform: scale(1.04);
+    }
+
+    .polaroid-caption {
+      font-family: var(--font-hand);
+      font-size: 1.32rem;
+      font-weight: 600;
+      line-height: 1.2;
+      color: var(--polaroid-text);
+    }
+
+    .polaroid-date {
+      font-size: 0.71rem;
+      font-weight: 600;
+      color: #7D6D70;
+      margin-top: 0.22rem;
+      letter-spacing: 0.04em;
+    }
+
+    .gallery-hint {
+      text-align: center;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      margin-top: -0.65rem;
+    }
+
+    @media (min-width: 720px) {
+      .gallery-track {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1.75rem;
+        overflow-x: visible;
+        padding: 1rem 0;
+        margin: 0;
+      }
+
+      .polaroid-card {
+        flex: unset;
+        max-width: none;
+      }
+
+      .gallery-hint {
+        margin-top: 0.75rem;
+      }
+    }
+
+    /* =========================================================================
+       11. SECTION 4: MULTI-PART ROMANTIC MESSAGE (QUOTE + LETTER + MINI NOTES)
+    ========================================================================= */
+    .letter-card {
+      position: relative;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: var(--space-5) var(--space-4);
+      box-shadow: var(--shadow-card);
+    }
+
+    .letter-card .washi-tape-top {
+      position: absolute;
+      top: -11px;
+      left: 50%;
+      transform: translateX(-50%) rotate(-1.5deg);
+      width: 96px;
+      height: 24px;
+      background: var(--bg-tape);
+      border-radius: 3px;
+    }
+
+    .letter-quote {
+      background: var(--bg-highlight);
+      border-left: 4px solid var(--accent);
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      padding: 1rem 1.15rem;
+      margin-bottom: var(--space-4);
+      font-family: var(--font-display);
+      font-style: italic;
+      font-size: 1.08rem;
+      line-height: 1.56;
+      color: var(--text-primary);
+    }
+
+    .letter-salutation {
+      font-family: var(--font-display);
+      font-size: 1.24rem;
+      font-weight: 500;
+      color: var(--text-primary);
+      margin-bottom: var(--space-3);
+    }
+
+    .letter-body p {
+      font-size: 1rem; /* Minimum 16px standar keterbacaan */
+      line-height: 1.82;
+      color: var(--text-secondary);
+    }
+
+    .letter-body p + p {
+      margin-top: var(--space-3);
+    }
+
+    /* Mini Love Notes: 3 Hal Kecil yang Aku Suka Darimu */
+    .love-reasons {
+      margin-top: var(--space-5);
+      padding-top: var(--space-4);
+      border-top: 1px dashed var(--border-soft);
+    }
+
+    .love-reasons-title {
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: var(--space-3);
+    }
+
+    .love-reasons-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.75rem;
+    }
+
+    .reason-chip {
+      background: var(--bg-page);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-sm);
+      padding: 0.85rem 1rem;
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+    }
+
+    .reason-num {
+      font-family: var(--font-display);
+      font-style: italic;
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--accent);
+      line-height: 1.2;
+      flex-shrink: 0;
+    }
+
+    .reason-text {
+      font-size: 0.92rem;
+      line-height: 1.55;
+      color: var(--text-secondary);
+    }
+
+    .letter-signoff {
+      margin-top: var(--space-5);
+      padding-top: var(--space-4);
+      border-top: 1px solid var(--border-soft);
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      text-align: right;
+    }
+
+    .letter-signoff-label {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    .letter-signoff-name {
+      font-family: var(--font-hand);
+      font-size: 2.05rem;
+      font-weight: 700;
+      color: var(--accent);
+      line-height: 1.15;
+    }
+
+    @media (min-width: 600px) {
+      .letter-card {
+        padding: var(--space-6) var(--space-5);
+      }
+    }
+
+    /* =========================================================================
+       12. SECTION 5: SURPRISE — INTERACTIVE LOVE SEAL REVEAL
+    ========================================================================= */
+    .surprise-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: var(--space-5) var(--space-4);
+      box-shadow: var(--shadow-card);
+      text-align: center;
+    }
+
+    .seal-interactive-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin: var(--space-2) 0 var(--space-4);
+    }
+
+    .heart-seal-btn {
+      position: relative;
+      width: 122px;
+      height: 122px;
+      border-radius: 50%;
+      border: 2px dashed var(--accent);
+      background: var(--bg-highlight);
+      color: var(--accent);
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      box-shadow: 0 12px 28px -12px rgba(0, 0, 0, 0.22);
+      transition: transform 240ms var(--ease-spring), background-color 240ms ease, color 240ms ease;
+    }
+
+    .heart-seal-btn:hover {
+      transform: scale(1.05);
+    }
+
+    .heart-seal-btn:active {
+      transform: scale(0.92);
+    }
+
+    .heart-seal-btn.is-pulsing {
+      animation: heartPop 360ms var(--ease-spring);
+    }
+
+    .heart-seal-btn.is-unlocked {
+      background: var(--accent);
+      color: var(--accent-contrast);
+      border-style: solid;
+    }
+
+    .heart-seal-btn svg {
+      width: 48px;
+      height: 48px;
+      transition: transform 260ms var(--ease-spring);
+    }
+
+    /* Progress Bar 3 Ketukan Cinta */
+    .love-meter {
+      width: min(210px, 70%);
+      height: 6px;
+      background: var(--bg-highlight);
+      border-radius: var(--radius-pill);
+      overflow: hidden;
+      margin: var(--space-4) auto 0.65rem;
+    }
+
+    .love-meter-fill {
+      width: 100%;
+      height: 100%;
+      background: var(--accent);
+      transform-origin: left center;
+      transform: scaleX(0);
+      transition: transform 340ms var(--ease-spring);
+    }
+
+    .surprise-status {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: var(--space-3);
+      min-height: 1.5em;
+    }
+
+    .surprise-controls {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.65rem;
+    }
+
+    /* Kartu Kejutan Rahasia (Terbuka Setelah 3 Ketukan / Tombol Langsung) */
+    .secret-reveal {
+      background: var(--bg-highlight);
+      border: 0 dashed var(--accent);
+      border-radius: var(--radius-md);
+      text-align: center;
+      opacity: 0;
+      max-height: 0;
+      overflow: hidden;
+      padding: 0 var(--space-4);
+      margin-top: 0;
+      transform: translateY(14px) scale(0.96);
+      transition:
+        opacity 520ms var(--ease-spring),
+        transform 520ms var(--ease-spring),
+        max-height 600ms var(--ease-spring),
+        padding 400ms ease,
+        margin 400ms ease;
+    }
+
+    .secret-reveal.is-unlocked {
+      opacity: 1;
+      max-height: 520px;
+      padding: var(--space-4);
+      margin-top: var(--space-4);
+      border-width: 1px;
+      transform: translateY(0) scale(1);
+    }
+
+    .secret-badge {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+    }
+
+    .secret-title {
+      font-family: var(--font-display);
+      font-size: 1.38rem;
+      line-height: 1.25;
+      color: var(--text-primary);
+      margin-bottom: 0.6rem;
+    }
+
+    .secret-text {
+      font-size: 0.97rem;
+      line-height: 1.72;
+      color: var(--text-secondary);
+      max-width: 44ch;
+      margin: 0 auto;
+    }
+
+    /* =========================================================================
+       13. SECTION 6: WARM CLOSING & REPLAY
+    ========================================================================= */
+    .closing-section {
+      text-align: center;
+      padding-top: var(--space-5);
+      padding-bottom: calc(var(--space-7) + 1.5rem);
+    }
+
+    .closing-note {
+      font-family: var(--font-display);
+      font-size: clamp(1.5rem, 5.2vw, 2rem);
+      font-weight: 500;
+      line-height: 1.25;
+      color: var(--text-primary);
+      margin-bottom: 0.65rem;
+    }
+
+    .closing-sub {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      margin-bottom: var(--space-4);
+      max-width: 40ch;
+      margin-inline: auto;
+    }
+
+    .btn-secondary {
+      appearance: none;
+      background: var(--bg-surface);
+      color: var(--text-primary);
+      border: 1px solid var(--border-soft);
+      font-size: 0.86rem;
+      font-weight: 600;
+      padding: 0.72rem 1.4rem;
+      border-radius: var(--radius-pill);
+      min-height: 44px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      box-shadow: 0 4px 14px -6px rgba(0, 0, 0, 0.1);
+      transition: transform 200ms var(--ease-spring), border-color 200ms ease;
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary:active {
+      transform: scale(0.96);
+    }
+
+    .btn-secondary[hidden] {
+      display: none;
+    }
+
+    .footer-credit {
+      margin-top: var(--space-5);
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      opacity: 0.8;
+    }
+
+    /* =========================================================================
+       14. SWIPEABLE QUICK-ZOOM LIGHTBOX MODAL (POLAROID GALLERY)
+    ========================================================================= */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(16, 12, 15, 0.86);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: var(--space-4);
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 280ms ease, visibility 280ms ease;
+    }
+
+    .lightbox.is-open {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+    }
+
+    .lightbox-card {
+      position: relative;
+      width: min(440px, 100%);
+      background: var(--polaroid-paper);
+      color: var(--polaroid-text);
+      padding: 14px 14px 20px;
+      border-radius: 14px;
+      box-shadow: 0 24px 56px rgba(0, 0, 0, 0.45);
+      transform: scale(0.93);
+      transition: transform 320ms var(--ease-spring);
+    }
+
+    .lightbox.is-open .lightbox-card {
+      transform: scale(1);
+    }
+
+    .lightbox-img {
+      width: 100%;
+      max-height: 58dvh;
+      object-fit: cover;
+      border-radius: 8px;
+      background: #EFE9EA;
+    }
+
+    .lightbox-meta {
+      padding: 0.9rem 0.35rem 0.15rem;
+    }
+
+    .lightbox-caption {
+      font-family: var(--font-hand);
+      font-size: 1.62rem;
+      font-weight: 700;
+      line-height: 1.15;
+      color: var(--polaroid-text);
+    }
+
+    .lightbox-story {
+      font-size: 0.9rem;
+      color: #5C4D51;
+      margin-top: 0.35rem;
+      line-height: 1.56;
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: -14px;
+      right: -10px;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border: none;
+      background: var(--accent);
+      color: var(--accent-contrast);
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.32);
+      transition: transform 180ms ease;
+    }
+
+    .lightbox-close:active {
+      transform: scale(0.92);
+    }
+
+    .lightbox-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      margin-top: 0.85rem;
+      padding-top: 0.65rem;
+      border-top: 1px solid rgba(0, 0, 0, 0.08);
+    }
+
+    .lightbox-nav-btn {
+      border: 1px solid rgba(0, 0, 0, 0.14);
+      background: #FFFFFF;
+      color: #2E1B1F;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 0.42rem 0.82rem;
+      border-radius: var(--radius-pill);
+      cursor: pointer;
+      min-height: 36px;
+      white-space: nowrap;
+    }
+
+    .lightbox-counter {
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: #7D6D70;
+      white-space: nowrap;
+    }
+
+    /* =========================================================================
+       15. KEYFRAMES & ACCESSIBILITY (PREFERS-REDUCED-MOTION)
+    ========================================================================= */
+    @keyframes sealBeat {
+      0%, 100% { transform: translate(-50%, -50%) scale(1); }
+      50% { transform: translate(-50%, -50%) scale(1.06); }
+    }
+
+    @keyframes eqBar {
+      0%, 100% { height: 4px; }
+      50% { height: 13px; }
+    }
+
+    @keyframes bounceDown {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(5px); }
+    }
+
+    @keyframes floatGentle {
+      0%, 100% { transform: translateY(0) rotate(0deg); }
+      50% { transform: translateY(-9px) rotate(5deg); }
+    }
+
+    @keyframes heartPop {
+      0% { transform: scale(1); }
+      45% { transform: scale(1.16); }
+      100% { transform: scale(1); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+      [data-reveal] {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  </style>
+</head>
+<body class="is-locked">
+
+  <!-- Canvas Kelopak & Hati Lembut (Auto-Stop) -->
+  <canvas id="petal-canvas" aria-hidden="true"></canvas>
+
+  <!-- Elemen Audio HTML5 (Otomatis dipakai jika config.music.url diisi file MP3/OGG) -->
+  <audio id="bg-audio" loop preload="none"></audio>
+
+  <!-- =========================================================================
+       DEMO PREVIEW BAR (Otomatis hilang saat config.demoMode = false)
+  ========================================================================= -->
+  <aside class="demo-bar" id="demo-bar" aria-label="Pratinjau Tema & Pola Anniversary Premium" hidden>
+    <div class="demo-group" role="group" aria-label="Pilih Tema Warna">
+      <span class="demo-label">Tema:</span>
+      <button type="button" class="demo-chip is-active" data-demo-theme="burgundy-velvet">
+        <span class="swatch" style="background:#802537"></span>Burgundy
+      </button>
+      <button type="button" class="demo-chip" data-demo-theme="dusty-rose">
+        <span class="swatch" style="background:#C26B6D"></span>Dusty Rose
+      </button>
+      <button type="button" class="demo-chip" data-demo-theme="twilight-lavender">
+        <span class="swatch" style="background:#74569E"></span>Twilight
+      </button>
+      <button type="button" class="demo-chip" data-demo-theme="warm-terracotta">
+        <span class="swatch" style="background:#B56243"></span>Terracotta
+      </button>
+      <button type="button" class="demo-chip" data-demo-theme="midnight-wine">
+        <span class="swatch" style="background:#161116"></span>Midnight
+      </button>
+    </div>
+
+    <div class="demo-group" role="group" aria-label="Pilih Pola Latar">
+      <span class="demo-label">Pola:</span>
+      <button type="button" class="demo-chip is-active" data-demo-pattern="linen-dots">Dots</button>
+      <button type="button" class="demo-chip" data-demo-pattern="love-grid">Grid</button>
+      <button type="button" class="demo-chip" data-demo-pattern="clean-solid">Solid</button>
+    </div>
+  </aside>
+
+  <!-- =========================================================================
+       SECTION 0: INTERACTIVE 3D ENVELOPE GATE (AUDIO & PETAL TRIGGER)
+  ========================================================================= -->
+  <section class="envelope-gate" id="envelope-gate" aria-label="Amplop Surat Cinta Anniversary">
+    <p class="gate-kicker" id="gate-kicker">Happy Anniversary, Sayang</p>
+    <h1 class="gate-title" id="gate-title">Ada surat &amp; ruang kenangan untuk kita berdua</h1>
+
+    <div
+      class="envelope-scene"
+      id="envelope-scene"
+      role="button"
+      tabindex="0"
+      aria-label="Ketuk amplop untuk membuka surat cinta dan menyalakan musik"
+    >
+      <div class="envelope-box">
+        <div class="envelope-letter-peek" aria-hidden="true">
+          <span class="peek-label">Happy Anniversary</span>
+          <span class="peek-couple" id="peek-couple">Raka &amp; Nabila</span>
+        </div>
+        <div class="envelope-pocket" aria-hidden="true"></div>
+        <div class="envelope-front-tag" id="envelope-front-tag">Raka ♡ Nabila</div>
+        <div class="envelope-flap" aria-hidden="true"></div>
+        <div class="wax-seal" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <div class="gate-actions">
+      <button type="button" class="btn-primary" id="open-with-music-btn">
+        <span id="gate-btn-label">Buka Amplop &amp; Putar Musik</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M9 18V5l12-2v13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          <circle cx="6" cy="18" r="3" stroke="currentColor" stroke-width="2" />
+          <circle cx="18" cy="16" r="3" stroke="currentColor" stroke-width="2" />
+        </svg>
+      </button>
+
+      <button type="button" class="btn-link-subtle" id="open-silent-btn">
+        Buka tanpa musik
+      </button>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       FLOATING AUDIO CONTROL PILL (Play / Pause)
+  ========================================================================= -->
+  <button
+    type="button"
+    class="audio-pill"
+    id="audio-pill"
+    aria-label="Putar atau jeda musik latar"
+    aria-pressed="false"
+    hidden
+  >
+    <span class="audio-bars" aria-hidden="true">
+      <span></span><span></span><span></span>
+    </span>
+    <span class="audio-pill-label" id="audio-pill-label">Putar Musik</span>
+  </button>
+
+  <!-- =========================================================================
+       MAIN SCRAPBOOK EXPERIENCE
+  ========================================================================= -->
+  <main class="scrapbook-main" id="scrapbook-main" aria-hidden="true">
+
+    <!-- SECTION 1: ROMANTIC HERO & LIVE COUNTER -->
+    <section class="section hero-section" id="hero">
+      <!-- Ornamen Hati Halus (Maks. 3 elemen di Hero agar tidak mengganggu keterbacaan) -->
+      <svg class="floating-motif" style="top:17%; left:7%; width:22px;" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+      </svg>
+      <svg class="floating-motif" style="top:23%; right:9%; width:16px; animation-delay:1.8s;" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M12 2L14.2 9.8L22 12L14.2 14.2L12 22L9.8 14.2L2 12L9.8 9.8L12 2Z" />
+      </svg>
+
+      <div class="container container-narrow">
+        <div class="hero-pill" id="hero-pill">✦ 2 Years of Us ✦</div>
+        <h2 class="hero-couple" id="hero-couple">
+          <span id="hero-p1">Raka</span><span class="amp">&amp;</span><span id="hero-p2">Nabila</span>
+        </h2>
+        <p class="hero-date" id="hero-date">Sejak 14 Februari 2024</p>
+
+        <div class="hero-photo-wrap" id="hero-photo-wrap">
+          <div class="washi-tape" aria-hidden="true"></div>
+          <div class="hero-photo-frame">
+            <img id="hero-photo" src="" alt="" decoding="async" />
+          </div>
+        </div>
+
+        <!-- Live Duration Ledger (Tahun | Bulan | Hari | Jam) -->
+        <div class="duration-ledger" aria-label="Durasi kebersamaan hubungan">
+          <div class="duration-cell">
+            <span class="duration-num" id="dur-years">00</span>
+            <span class="duration-unit">Tahun</span>
+          </div>
+          <div class="duration-cell">
+            <span class="duration-num" id="dur-months">00</span>
+            <span class="duration-unit">Bulan</span>
+          </div>
+          <div class="duration-cell">
+            <span class="duration-num" id="dur-days">00</span>
+            <span class="duration-unit">Hari</span>
+          </div>
+          <div class="duration-cell">
+            <span class="duration-num" id="dur-hours">00</span>
+            <span class="duration-unit">Jam</span>
+          </div>
+        </div>
+
+        <p class="hero-tagline" id="hero-tagline">“Setiap hari bersamamu selalu terasa seperti pulang ke rumah.”</p>
+
+        <a href="#timeline" class="scroll-cue">
+          <span>Susuri cerita perjalanan kita</span>
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- SECTION 2: COMPACT RELATIONSHIP TIMELINE (3–4 MILESTONE) -->
+    <section class="section" id="timeline">
+      <div class="container container-narrow">
+        <header class="section-header" data-reveal>
+          <p class="section-eyebrow" id="timeline-eyebrow">Our Milestones</p>
+          <h3 class="section-title" id="timeline-title">Perjalanan Singkat Kita</h3>
+          <p class="section-subtitle" id="timeline-subtitle"></p>
+        </header>
+
+        <div class="compact-timeline" id="compact-timeline" data-reveal>
+          <!-- Milestone dirender otomatis dari ANNIVERSARY_CONFIG.timeline -->
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: POLAROID MEMORY GALLERY -->
+    <section class="section" id="gallery">
+      <div class="container">
+        <header class="section-header" data-reveal>
+          <p class="section-eyebrow" id="gallery-eyebrow">Album Kenangan</p>
+          <h3 class="section-title" id="gallery-title">Potongan Momen Berdua</h3>
+          <p class="section-subtitle" id="gallery-subtitle"></p>
+        </header>
+
+        <div class="gallery-track" id="gallery-track" data-reveal aria-label="Galeri Foto Polaroid">
+          <!-- Kartu Polaroid dirender otomatis dari ANNIVERSARY_CONFIG.gallery -->
+        </div>
+
+        <p class="gallery-hint" data-reveal>Ketuk foto mana saja untuk memperbesar &amp; membaca cerita di baliknya</p>
+      </div>
+    </section>
+
+    <!-- SECTION 4: MULTI-PART ROMANTIC MESSAGE -->
+    <section class="section" id="letter">
+      <div class="container container-narrow">
+        <header class="section-header" data-reveal>
+          <p class="section-eyebrow" id="letter-eyebrow">Love Letter</p>
+          <h3 class="section-title" id="letter-title">Untukmu, di Hari Jadi Kita</h3>
+        </header>
+
+        <article class="letter-card" data-reveal>
+          <div class="washi-tape-top" aria-hidden="true"></div>
+
+          <blockquote class="letter-quote" id="letter-quote"></blockquote>
+
+          <p class="letter-salutation" id="letter-salutation"></p>
+
+          <div class="letter-body" id="letter-body">
+            <!-- Paragraf surat cinta dirender dari config -->
+          </div>
+
+          <div class="love-reasons" id="love-reasons-wrap">
+            <p class="love-reasons-title" id="love-reasons-title">3 Hal Kecil yang Selalu Aku Suka Darimu</p>
+            <div class="love-reasons-grid" id="love-reasons-grid">
+              <!-- Mini Love Notes dirender dari config -->
+            </div>
+          </div>
+
+          <div class="letter-signoff">
+            <span class="letter-signoff-label" id="letter-signoff-label">Selalu memilihmu,</span>
+            <span class="letter-signoff-name" id="letter-signoff-name">Raka</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 5: SURPRISE — INTERACTIVE LOVE SEAL REVEAL -->
+    <section class="section" id="surprise">
+      <div class="container container-narrow">
+        <header class="section-header" data-reveal>
+          <p class="section-eyebrow" id="surprise-eyebrow">A Little Surprise</p>
+          <h3 class="section-title" id="surprise-title">Satu Kejutan Manis Untukmu</h3>
+          <p class="section-subtitle" id="surprise-subtitle"></p>
+        </header>
+
+        <div class="surprise-card" data-reveal>
+          <div class="seal-interactive-wrap">
+            <button
+              type="button"
+              class="heart-seal-btn"
+              id="heart-seal-btn"
+              aria-label="Ketuk segel hati tiga kali untuk membuka pesan kejutan"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+              </svg>
+            </button>
+
+            <div class="love-meter" aria-hidden="true">
+              <div class="love-meter-fill" id="love-meter-fill"></div>
+            </div>
+          </div>
+
+          <p class="surprise-status" id="surprise-status" aria-live="polite">
+            Ketuk hati di atas 3 kali untuk membuka kejutan (0 / 3)
+          </p>
+
+          <div class="surprise-controls">
+            <button type="button" class="btn-primary" id="unlock-direct-btn">
+              <span>Buka Kejutan Sekarang</span>
+            </button>
+            <button type="button" class="btn-secondary" id="reset-surprise-btn" hidden>
+              <span>Tutup Kejutan</span>
+            </button>
+          </div>
+
+          <div class="secret-reveal" id="secret-reveal" aria-hidden="true">
+            <span class="secret-badge" id="secret-badge">✦ Kejutan Anniversary Terbuka ✦</span>
+            <h4 class="secret-title" id="secret-title">Undangan Dinner Romantis Kita</h4>
+            <p class="secret-text" id="secret-text"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: WARM CLOSING & REPLAY -->
+    <footer class="section closing-section">
+      <div class="container container-narrow" data-reveal>
+        <h3 class="closing-note" id="closing-note">Terima kasih telah menjadi rumah paling hangat.</h3>
+        <p class="closing-sub" id="closing-sub"></p>
+
+        <button type="button" class="btn-secondary" id="replay-all-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M3 12a9 9 0 1 0 2.64-6.36L3 8M3 3v5h5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span>Tutup &amp; Putar Ulang Amplop</span>
+        </button>
+
+        <p class="footer-credit" id="footer-credit"></p>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- =========================================================================
+       SWIPEABLE QUICK-ZOOM LIGHTBOX MODAL (POLAROID GALLERY)
+  ========================================================================= -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" aria-hidden="true">
+    <div class="lightbox-card" id="lightbox-card">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Tutup foto">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+        </svg>
+      </button>
+
+      <img class="lightbox-img" id="lightbox-img" src="" alt="" />
+
+      <div class="lightbox-meta">
+        <p class="lightbox-caption" id="lightbox-caption"></p>
+        <p class="lightbox-story" id="lightbox-story"></p>
+
+        <div class="lightbox-nav">
+          <button type="button" class="lightbox-nav-btn" id="lightbox-prev">← Sebelumnya</button>
+          <span class="lightbox-counter" id="lightbox-counter">1 / 6</span>
+          <button type="button" class="lightbox-nav-btn" id="lightbox-next">Berikutnya →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       KONFIGURASI PELANGGAN TERPUSAT (SINGLE SOURCE OF TRUTH)
+       Admin HANYA perlu mengubah isi objek ANNIVERSARY_CONFIG ini untuk setiap
+       order pelanggan baru (estimasi pengerjaan 15–25 menit termasuk foto .webp).
+  ========================================================================= -->
+  <script id="anniversary-config">
+    window.ANNIVERSARY_CONFIG = {
+      // Ubah ke `false` sebelum tautan dikirim ke pelanggan
+      demoMode: true,
+
+      // 5 Preset Tema Romantis Modern:
+      // "burgundy-velvet" | "dusty-rose" | "twilight-lavender" | "warm-terracotta" | "midnight-wine"
+      theme: "burgundy-velvet",
+
+      // 3 Pilihan Pola Latar Belakang Halus:
+      // "linen-dots" | "love-grid" | "clean-solid"
+      pattern: "linen-dots",
+
+      // Opsional: Kode hex (contoh "#9A3B52") untuk menimpa warna aksen utama.
+      // Biarkan kosong ("") agar memakai harmoni warna terkurasi bawaan tema.
+      customAccent: "",
+
+      // Informasi Pasangan & Tanggal Hubungan
+      couple: {
+        partner1Name: "Raka",
+        partner2Name: "Nabila",
+        senderName: "Raka",
+
+        // WAJIB format "YYYY-MM-DD" agar perhitungan durasi hubungan 100% akurat
+        startDate: "2024-02-14",
+        anniversaryDateText: "Sejak 14 Februari 2024",
+        milestoneBadge: "2 Years of Us"
+      },
+
+      // Bagian 0: Amplop Pembuka Interaktif
+      gate: {
+        kicker: "Happy Anniversary, Sayang",
+        title: "Ada surat & ruang kenangan untuk kita berdua",
+        buttonLabel: "Buka Amplop & Putar Musik"
+      },
+
+      // Musik Latar Romantis
+      // - Isi `url` dengan path file MP3/OGG bebas royalti (misal "./assets/romance.mp3").
+      // - Biarkan `url: ""` untuk otomatis memakai melodi Romantic Music Box bawaan (0 KB, aman hak cipta!).
+      // - Set `enabled: false` jika tidak memakai musik.
+      music: {
+        enabled: true,
+        url: "",
+        title: "Romantic Music Box",
+        volume: 0.4
+      },
+
+      // Bagian 1: Hero Romantis
+      hero: {
+        photoUrl: "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=640&q=80",
+        photoAlt: "Potret kebersamaan Raka dan Nabila",
+        tagline: "“Setiap hari bersamamu selalu terasa seperti pulang ke rumah.”"
+      },
+
+      // Bagian 2: Compact Relationship Timeline (Disarankan 3–4 Milestone Singkat)
+      timeline: {
+        eyebrow: "Our Milestones",
+        title: "Perjalanan Singkat Kita",
+        subtitle: "Beberapa tanggal kecil yang pelan-pelan mengubah hidup kita jadi jauh lebih hangat.",
+        items: [
+          {
+            date: "12 Januari 2024",
+            title: "Pertemuan Pertama di Kedai Kopi",
+            description: "Berawal dari obrolan sore yang tadinya cuma sebentar, tapi malah berlanjut sampai kedainya hampir tutup."
+          },
+          {
+            date: "14 Februari 2024",
+            title: "Hari Kita Memutuskan Melangkah Bersama",
+            description: "Tanggal sederhana di mana aku yakin tidak ingin lagi menikmati hari-hari biasa tanpa kamu di sampingku."
+          },
+          {
+            date: "18 Agustus 2024",
+            title: "Perjalanan Jauh Pertama Berdua",
+            description: "Menunggu matahari terbenam di pinggir laut sambil tertawa melihat rencana jalan-jalan kita yang serba spontan."
+          },
+          {
+            date: "14 Februari 2026",
+            title: "Merayakan Bab Baru Kita Hari Ini",
+            description: "Terima kasih sudah bertahan, saling belajar, dan terus memilih untuk menggenggam tangan satu sama lain."
+          }
+        ]
+      },
+
+      // Bagian 3: Polaroid Memory Gallery (Disarankan 4–6 foto, .webp < 200KB)
+      gallery: {
+        eyebrow: "Album Kenangan",
+        title: "Potongan Momen Berdua",
+        subtitle: "Bingkai-bingkai favorit yang selalu bikin kangen tiap kali dibuka ulang.",
+        items: [
+          {
+            url: "https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=640&q=80",
+            caption: "Kopi sore & cerita panjang",
+            date: "Februari 2024",
+            story: "Salah satu kebiasaan favorit kita di akhir pekan—duduk berhadapan tanpa terburu-buru sambil merencanakan hal-hal kecil."
+          },
+          {
+            url: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=640&q=80",
+            caption: "Senja pertama di pantai",
+            date: "Agustus 2024",
+            story: "Langit jingga, angin sore, dan tawa paling lepas yang rasanya ingin terus kita ulang setiap tahun."
+          },
+          {
+            url: "https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=640&q=80",
+            caption: "Jalan malam selesai hujan",
+            date: "Desember 2024",
+            story: "Bukti bahwa hujan deras pun tidak pernah merusak suasana selama kita pulang bersama."
+          },
+          {
+            url: "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=640&q=80",
+            caption: "Sarapan tenang hari Minggu",
+            date: "Mei 2025",
+            story: "Momen sederhana yang justru paling sering bikin aku merasa sangat beruntung memilikimu."
+          },
+          {
+            url: "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=640&q=80",
+            caption: "Liburan singkat tanpa sinyal",
+            date: "Oktober 2025",
+            story: "Dua hari penuh udara dingin, pemandangan hijau, dan percakapan paling jujur tentang masa depan kita."
+          },
+          {
+            url: "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=640&q=80",
+            caption: "Menuju tahun-tahun berikutnya",
+            date: "Februari 2026",
+            story: "Selamat hari jadi kita! Masih banyak tempat baru dan tawa yang menunggu untuk kita kumpulkan bersama."
+          }
+        ]
+      },
+
+      // Bagian 4: Multi-Part Romantic Message
+      letter: {
+        eyebrow: "Love Letter",
+        title: "Untukmu, di Hari Jadi Kita",
+        highlightQuote: "“Jatuh cinta padamu itu mudah—yang jauh lebih indah adalah menemukan alasan baru untuk tetap memilihmu setiap pagi.”",
+        salutation: "Untuk Nabila, pasanganku tercinta,",
+        paragraphs: [
+          "Selamat merayakan anniversary kita, sayang. Rasanya masih hangat sekali mengingat bagaimana semuanya dimulai dari obrolan sederhana, lalu pelan-pelan berubah menjadi tempat paling aman untuk pulang setelah hari yang panjang.",
+          "Terima kasih sudah sabar menemaniku bertumbuh, mendengarkan cerita-cerita acakku dengan penuh perhatian, dan selalu mengingatkanku untuk lembut pada diri sendiri saat keadaan terasa melelahkan.",
+          "Aku tidak menjanjikan jalan kita akan selalu mulus tanpa perbedaan, tetapi aku berjanji akan selalu berusaha mendengarkan, memahami, dan menggenggam tanganmu dengan tulus di setiap musim yang akan kita lewati."
+        ],
+        reasonsTitle: "3 Hal Kecil yang Selalu Aku Suka Darimu",
+        reasons: [
+          "Caramu antusias menceritakan hal-hal kecil yang terjadi di harimu.",
+          "Tawamu yang menular dan langsung mencairkan suasana selelah apa pun aku.",
+          "Ketulusanmu saat peduli pada orang-orang di sekitarmu tanpa pernah menghitung balasan."
+        ],
+        signoffLabel: "Selalu memilihmu,"
+      },
+
+      // Bagian 5: Surprise — Interactive Love Seal Reveal
+      surprise: {
+        eyebrow: "A Little Surprise",
+        title: "Satu Kejutan Manis Untukmu",
+        subtitle: "Ketuk segel hati di bawah ini 3 kali untuk membuka pesan rahasia yang sudah aku siapkan.",
+        secretBadge: "✦ Undangan Rahasia Terbuka ✦",
+        secretTitle: "Makan Malam Spesial Kita Akhir Pekan Ini 🕯️",
+        secretMessage: "Simpan waktumu hari Sabtu pukul 19.00 ya! Aku sudah reservasi meja di tempat favoritmu plus menyiapkan satu kado kecil yang sempat kamu sebut beberapa bulan lalu. Cukup datang dan bawa senyuman terbaikmu."
+      },
+
+      // Bagian 6: Penutup & Footer
+      closing: {
+        headline: "Terima kasih telah menjadi rumah paling hangat.",
+        subtext: "Semoga kita terus menua bersama dengan tawa yang sama hangatnya, Nabila.",
+        footerText: "Dirangkai khusus untuk merayakan kisah perjalanan kita."
+      }
+    };
+  </script>
+
+  <!-- =========================================================================
+       APPLICATION ENGINE (MODULAR VANILLA JAVASCRIPT)
+       Mencakup: Theme & Pattern Engine, Precision Calendar Duration Counter,
+       Hybrid Audio Engine (MP3 + Romantic Music Box), Soft Petal Canvas,
+       Compact Timeline, Swipeable Polaroid Lightbox, & Interactive Love Seal.
+  ========================================================================= -->
+  <script>
+    (function () {
+      'use strict';
+
+      const THEME_META_COLORS = {
+        'burgundy-velvet': '#FDF6F6',
+        'dusty-rose': '#FCF5F3',
+        'twilight-lavender': '#F7F4FB',
+        'warm-terracotta': '#FBF6F0',
+        'midnight-wine': '#161116'
+      };
+
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      /**
+       * Placeholder SVG romantis lokal jika gambar gagal dimuat (anti-broken image).
+       */
+      function createFallbackPhotoSVG(label) {
+        const safe = (label || 'Kenangan Kita').replace(/[<>&"']/g, '');
+        const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="480" height="500" viewBox="0 0 480 500">
+          <rect width="480" height="500" fill="#F4E8EA"/>
+          <path d="M240 275 C240 275 182 238 182 198 C182 178 198 164 216 164 C228 164 236 171 240 179 C244 171 252 164 264 164 C282 164 298 178 298 198 C298 238 240 275 240 275 Z" fill="#D9B2BA"/>
+          <text x="240" y="345" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="22" fill="#7D5C63">${safe}</text>
+        </svg>`;
+        return 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg);
+      }
+
+      /**
+       * Menghitung warna teks kontras otomatis jika admin memakai customAccent.
+       */
+      function getContrastColor(hex) {
+        const clean = hex.replace('#', '');
+        if (!/^[0-9A-Fa-f]{6}$/.test(clean)) return '#FFFFFF';
+        const r = parseInt(clean.substring(0, 2), 16);
+        const g = parseInt(clean.substring(2, 4), 16);
+        const b = parseInt(clean.substring(4, 6), 16);
+        const lum = (0.299 * r + 0.587 * g + 0.114 * b) / 255;
+        return lum > 0.62 ? '#24181B' : '#FFFFFF';
+      }
+
+      /* =======================================================================
+         MODULE 1: THEME & PATTERN ENGINE
+      ======================================================================= */
+      function applyVisualSettings(theme, pattern, customAccent) {
+        const validThemes = Object.keys(THEME_META_COLORS);
+        const safeTheme = validThemes.includes(theme) ? theme : 'burgundy-velvet';
+        const safePattern = ['linen-dots', 'love-grid', 'clean-solid'].includes(pattern)
+          ? pattern
+          : 'linen-dots';
+
+        document.documentElement.setAttribute('data-theme', safeTheme);
+        document.documentElement.setAttribute('data-pattern', safePattern);
+
+        const metaTheme = document.getElementById('meta-theme-color');
+        if (metaTheme) metaTheme.setAttribute('content', THEME_META_COLORS[safeTheme]);
+
+        if (customAccent && /^#[0-9A-Fa-f]{6}$/.test(customAccent.trim())) {
+          const acc = customAccent.trim();
+          document.documentElement.style.setProperty('--accent', acc);
+          document.documentElement.style.setProperty('--accent-hover', acc);
+          document.documentElement.style.setProperty('--accent-contrast', getContrastColor(acc));
+        } else {
+          document.documentElement.style.removeProperty('--accent');
+          document.documentElement.style.removeProperty('--accent-hover');
+          document.documentElement.style.removeProperty('--accent-contrast');
+        }
+      }
+
+      /* =======================================================================
+         MODULE 2: PRECISION CALENDAR RELATIONSHIP DURATION COUNTER
+         Menghitung Tahun, Bulan, Hari, dan Jam lokal secara presisi.
+      ======================================================================= */
+      function calculateDuration(startDateStr) {
+        if (!startDateStr || typeof startDateStr !== 'string') {
+          return { years: 0, months: 0, days: 0, hours: 0 };
+        }
+        const parts = startDateStr.trim().split('-').map(Number);
+        if (parts.length !== 3 || parts.some(Number.isNaN)) {
+          return { years: 0, months: 0, days: 0, hours: 0 };
+        }
+
+        const [sy, sm, sd] = parts;
+        const start = new Date(sy, sm - 1, sd, 0, 0, 0);
+        const now = new Date();
+        if (now < start) return { years: 0, months: 0, days: 0, hours: 0 };
+
+        let years = now.getFullYear() - start.getFullYear();
+        let months = now.getMonth() - start.getMonth();
+        let days = now.getDate() - start.getDate();
+
+        if (days < 0) {
+          const prevMonthDays = new Date(now.getFullYear(), now.getMonth(), 0).getDate();
+          days += prevMonthDays;
+          months -= 1;
+        }
+        if (months < 0) {
+          months += 12;
+          years -= 1;
+        }
+
+        return {
+          years: Math.max(0, years),
+          months: Math.max(0, months),
+          days: Math.max(0, days),
+          hours: now.getHours()
+        };
+      }
+
+      function padTwo(n) {
+        return n < 10 ? '0' + n : String(n);
+      }
+
+      function updateDurationUI(startDateStr) {
+        const d = calculateDuration(startDateStr);
+        const set = (id, val) => {
+          const el = document.getElementById(id);
+          if (el) el.textContent = val;
+        };
+        set('dur-years', padTwo(d.years));
+        set('dur-months', padTwo(d.months));
+        set('dur-days', padTwo(d.days));
+        set('dur-hours', padTwo(d.hours));
+      }
+
+      /* =======================================================================
+         MODULE 3: SOFT PETAL & HEART CANVAS (AUTO-STOP, ZERO IDLE CPU)
+      ======================================================================= */
+      const PetalBurst = (function () {
+        const canvas = document.getElementById('petal-canvas');
+        const ctx = canvas ? canvas.getContext('2d') : null;
+        let particles = [];
+        let rafId = null;
+
+        function resize() {
+          if (!canvas) return;
+          const dpr = Math.min(window.devicePixelRatio || 1, 2);
+          canvas.width = Math.floor(window.innerWidth * dpr);
+          canvas.height = Math.floor(window.innerHeight * dpr);
+          if (ctx) ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        }
+
+        window.addEventListener('resize', resize);
+        resize();
+
+        function drawHeart(c, size) {
+          const s = size * 0.5;
+          c.beginPath();
+          c.moveTo(0, s * 0.45);
+          c.bezierCurveTo(-s, -s * 0.25, -s * 1.15, -s * 1.1, 0, -s * 0.45);
+          c.bezierCurveTo(s * 1.15, -s * 1.1, s, -s * 0.25, 0, s * 0.45);
+          c.fill();
+        }
+
+        function drawPetal(c, size) {
+          c.beginPath();
+          c.ellipse(0, 0, size * 0.55, size * 0.28, 0, 0, Math.PI * 2);
+          c.fill();
+        }
+
+        function trigger(count) {
+          if (!ctx || prefersReducedMotion) return;
+          resize();
+
+          const style = getComputedStyle(document.documentElement);
+          const accent = style.getPropertyValue('--accent').trim() || '#802537';
+          const palette = [accent, '#E8A4B0', '#F2C6CE', '#D6899A', '#F7DCE0'];
+          const w = window.innerWidth;
+          const h = window.innerHeight;
+          const total = Math.min(count || 42, 60);
+
+          for (let i = 0; i < total; i++) {
+            const angle = -Math.PI / 2 + (Math.random() - 0.5) * 1.6;
+            const speed = 3.2 + Math.random() * 5.8;
+            particles.push({
+              x: w * (0.28 + Math.random() * 0.44),
+              y: h * 0.48,
+              vx: Math.cos(angle) * speed + (Math.random() - 0.5) * 2,
+              vy: Math.sin(angle) * speed - Math.random() * 2.2,
+              size: 7 + Math.random() * 6,
+              color: palette[i % palette.length],
+              rot: Math.random() * Math.PI * 2,
+              vRot: (Math.random() - 0.5) * 0.12,
+              alpha: 0.95,
+              isHeart: i % 3 === 0
+            });
+          }
+
+          if (!rafId) rafId = requestAnimationFrame(tick);
+        }
+
+        function tick() {
+          if (!ctx || !canvas) return;
+          const w = window.innerWidth;
+          const h = window.innerHeight;
+          ctx.clearRect(0, 0, w, h);
+
+          for (let i = particles.length - 1; i >= 0; i--) {
+            const p = particles[i];
+            p.vy += 0.11;
+            p.vx *= 0.99;
+            p.x += p.vx + Math.sin(p.rot * 2) * 0.35;
+            p.y += p.vy;
+            p.rot += p.vRot;
+            p.alpha -= 0.008;
+
+            if (p.alpha <= 0 || p.y > h + 30) {
+              particles.splice(i, 1);
+              continue;
+            }
+
+            ctx.save();
+            ctx.globalAlpha = Math.max(0, p.alpha);
+            ctx.translate(p.x, p.y);
+            ctx.rotate(p.rot);
+            ctx.fillStyle = p.color;
+            if (p.isHeart) drawHeart(ctx, p.size);
+            else drawPetal(ctx, p.size);
+            ctx.restore();
+          }
+
+          if (particles.length > 0) {
+            rafId = requestAnimationFrame(tick);
+          } else {
+            ctx.clearRect(0, 0, w, h);
+            rafId = null;
+          }
+        }
+
+        return { trigger };
+      })();
+
+      /* =======================================================================
+         MODULE 4: HYBRID AUDIO ENGINE
+         - Memutar file MP3/OGG klien jika config.music.url diisi.
+         - Jika kosong, memutar melodi Romantic Music Box bawaan via Web Audio API.
+      ======================================================================= */
+      const AudioManager = (function () {
+        const audioEl = document.getElementById('bg-audio');
+        const pillBtn = document.getElementById('audio-pill');
+        const pillLabel = document.getElementById('audio-pill-label');
+
+        let cfg = { enabled: true, url: '', title: 'Romantic Music Box', volume: 0.4 };
+        let isPlaying = false;
+        let useFile = false;
+
+        let ctx = null;
+        let masterGain = null;
+        let timer = null;
+        let step = 0;
+
+        // Arpeggio Music Box lembut romantis (Dmaj7 -> Bm7 -> Gmaj7 -> A6)
+        const ROMANTIC_SEQUENCE = [
+          [293.66, 369.99, 440.00, 554.37, 440.00, 369.99],
+          [246.94, 293.66, 369.99, 440.00, 369.99, 293.66],
+          [196.00, 246.94, 293.66, 369.99, 293.66, 246.94],
+          [220.00, 277.18, 329.63, 440.00, 329.63, 277.18]
+        ];
+
+        function init(musicCfg) {
+          cfg = { ...cfg, ...(musicCfg || {}) };
+          useFile = Boolean(cfg.url && cfg.url.trim());
+
+          if (!cfg.enabled) {
+            if (pillBtn) pillBtn.hidden = true;
+            return;
+          }
+
+          if (useFile && audioEl) {
+            audioEl.src = cfg.url.trim();
+            audioEl.volume = 0;
+          }
+
+          if (pillBtn) {
+            pillBtn.addEventListener('click', toggle);
+          }
+        }
+
+        function syncPill() {
+          if (!pillBtn || !cfg.enabled) return;
+          pillBtn.hidden = false;
+          pillBtn.classList.toggle('is-playing', isPlaying);
+          pillBtn.setAttribute('aria-pressed', String(isPlaying));
+          if (pillLabel) {
+            pillLabel.textContent = isPlaying
+              ? `Jeda • ${cfg.title || 'Musik'}`
+              : `Putar • ${cfg.title || 'Musik'}`;
+          }
+        }
+
+        function playTone(freq, delaySec) {
+          if (!ctx || !masterGain) return;
+          const t0 = ctx.currentTime + delaySec;
+
+          const osc = ctx.createOscillator();
+          const bell = ctx.createOscillator();
+          const env = ctx.createGain();
+          const bellGain = ctx.createGain();
+
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(freq, t0);
+
+          bell.type = 'triangle';
+          bell.frequency.setValueAtTime(freq * 2, t0);
+          bellGain.gain.setValueAtTime(0.06, t0);
+
+          env.gain.setValueAtTime(0.0001, t0);
+          env.gain.linearRampToValueAtTime(0.24, t0 + 0.035);
+          env.gain.exponentialRampToValueAtTime(0.0007, t0 + 1.9);
+
+          osc.connect(env);
+          bell.connect(bellGain);
+          bellGain.connect(env);
+          env.connect(masterGain);
+
+          osc.start(t0);
+          bell.start(t0);
+          osc.stop(t0 + 2.0);
+          bell.stop(t0 + 2.0);
+        }
+
+        function scheduleMeasure() {
+          if (!isPlaying) return;
+          const notes = ROMANTIC_SEQUENCE[step % ROMANTIC_SEQUENCE.length];
+          notes.forEach((freq, idx) => {
+            playTone(freq, idx * 0.44);
+          });
+          step++;
+          timer = setTimeout(scheduleMeasure, notes.length * 440 + 180);
+        }
+
+        function startSynth() {
+          const AC = window.AudioContext || window.webkitAudioContext;
+          if (!AC) return;
+
+          if (!ctx) {
+            ctx = new AC();
+            masterGain = ctx.createGain();
+            masterGain.gain.setValueAtTime(0.001, ctx.currentTime);
+            masterGain.connect(ctx.destination);
+          }
+
+          if (ctx.state === 'suspended') ctx.resume();
+
+          const target = Math.min(Math.max(cfg.volume || 0.4, 0.1), 0.75);
+          masterGain.gain.cancelScheduledValues(ctx.currentTime);
+          masterGain.gain.setTargetAtTime(target, ctx.currentTime, 0.4);
+
+          clearTimeout(timer);
+          scheduleMeasure();
+        }
+
+        function stopSynth() {
+          clearTimeout(timer);
+          if (ctx && masterGain) {
+            masterGain.gain.cancelScheduledValues(ctx.currentTime);
+            masterGain.gain.setTargetAtTime(0.0001, ctx.currentTime, 0.18);
+          }
+        }
+
+        function fadeInHtmlAudio() {
+          if (!audioEl) return;
+          const target = Math.min(Math.max(cfg.volume || 0.4, 0.1), 1);
+          audioEl.volume = 0;
+          const inc = target / 15;
+          const t = setInterval(() => {
+            if (!isPlaying || !audioEl) {
+              clearInterval(t);
+              return;
+            }
+            const next = Math.min(audioEl.volume + inc, target);
+            audioEl.volume = next;
+            if (next >= target) clearInterval(t);
+          }, 80);
+        }
+
+        function play() {
+          if (!cfg.enabled || isPlaying) {
+            syncPill();
+            return;
+          }
+          isPlaying = true;
+          if (useFile && audioEl) {
+            audioEl.play().then(() => {
+              fadeInHtmlAudio();
+              syncPill();
+            }).catch(() => {
+              useFile = false;
+              startSynth();
+              syncPill();
+            });
+          } else {
+            startSynth();
+            syncPill();
+          }
+        }
+
+        function pause() {
+          if (!isPlaying) {
+            syncPill();
+            return;
+          }
+          isPlaying = false;
+          if (useFile && audioEl) audioEl.pause();
+          else stopSynth();
+          syncPill();
+        }
+
+        function toggle() {
+          if (isPlaying) pause();
+          else play();
+        }
+
+        function showControl() {
+          if (cfg.enabled) syncPill();
+        }
+
+        function hideControl() {
+          if (pillBtn) pillBtn.hidden = true;
+        }
+
+        return { init, play, pause, toggle, showControl, hideControl };
+      })();
+
+      /* =======================================================================
+         MODULE 5: POLAROID GALLERY & SWIPEABLE LIGHTBOX (WITH BODY SCROLL LOCK)
+      ======================================================================= */
+      const GalleryModule = (function () {
+        let items = [];
+        let activeIdx = 0;
+        let touchStartX = 0;
+
+        const lightbox = document.getElementById('lightbox');
+        const lbCard = document.getElementById('lightbox-card');
+        const lbImg = document.getElementById('lightbox-img');
+        const lbCaption = document.getElementById('lightbox-caption');
+        const lbStory = document.getElementById('lightbox-story');
+        const lbCounter = document.getElementById('lightbox-counter');
+        const closeBtn = document.getElementById('lightbox-close');
+        const prevBtn = document.getElementById('lightbox-prev');
+        const nextBtn = document.getElementById('lightbox-next');
+
+        function render(galleryItems) {
+          items = Array.isArray(galleryItems) ? galleryItems : [];
+          const track = document.getElementById('gallery-track');
+          if (!track) return;
+          track.innerHTML = '';
+
+          items.forEach((item, idx) => {
+            const card = document.createElement('button');
+            card.type = 'button';
+            card.className = 'polaroid-card';
+            card.setAttribute('aria-label', `Lihat foto: ${item.caption || 'Kenangan ' + (idx + 1)}`);
+
+            const tape = document.createElement('span');
+            tape.className = 'polaroid-tape';
+            tape.setAttribute('aria-hidden', 'true');
+
+            const imgWrap = document.createElement('div');
+            imgWrap.className = 'polaroid-img-wrap';
+
+            const img = document.createElement('img');
+            img.src = item.url || createFallbackPhotoSVG(item.caption);
+            img.alt = item.caption || `Foto kenangan ${idx + 1}`;
+            img.loading = 'lazy';
+            img.decoding = 'async';
+            img.addEventListener('error', () => {
+              img.src = createFallbackPhotoSVG(item.caption);
+            }, { once: true });
+
+            imgWrap.appendChild(img);
+
+            const cap = document.createElement('p');
+            cap.className = 'polaroid-caption';
+            cap.textContent = item.caption || '';
+
+            const dt = document.createElement('p');
+            dt.className = 'polaroid-date';
+            dt.textContent = item.date || '';
+
+            card.append(tape, imgWrap, cap, dt);
+            card.addEventListener('click', () => open(idx));
+            track.appendChild(card);
+          });
+        }
+
+        function updateView() {
+          const item = items[activeIdx];
+          if (!item || !lbImg) return;
+          lbImg.src = item.url || createFallbackPhotoSVG(item.caption);
+          lbImg.alt = item.caption || 'Foto kenangan';
+          lbImg.onerror = () => {
+            lbImg.src = createFallbackPhotoSVG(item.caption);
+          };
+          if (lbCaption) lbCaption.textContent = item.caption || '';
+          if (lbStory) lbStory.textContent = item.story || item.date || '';
+          if (lbCounter) lbCounter.textContent = `${activeIdx + 1} / ${items.length}`;
+        }
+
+        function open(idx) {
+          if (!lightbox || items.length === 0) return;
+          activeIdx = idx;
+          updateView();
+          lightbox.classList.add('is-open');
+          lightbox.setAttribute('aria-hidden', 'false');
+          document.body.classList.add('is-locked');
+          if (closeBtn) closeBtn.focus();
+        }
+
+        function close() {
+          if (!lightbox) return;
+          lightbox.classList.remove('is-open');
+          lightbox.setAttribute('aria-hidden', 'true');
+          document.body.classList.remove('is-locked');
+        }
+
+        function step(delta) {
+          if (items.length === 0) return;
+          activeIdx = (activeIdx + delta + items.length) % items.length;
+          updateView();
+        }
+
+        function bindEvents() {
+          if (closeBtn) closeBtn.addEventListener('click', close);
+          if (prevBtn) prevBtn.addEventListener('click', () => step(-1));
+          if (nextBtn) nextBtn.addEventListener('click', () => step(1));
+
+          if (lightbox) {
+            lightbox.addEventListener('click', (e) => {
+              if (e.target === lightbox) close();
+            });
+          }
+
+          // Gestur swipe horizontal mobile pada kartu lightbox
+          if (lbCard) {
+            lbCard.addEventListener('touchstart', (e) => {
+              if (e.changedTouches && e.changedTouches[0]) {
+                touchStartX = e.changedTouches[0].clientX;
+              }
+            }, { passive: true });
+
+            lbCard.addEventListener('touchend', (e) => {
+              if (!e.changedTouches || !e.changedTouches[0]) return;
+              const diff = e.changedTouches[0].clientX - touchStartX;
+              if (Math.abs(diff) > 46) {
+                step(diff < 0 ? 1 : -1);
+              }
+            }, { passive: true });
+          }
+
+          document.addEventListener('keydown', (e) => {
+            if (!lightbox || !lightbox.classList.contains('is-open')) return;
+            if (e.key === 'Escape') close();
+            if (e.key === 'ArrowLeft') step(-1);
+            if (e.key === 'ArrowRight') step(1);
+          });
+        }
+
+        return { render, bindEvents };
+      })();
+
+      /* =======================================================================
+         MODULE 6: INTERACTIVE LOVE SEAL SURPRISE (TAP 3x OR DIRECT BUTTON)
+      ======================================================================= */
+      const SurpriseModule = (function () {
+        const sealBtn = document.getElementById('heart-seal-btn');
+        const meterFill = document.getElementById('love-meter-fill');
+        const statusEl = document.getElementById('surprise-status');
+        const directBtn = document.getElementById('unlock-direct-btn');
+        const resetBtn = document.getElementById('reset-surprise-btn');
+        const secretBox = document.getElementById('secret-reveal');
+
+        const REQUIRED_TAPS = 3;
+        let taps = 0;
+        let unlocked = false;
+
+        function renderState() {
+          const ratio = Math.min(taps / REQUIRED_TAPS, 1);
+          if (meterFill) meterFill.style.transform = `scaleX(${ratio})`;
+
+          if (!unlocked) {
+            if (statusEl) {
+              statusEl.textContent =
+                taps === 0
+                  ? `Ketuk hati di atas ${REQUIRED_TAPS} kali untuk membuka kejutan (0 / ${REQUIRED_TAPS})`
+                  : `Lagi! Tinggal ${REQUIRED_TAPS - taps} ketukan lagi (${taps} / ${REQUIRED_TAPS})`;
+            }
+            if (sealBtn) sealBtn.classList.remove('is-unlocked');
+            if (directBtn) directBtn.hidden = false;
+            if (resetBtn) resetBtn.hidden = true;
+            if (secretBox) {
+              secretBox.classList.remove('is-unlocked');
+              secretBox.setAttribute('aria-hidden', 'true');
+            }
+          } else {
+            if (statusEl) {
+              statusEl.textContent = 'Segel cinta terbuka — ini kejutan kecil untukmu ♡';
+            }
+            if (sealBtn) sealBtn.classList.add('is-unlocked');
+            if (directBtn) directBtn.hidden = true;
+            if (resetBtn) resetBtn.hidden = false;
+            if (secretBox) {
+              secretBox.classList.add('is-unlocked');
+              secretBox.setAttribute('aria-hidden', 'false');
+            }
+          }
+        }
+
+        function unlock() {
+          if (unlocked) return;
+          taps = REQUIRED_TAPS;
+          unlocked = true;
+          renderState();
+          PetalBurst.trigger(44);
+        }
+
+        function handleSealTap() {
+          if (unlocked) return;
+          taps++;
+          if (sealBtn) {
+            sealBtn.classList.remove('is-pulsing');
+            void sealBtn.offsetWidth;
+            sealBtn.classList.add('is-pulsing');
+          }
+          if (taps >= REQUIRED_TAPS) {
+            unlock();
+          } else {
+            renderState();
+          }
+        }
+
+        function reset() {
+          taps = 0;
+          unlocked = false;
+          renderState();
+        }
+
+        function init() {
+          if (sealBtn) sealBtn.addEventListener('click', handleSealTap);
+          if (directBtn) directBtn.addEventListener('click', unlock);
+          if (resetBtn) resetBtn.addEventListener('click', reset);
+          renderState();
+        }
+
+        return { init, reset };
+      })();
+
+      /* =======================================================================
+         MODULE 7: CONTENT HYDRATION (ANNIVERSARY_CONFIG -> DOM)
+      ======================================================================= */
+      function populateContent(cfg) {
+        const setText = (id, val) => {
+          const el = document.getElementById(id);
+          if (el && typeof val === 'string') el.textContent = val;
+        };
+
+        const p1 = cfg.couple?.partner1Name || 'Aku';
+        const p2 = cfg.couple?.partner2Name || 'Kamu';
+        document.title = `Happy Anniversary — ${p1} & ${p2}`;
+
+        // Gate
+        setText('gate-kicker', cfg.gate?.kicker || 'Happy Anniversary');
+        setText('gate-title', cfg.gate?.title || 'Ada surat & kenangan untuk kita berdua');
+        setText('gate-btn-label', cfg.gate?.buttonLabel || 'Buka Amplop & Putar Musik');
+        setText('peek-couple', `${p1} & ${p2}`);
+        setText('envelope-front-tag', `${p1} ♡ ${p2}`);
+
+        if (cfg.music && cfg.music.enabled === false) {
+          setText('gate-btn-label', 'Buka Amplop Cinta');
+          const silentBtn = document.getElementById('open-silent-btn');
+          if (silentBtn) silentBtn.hidden = true;
+        }
+
+        // Hero & Live Duration Counter
+        setText('hero-pill', `✦ ${cfg.couple?.milestoneBadge || 'Happy Anniversary'} ✦`);
+        setText('hero-p1', p1);
+        setText('hero-p2', p2);
+        setText('hero-date', cfg.couple?.anniversaryDateText || '');
+        setText('hero-tagline', cfg.hero?.tagline || '');
+
+        updateDurationUI(cfg.couple?.startDate);
+        setInterval(() => updateDurationUI(cfg.couple?.startDate), 60000);
+
+        const heroPhoto = document.getElementById('hero-photo');
+        const heroPhotoWrap = document.getElementById('hero-photo-wrap');
+        if (heroPhoto && heroPhotoWrap) {
+          if (cfg.hero?.photoUrl) {
+            heroPhoto.src = cfg.hero.photoUrl;
+            heroPhoto.alt = cfg.hero.photoAlt || `Foto ${p1} dan ${p2}`;
+            heroPhoto.addEventListener('error', () => {
+              heroPhoto.src = createFallbackPhotoSVG(`${p1} & ${p2}`);
+            }, { once: true });
+          } else {
+            heroPhotoWrap.hidden = true;
+          }
+        }
+
+        // Compact Relationship Timeline
+        setText('timeline-eyebrow', cfg.timeline?.eyebrow || 'Our Milestones');
+        setText('timeline-title', cfg.timeline?.title || 'Perjalanan Kita');
+        setText('timeline-subtitle', cfg.timeline?.subtitle || '');
+
+        const timelineEl = document.getElementById('compact-timeline');
+        if (timelineEl) {
+          timelineEl.innerHTML = '';
+          const milestones = Array.isArray(cfg.timeline?.items) ? cfg.timeline.items : [];
+          milestones.forEach((m) => {
+            const card = document.createElement('article');
+            card.className = 'milestone-card';
+
+            const marker = document.createElement('span');
+            marker.className = 'milestone-marker';
+            marker.setAttribute('aria-hidden', 'true');
+            marker.innerHTML =
+              '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>';
+
+            const dateEl = document.createElement('span');
+            dateEl.className = 'milestone-date';
+            dateEl.textContent = m.date || '';
+
+            const titleEl = document.createElement('h4');
+            titleEl.className = 'milestone-title';
+            titleEl.textContent = m.title || '';
+
+            const descEl = document.createElement('p');
+            descEl.className = 'milestone-desc';
+            descEl.textContent = m.description || '';
+
+            card.append(marker, dateEl, titleEl, descEl);
+            timelineEl.appendChild(card);
+          });
+        }
+
+        // Polaroid Gallery
+        setText('gallery-eyebrow', cfg.gallery?.eyebrow || 'Album Kenangan');
+        setText('gallery-title', cfg.gallery?.title || 'Potongan Momen Berdua');
+        setText('gallery-subtitle', cfg.gallery?.subtitle || '');
+        GalleryModule.render(cfg.gallery?.items || []);
+
+        // Multi-Part Romantic Message
+        setText('letter-eyebrow', cfg.letter?.eyebrow || 'Love Letter');
+        setText('letter-title', cfg.letter?.title || 'Surat Untukmu');
+        setText('letter-quote', cfg.letter?.highlightQuote || '');
+        setText('letter-salutation', cfg.letter?.salutation || '');
+        setText('letter-signoff-label', cfg.letter?.signoffLabel || 'Selalu memilihmu,');
+        setText('letter-signoff-name', cfg.couple?.senderName || p1);
+
+        const letterBody = document.getElementById('letter-body');
+        if (letterBody) {
+          letterBody.innerHTML = '';
+          const paras = Array.isArray(cfg.letter?.paragraphs) ? cfg.letter.paragraphs : [];
+          paras.forEach((txt) => {
+            if (typeof txt === 'string' && txt.trim()) {
+              const p = document.createElement('p');
+              p.textContent = txt.trim();
+              letterBody.appendChild(p);
+            }
+          });
+        }
+
+        const reasonsWrap = document.getElementById('love-reasons-wrap');
+        const reasonsGrid = document.getElementById('love-reasons-grid');
+        const reasons = Array.isArray(cfg.letter?.reasons) ? cfg.letter.reasons : [];
+        if (reasonsWrap && reasonsGrid) {
+          if (reasons.length === 0) {
+            reasonsWrap.hidden = true;
+          } else {
+            reasonsWrap.hidden = false;
+            setText('love-reasons-title', cfg.letter?.reasonsTitle || 'Hal Kecil yang Aku Suka Darimu');
+            reasonsGrid.innerHTML = '';
+            reasons.forEach((txt, idx) => {
+              if (typeof txt === 'string' && txt.trim()) {
+                const chip = document.createElement('div');
+                chip.className = 'reason-chip';
+
+                const num = document.createElement('span');
+                num.className = 'reason-num';
+                num.textContent = `0${idx + 1}.`;
+
+                const text = document.createElement('p');
+                text.className = 'reason-text';
+                text.textContent = txt.trim();
+
+                chip.append(num, text);
+                reasonsGrid.appendChild(chip);
+              }
+            });
+          }
+        }
+
+        // Surprise Section
+        setText('surprise-eyebrow', cfg.surprise?.eyebrow || 'A Little Surprise');
+        setText('surprise-title', cfg.surprise?.title || 'Satu Kejutan Untukmu');
+        setText('surprise-subtitle', cfg.surprise?.subtitle || '');
+        setText('secret-badge', cfg.surprise?.secretBadge || '✦ Kejutan Terbuka ✦');
+        setText('secret-title', cfg.surprise?.secretTitle || '');
+        setText('secret-text', cfg.surprise?.secretMessage || '');
+
+        // Closing
+        setText('closing-note', cfg.closing?.headline || '');
+        setText('closing-sub', cfg.closing?.subtext || '');
+        setText('footer-credit', cfg.closing?.footerText || '');
+      }
+
+      /* =======================================================================
+         MODULE 8: ENVELOPE GATE FLOW & SCROLL REVEAL
+      ======================================================================= */
+      function initFlow(cfg) {
+        const gate = document.getElementById('envelope-gate');
+        const scene = document.getElementById('envelope-scene');
+        const openMusicBtn = document.getElementById('open-with-music-btn');
+        const openSilentBtn = document.getElementById('open-silent-btn');
+        const mainEl = document.getElementById('scrapbook-main');
+        const replayBtn = document.getElementById('replay-all-btn');
+
+        let isOpening = false;
+
+        function openEnvelope(withMusic) {
+          if (isOpening || !gate || !scene || !mainEl) return;
+          isOpening = true;
+
+          scene.classList.add('is-opening');
+
+          // Memicu audio langsung di dalam gesture klik agar 100% lolos kebijakan autoplay iOS/Android
+          if (withMusic && cfg.music?.enabled !== false) {
+            AudioManager.play();
+          } else {
+            AudioManager.showControl();
+          }
+
+          setTimeout(() => {
+            PetalBurst.trigger(48);
+          }, 340);
+
+          setTimeout(() => {
+            gate.classList.add('is-dismissed');
+            gate.setAttribute('aria-hidden', 'true');
+            document.body.classList.remove('is-locked');
+            mainEl.classList.add('is-visible');
+            mainEl.setAttribute('aria-hidden', 'false');
+            window.scrollTo(0, 0);
+          }, 820);
+        }
+
+        function replayEnvelope() {
+          if (!gate || !scene || !mainEl) return;
+          isOpening = false;
+          AudioManager.pause();
+          AudioManager.hideControl();
+          SurpriseModule.reset();
+
+          window.scrollTo(0, 0);
+          mainEl.classList.remove('is-visible');
+          mainEl.setAttribute('aria-hidden', 'true');
+          scene.classList.remove('is-opening');
+
+          setTimeout(() => {
+            document.body.classList.add('is-locked');
+            gate.classList.remove('is-dismissed');
+            gate.setAttribute('aria-hidden', 'false');
+          }, 240);
+        }
+
+        if (scene) {
+          scene.addEventListener('click', () => openEnvelope(true));
+          scene.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+              e.preventDefault();
+              openEnvelope(true);
+            }
+          });
+        }
+
+        if (openMusicBtn) openMusicBtn.addEventListener('click', () => openEnvelope(true));
+        if (openSilentBtn) openSilentBtn.addEventListener('click', () => openEnvelope(false));
+        if (replayBtn) replayBtn.addEventListener('click', replayEnvelope);
+
+        // Scroll Reveal 1x via IntersectionObserver
+        const targets = document.querySelectorAll('[data-reveal]');
+        if ('IntersectionObserver' in window && !prefersReducedMotion) {
+          const obs = new IntersectionObserver(
+            (entries, observer) => {
+              entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                  entry.target.classList.add('is-revealed');
+                  observer.unobserve(entry.target);
+                }
+              });
+            },
+            { threshold: 0.12, rootMargin: '0px 0px -28px 0px' }
+          );
+          targets.forEach((el) => obs.observe(el));
+        } else {
+          targets.forEach((el) => el.classList.add('is-revealed'));
+        }
+      }
+
+      /* =======================================================================
+         MODULE 9: DEMO PREVIEW SWITCHER (Hanya tampil jika demoMode = true)
+      ======================================================================= */
+      function initDemoBar(cfg) {
+        const bar = document.getElementById('demo-bar');
+        if (!bar || !cfg.demoMode) return;
+        bar.hidden = false;
+
+        let currentTheme = cfg.theme || 'burgundy-velvet';
+        let currentPattern = cfg.pattern || 'linen-dots';
+
+        const themeBtns = bar.querySelectorAll('[data-demo-theme]');
+        const patternBtns = bar.querySelectorAll('[data-demo-pattern]');
+
+        function syncActive() {
+          themeBtns.forEach((b) =>
+            b.classList.toggle('is-active', b.getAttribute('data-demo-theme') === currentTheme)
+          );
+          patternBtns.forEach((b) =>
+            b.classList.toggle('is-active', b.getAttribute('data-demo-pattern') === currentPattern)
+          );
+        }
+
+        syncActive();
+
+        themeBtns.forEach((btn) => {
+          btn.addEventListener('click', () => {
+            currentTheme = btn.getAttribute('data-demo-theme');
+            applyVisualSettings(currentTheme, currentPattern, '');
+            syncActive();
+          });
+        });
+
+        patternBtns.forEach((btn) => {
+          btn.addEventListener('click', () => {
+            currentPattern = btn.getAttribute('data-demo-pattern');
+            applyVisualSettings(currentTheme, currentPattern, '');
+            syncActive();
+          });
+        });
+      }
+
+      /* =======================================================================
+         BOOTSTRAP
+      ======================================================================= */
+      function init() {
+        try {
+          const cfg = window.ANNIVERSARY_CONFIG || {};
+          applyVisualSettings(cfg.theme, cfg.pattern, cfg.customAccent);
+          populateContent(cfg);
+          AudioManager.init(cfg.music);
+          GalleryModule.bindEvents();
+          SurpriseModule.init();
+          initFlow(cfg);
+          initDemoBar(cfg);
+        } catch (err) {
+          console.error('Gagal menginisialisasi Anniversary Premium:', err);
+        }
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', init);
+      } else {
+        init();
+      }
+    })();
+  </script>
+</body>
+</html>
